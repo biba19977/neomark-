@@ -131,26 +131,48 @@ const ContactPage = () => {
     e.preventDefault();
     setIsSubmitting(true);
     
-    // Simulate form submission
-    setTimeout(() => {
-      setIsSubmitting(false);
+    try {
+      const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
+      const response = await fetch(`${BACKEND_URL}/api/quote`, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify(quoteForm),
+      });
+
+      const data = await response.json();
+
+      if (response.ok && data.success) {
+        toast({
+          title: "Demande de devis envoyée !",
+          description: data.message,
+        });
+        setQuoteForm({
+          name: "",
+          email: "",
+          phone: "",
+          company: "",
+          website: "",
+          services: [],
+          budget: "",
+          timeline: "",
+          description: "",
+          projectType: ""
+        });
+      } else {
+        throw new Error(data.message || "Erreur lors de l'envoi de la demande de devis");
+      }
+    } catch (error) {
+      console.error('Error submitting quote form:', error);
       toast({
-        title: "Demande de devis envoyée !",
-        description: "Notre équipe étudiera votre projet et vous contactera sous 24h avec une proposition personnalisée.",
+        title: "Erreur",
+        description: "Une erreur est survenue lors de l'envoi. Veuillez réessayer ou nous appeler directement.",
+        variant: "destructive"
       });
-      setQuoteForm({
-        name: "",
-        email: "",
-        phone: "",
-        company: "",
-        website: "",
-        services: [],
-        budget: "",
-        timeline: "",
-        description: "",
-        projectType: ""
-      });
-    }, 2000);
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   const handleServiceToggle = (service) => {
