@@ -87,22 +87,44 @@ const ContactPage = () => {
     e.preventDefault();
     setIsSubmitting(true);
     
-    // Simulate form submission
-    setTimeout(() => {
-      setIsSubmitting(false);
+    try {
+      const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
+      const response = await fetch(`${BACKEND_URL}/api/contact`, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify(contactForm),
+      });
+
+      const data = await response.json();
+
+      if (response.ok && data.success) {
+        toast({
+          title: "Message envoyé !",
+          description: data.message,
+        });
+        setContactForm({
+          name: "",
+          email: "",
+          phone: "",
+          company: "",
+          message: "",
+          subject: "Demande générale"
+        });
+      } else {
+        throw new Error(data.message || "Erreur lors de l'envoi du message");
+      }
+    } catch (error) {
+      console.error('Error submitting contact form:', error);
       toast({
-        title: "Message envoyé !",
-        description: "Nous vous recontacterons dans les 24h. Merci pour votre intérêt !",
+        title: "Erreur",
+        description: "Une erreur est survenue lors de l'envoi. Veuillez réessayer ou nous appeler directement.",
+        variant: "destructive"
       });
-      setContactForm({
-        name: "",
-        email: "",
-        phone: "",
-        company: "",
-        message: "",
-        subject: "Demande générale"
-      });
-    }, 2000);
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   const handleQuoteSubmit = async (e) => {
