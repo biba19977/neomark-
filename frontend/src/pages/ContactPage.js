@@ -1,0 +1,656 @@
+import React, { useState } from "react";
+import { useLocation } from "react-router-dom";
+import { Card, CardContent, CardHeader, CardTitle } from "../components/ui/card";
+import { Button } from "../components/ui/button";
+import { Badge } from "../components/ui/badge";
+import { Input } from "../components/ui/input";
+import { Label } from "../components/ui/label";
+import { Textarea } from "../components/ui/textarea";
+import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "../components/ui/select";
+import WhatsAppButton from "../components/WhatsAppButton";
+import { useToast } from "../hooks/use-toast";
+import { 
+  Mail, 
+  Phone, 
+  MapPin, 
+  Clock, 
+  Send, 
+  MessageCircle, 
+  CheckCircle,
+  Star,
+  Zap,
+  Target,
+  Calendar
+} from "lucide-react";
+import { agencyInfo } from "../mockData";
+
+const ContactPage = () => {
+  const location = useLocation();
+  const { toast } = useToast();
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  
+  // Form states
+  const [contactForm, setContactForm] = useState({
+    name: "",
+    email: "",
+    phone: "",
+    company: "",
+    message: "",
+    subject: location.state?.selectedService || "Demande générale"
+  });
+  
+  const [quoteForm, setQuoteForm] = useState({
+    name: "",
+    email: "",
+    phone: "",
+    company: "",
+    website: "",
+    services: [],
+    budget: "",
+    timeline: "",
+    description: "",
+    projectType: location.state?.selectedService || ""
+  });
+
+  const [activeForm, setActiveForm] = useState("contact");
+
+  const services = [
+    "Création de site web",
+    "SEO & Référencement", 
+    "Publicités Meta & Google",
+    "Gestion réseaux sociaux",
+    "Email marketing",
+    "Analytics & Reporting",
+    "Génération de leads IA",
+    "Automatisation des tâches",
+    "Solutions IA personnalisées"
+  ];
+
+  const budgetRanges = [
+    "Moins de 1 000€",
+    "1 000€ - 5 000€", 
+    "5 000€ - 15 000€",
+    "15 000€ - 30 000€",
+    "Plus de 30 000€",
+    "À discuter"
+  ];
+
+  const timelineOptions = [
+    "Urgent (moins de 1 mois)",
+    "1-3 mois",
+    "3-6 mois", 
+    "6 mois et plus",
+    "Pas de contrainte"
+  ];
+
+  const handleContactSubmit = async (e) => {
+    e.preventDefault();
+    setIsSubmitting(true);
+    
+    // Simulate form submission
+    setTimeout(() => {
+      setIsSubmitting(false);
+      toast({
+        title: "Message envoyé !",
+        description: "Nous vous recontacterons dans les 24h. Merci pour votre intérêt !",
+      });
+      setContactForm({
+        name: "",
+        email: "",
+        phone: "",
+        company: "",
+        message: "",
+        subject: "Demande générale"
+      });
+    }, 2000);
+  };
+
+  const handleQuoteSubmit = async (e) => {
+    e.preventDefault();
+    setIsSubmitting(true);
+    
+    // Simulate form submission
+    setTimeout(() => {
+      setIsSubmitting(false);
+      toast({
+        title: "Demande de devis envoyée !",
+        description: "Notre équipe étudiera votre projet et vous contactera sous 24h avec une proposition personnalisée.",
+      });
+      setQuoteForm({
+        name: "",
+        email: "",
+        phone: "",
+        company: "",
+        website: "",
+        services: [],
+        budget: "",
+        timeline: "",
+        description: "",
+        projectType: ""
+      });
+    }, 2000);
+  };
+
+  const handleServiceToggle = (service) => {
+    setQuoteForm(prev => ({
+      ...prev,
+      services: prev.services.includes(service)
+        ? prev.services.filter(s => s !== service)
+        : [...prev.services, service]
+    }));
+  };
+
+  return (
+    <div className="pt-20">
+      {/* Hero Section */}
+      <section className="bg-gradient-to-br from-blue-50 via-white to-purple-50 py-20">
+        <div className="max-w-7xl mx-auto px-6 text-center">
+          <Badge className="bg-green-100 text-green-800 px-4 py-2 mb-6">
+            📞 Parlons de votre Projet
+          </Badge>
+          <h1 className="text-5xl lg:text-6xl font-bold text-slate-900 mb-6">
+            Contactez <span className="bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">Néomark Agency</span>
+          </h1>
+          <p className="text-xl text-slate-600 max-w-3xl mx-auto mb-8 leading-relaxed">
+            Prêt à transformer votre présence digitale ? Notre équipe d'experts vous accompagne 
+            pour concrétiser vos ambitions avec des solutions sur mesure.
+          </p>
+          
+          {/* Quick Stats */}
+          <div className="grid md:grid-cols-4 gap-6 max-w-4xl mx-auto">
+            <div className="text-center">
+              <div className="text-3xl font-bold text-blue-600 mb-2">24h</div>
+              <div className="text-slate-600">Réponse Garantie</div>
+            </div>
+            <div className="text-center">
+              <div className="text-3xl font-bold text-green-600 mb-2">Gratuit</div>
+              <div className="text-slate-600">Devis Personnalisé</div>
+            </div>
+            <div className="text-center">
+              <div className="text-3xl font-bold text-purple-600 mb-2">200+</div>
+              <div className="text-slate-600">Projets Réalisés</div>
+            </div>
+            <div className="text-center">
+              <div className="text-3xl font-bold text-orange-600 mb-2">5⭐</div>
+              <div className="text-slate-600">Satisfaction Client</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Contact Forms */}
+      <section className="py-20 bg-white">
+        <div className="max-w-7xl mx-auto px-6">
+          <div className="grid lg:grid-cols-3 gap-12">
+            {/* Contact Information */}
+            <div className="lg:col-span-1">
+              <Card className="border-0 shadow-xl bg-gradient-to-br from-slate-900 to-blue-900 text-white sticky top-24">
+                <CardHeader>
+                  <CardTitle className="text-2xl font-bold mb-6 flex items-center">
+                    <MessageCircle className="h-6 w-6 mr-3" />
+                    Informations de Contact
+                  </CardTitle>
+                </CardHeader>
+                <CardContent className="space-y-6">
+                  <div className="flex items-start space-x-4">
+                    <div className="w-10 h-10 bg-white/20 rounded-lg flex items-center justify-center flex-shrink-0">
+                      <Phone className="h-5 w-5" />
+                    </div>
+                    <div>
+                      <div className="font-semibold mb-1">Téléphone</div>
+                      <a href={`tel:${agencyInfo.contact.phone}`} className="text-blue-200 hover:text-white transition-colors">
+                        {agencyInfo.contact.phone}
+                      </a>
+                    </div>
+                  </div>
+                  
+                  <div className="flex items-start space-x-4">
+                    <div className="w-10 h-10 bg-white/20 rounded-lg flex items-center justify-center flex-shrink-0">
+                      <Mail className="h-5 w-5" />
+                    </div>
+                    <div>
+                      <div className="font-semibold mb-1">Email</div>
+                      <a href={`mailto:${agencyInfo.contact.email}`} className="text-blue-200 hover:text-white transition-colors">
+                        {agencyInfo.contact.email}
+                      </a>
+                    </div>
+                  </div>
+                  
+                  <div className="flex items-start space-x-4">
+                    <div className="w-10 h-10 bg-white/20 rounded-lg flex items-center justify-center flex-shrink-0">
+                      <MapPin className="h-5 w-5" />
+                    </div>
+                    <div>
+                      <div className="font-semibold mb-1">Adresse</div>
+                      <div className="text-blue-200">{agencyInfo.contact.address}</div>
+                    </div>
+                  </div>
+                  
+                  <div className="flex items-start space-x-4">
+                    <div className="w-10 h-10 bg-white/20 rounded-lg flex items-center justify-center flex-shrink-0">
+                      <Clock className="h-5 w-5" />
+                    </div>
+                    <div>
+                      <div className="font-semibold mb-1">Horaires</div>
+                      <div className="text-blue-200">{agencyInfo.contact.hours}</div>
+                    </div>
+                  </div>
+
+                  {/* Quick Contact Options */}
+                  <div className="pt-6 border-t border-white/20">
+                    <div className="font-semibold mb-4">Contact Rapide</div>
+                    <div className="flex flex-col space-y-3">
+                      <a 
+                        href={`tel:${agencyInfo.contact.phone}`}
+                        className="w-full bg-white/20 hover:bg-white/30 py-3 px-4 rounded-lg flex items-center justify-center transition-colors"
+                      >
+                        <Phone className="h-4 w-4 mr-2" />
+                        Appeler Maintenant
+                      </a>
+                      <a 
+                        href={`https://wa.me/${agencyInfo.contact.whatsapp.replace(/[^0-9]/g, '')}`}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="w-full bg-green-600 hover:bg-green-700 py-3 px-4 rounded-lg flex items-center justify-center transition-colors"
+                      >
+                        <MessageCircle className="h-4 w-4 mr-2" />
+                        WhatsApp
+                      </a>
+                    </div>
+                  </div>
+                </CardContent>
+              </Card>
+            </div>
+
+            {/* Forms */}
+            <div className="lg:col-span-2">
+              {/* Form Toggle */}
+              <div className="flex justify-center mb-8">
+                <div className="bg-slate-100 rounded-2xl p-2 inline-flex">
+                  <button
+                    onClick={() => setActiveForm("contact")}
+                    className={`px-6 py-3 rounded-xl font-medium transition-all duration-300 ${
+                      activeForm === "contact"
+                        ? "bg-white text-blue-600 shadow-md"
+                        : "text-slate-600 hover:text-slate-800"
+                    }`}
+                  >
+                    <Mail className="h-4 w-4 mr-2 inline" />
+                    Contact Simple
+                  </button>
+                  <button
+                    onClick={() => setActiveForm("quote")}
+                    className={`px-6 py-3 rounded-xl font-medium transition-all duration-300 ${
+                      activeForm === "quote"
+                        ? "bg-white text-blue-600 shadow-md"
+                        : "text-slate-600 hover:text-slate-800"
+                    }`}
+                  >
+                    <Target className="h-4 w-4 mr-2 inline" />
+                    Demande de Devis
+                  </button>
+                </div>
+              </div>
+
+              {/* Contact Form */}
+              {activeForm === "contact" && (
+                <Card className="border-0 shadow-xl">
+                  <CardHeader>
+                    <CardTitle className="text-2xl font-bold text-slate-900">
+                      Envoyez-nous un Message
+                    </CardTitle>
+                    <p className="text-slate-600">
+                      Une question ? Un projet en tête ? Contactez-nous et obtenez une réponse personnalisée sous 24h.
+                    </p>
+                  </CardHeader>
+                  <CardContent>
+                    <form onSubmit={handleContactSubmit} className="space-y-6">
+                      <div className="grid md:grid-cols-2 gap-6">
+                        <div>
+                          <Label htmlFor="contact-name">Nom complet *</Label>
+                          <Input
+                            id="contact-name"
+                            value={contactForm.name}
+                            onChange={(e) => setContactForm({...contactForm, name: e.target.value})}
+                            placeholder="Votre nom complet"
+                            required
+                            className="mt-2"
+                          />
+                        </div>
+                        <div>
+                          <Label htmlFor="contact-email">Email *</Label>
+                          <Input
+                            id="contact-email"
+                            type="email"
+                            value={contactForm.email}
+                            onChange={(e) => setContactForm({...contactForm, email: e.target.value})}
+                            placeholder="votre@email.com"
+                            required
+                            className="mt-2"
+                          />
+                        </div>
+                      </div>
+                      
+                      <div className="grid md:grid-cols-2 gap-6">
+                        <div>
+                          <Label htmlFor="contact-phone">Téléphone</Label>
+                          <Input
+                            id="contact-phone"
+                            value={contactForm.phone}
+                            onChange={(e) => setContactForm({...contactForm, phone: e.target.value})}
+                            placeholder="+33 6 12 34 56 78"
+                            className="mt-2"
+                          />
+                        </div>
+                        <div>
+                          <Label htmlFor="contact-company">Entreprise</Label>
+                          <Input
+                            id="contact-company"
+                            value={contactForm.company}
+                            onChange={(e) => setContactForm({...contactForm, company: e.target.value})}
+                            placeholder="Nom de votre entreprise"
+                            className="mt-2"
+                          />
+                        </div>
+                      </div>
+                      
+                      <div>
+                        <Label htmlFor="contact-subject">Sujet</Label>
+                        <Select 
+                          value={contactForm.subject} 
+                          onValueChange={(value) => setContactForm({...contactForm, subject: value})}
+                        >
+                          <SelectTrigger className="mt-2">
+                            <SelectValue placeholder="Choisissez un sujet" />
+                          </SelectTrigger>
+                          <SelectContent>
+                            <SelectItem value="Demande générale">Demande générale</SelectItem>
+                            <SelectItem value="Services de base">Services de base</SelectItem>
+                            <SelectItem value="Solutions Premium IA">Solutions Premium IA</SelectItem>
+                            <SelectItem value="Support technique">Support technique</SelectItem>
+                            <SelectItem value="Partenariat">Partenariat</SelectItem>
+                          </SelectContent>
+                        </Select>
+                      </div>
+                      
+                      <div>
+                        <Label htmlFor="contact-message">Message *</Label>
+                        <Textarea
+                          id="contact-message"
+                          value={contactForm.message}
+                          onChange={(e) => setContactForm({...contactForm, message: e.target.value})}
+                          placeholder="Décrivez votre projet ou votre demande..."
+                          required
+                          rows={5}
+                          className="mt-2"
+                        />
+                      </div>
+                      
+                      <Button 
+                        type="submit" 
+                        className="w-full bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white py-3 text-lg font-semibold rounded-xl shadow-lg hover:shadow-xl transition-all duration-300"
+                        disabled={isSubmitting}
+                      >
+                        {isSubmitting ? (
+                          <>
+                            <div className="animate-spin rounded-full h-5 w-5 border-b-2 border-white mr-2"></div>
+                            Envoi en cours...
+                          </>
+                        ) : (
+                          <>
+                            <Send className="h-5 w-5 mr-2" />
+                            Envoyer le Message
+                          </>
+                        )}
+                      </Button>
+                    </form>
+                  </CardContent>
+                </Card>
+              )}
+
+              {/* Quote Form */}
+              {activeForm === "quote" && (
+                <Card className="border-0 shadow-xl">
+                  <CardHeader>
+                    <CardTitle className="text-2xl font-bold text-slate-900">
+                      Demande de Devis Personnalisé
+                    </CardTitle>
+                    <p className="text-slate-600">
+                      Obtenez un devis détaillé et sur mesure pour votre projet digital. Plus vous nous donnez d'informations, plus notre proposition sera précise.
+                    </p>
+                  </CardHeader>
+                  <CardContent>
+                    <form onSubmit={handleQuoteSubmit} className="space-y-6">
+                      <div className="grid md:grid-cols-2 gap-6">
+                        <div>
+                          <Label htmlFor="quote-name">Nom complet *</Label>
+                          <Input
+                            id="quote-name"
+                            value={quoteForm.name}
+                            onChange={(e) => setQuoteForm({...quoteForm, name: e.target.value})}
+                            placeholder="Votre nom complet"
+                            required
+                            className="mt-2"
+                          />
+                        </div>
+                        <div>
+                          <Label htmlFor="quote-email">Email *</Label>
+                          <Input
+                            id="quote-email"
+                            type="email"
+                            value={quoteForm.email}
+                            onChange={(e) => setQuoteForm({...quoteForm, email: e.target.value})}
+                            placeholder="votre@email.com"
+                            required
+                            className="mt-2"
+                          />
+                        </div>
+                      </div>
+                      
+                      <div className="grid md:grid-cols-2 gap-6">
+                        <div>
+                          <Label htmlFor="quote-phone">Téléphone *</Label>
+                          <Input
+                            id="quote-phone"
+                            value={quoteForm.phone}
+                            onChange={(e) => setQuoteForm({...quoteForm, phone: e.target.value})}
+                            placeholder="+33 6 12 34 56 78"
+                            required
+                            className="mt-2"
+                          />
+                        </div>
+                        <div>
+                          <Label htmlFor="quote-company">Entreprise *</Label>
+                          <Input
+                            id="quote-company"
+                            value={quoteForm.company}
+                            onChange={(e) => setQuoteForm({...quoteForm, company: e.target.value})}
+                            placeholder="Nom de votre entreprise"
+                            required
+                            className="mt-2"
+                          />
+                        </div>
+                      </div>
+                      
+                      <div>
+                        <Label htmlFor="quote-website">Site web actuel</Label>
+                        <Input
+                          id="quote-website"
+                          value={quoteForm.website}
+                          onChange={(e) => setQuoteForm({...quoteForm, website: e.target.value})}
+                          placeholder="https://www.votre-site.com"
+                          className="mt-2"
+                        />
+                      </div>
+                      
+                      <div>
+                        <Label>Services souhaités *</Label>
+                        <div className="grid md:grid-cols-2 gap-3 mt-3">
+                          {services.map((service) => (
+                            <label 
+                              key={service}
+                              className={`flex items-center p-3 border-2 rounded-lg cursor-pointer transition-all ${
+                                quoteForm.services.includes(service)
+                                  ? 'border-blue-500 bg-blue-50 text-blue-700'
+                                  : 'border-slate-200 hover:border-slate-300'
+                              }`}
+                            >
+                              <input
+                                type="checkbox"
+                                checked={quoteForm.services.includes(service)}
+                                onChange={() => handleServiceToggle(service)}
+                                className="sr-only"
+                              />
+                              <CheckCircle className={`h-5 w-5 mr-3 ${
+                                quoteForm.services.includes(service) ? 'text-blue-600' : 'text-slate-400'
+                              }`} />
+                              <span className="text-sm font-medium">{service}</span>
+                            </label>
+                          ))}
+                        </div>
+                      </div>
+                      
+                      <div className="grid md:grid-cols-2 gap-6">
+                        <div>
+                          <Label htmlFor="quote-budget">Budget estimé</Label>
+                          <Select 
+                            value={quoteForm.budget} 
+                            onValueChange={(value) => setQuoteForm({...quoteForm, budget: value})}
+                          >
+                            <SelectTrigger className="mt-2">
+                              <SelectValue placeholder="Sélectionnez votre budget" />
+                            </SelectTrigger>
+                            <SelectContent>
+                              {budgetRanges.map((range) => (
+                                <SelectItem key={range} value={range}>{range}</SelectItem>
+                              ))}
+                            </SelectContent>
+                          </Select>
+                        </div>
+                        <div>
+                          <Label htmlFor="quote-timeline">Délai souhaité</Label>
+                          <Select 
+                            value={quoteForm.timeline} 
+                            onValueChange={(value) => setQuoteForm({...quoteForm, timeline: value})}
+                          >
+                            <SelectTrigger className="mt-2">
+                              <SelectValue placeholder="Sélectionnez le délai" />
+                            </SelectTrigger>
+                            <SelectContent>
+                              {timelineOptions.map((option) => (
+                                <SelectItem key={option} value={option}>{option}</SelectItem>
+                              ))}
+                            </SelectContent>
+                          </Select>
+                        </div>
+                      </div>
+                      
+                      <div>
+                        <Label htmlFor="quote-description">Description détaillée du projet *</Label>
+                        <Textarea
+                          id="quote-description"
+                          value={quoteForm.description}
+                          onChange={(e) => setQuoteForm({...quoteForm, description: e.target.value})}
+                          placeholder="Décrivez votre projet en détail : objectifs, cible, fonctionnalités souhaitées, contraintes particulières..."
+                          required
+                          rows={6}
+                          className="mt-2"
+                        />
+                      </div>
+                      
+                      <Button 
+                        type="submit" 
+                        className="w-full bg-gradient-to-r from-green-600 to-emerald-600 hover:from-green-700 hover:to-emerald-700 text-white py-3 text-lg font-semibold rounded-xl shadow-lg hover:shadow-xl transition-all duration-300"
+                        disabled={isSubmitting}
+                      >
+                        {isSubmitting ? (
+                          <>
+                            <div className="animate-spin rounded-full h-5 w-5 border-b-2 border-white mr-2"></div>
+                            Envoi en cours...
+                          </>
+                        ) : (
+                          <>
+                            <Target className="h-5 w-5 mr-2" />
+                            Demander un Devis Gratuit
+                          </>
+                        )}
+                      </Button>
+                    </form>
+                  </CardContent>
+                </Card>
+              )}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Why Choose Us */}
+      <section className="py-20 bg-gradient-to-br from-slate-50 to-white">
+        <div className="max-w-7xl mx-auto px-6">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl font-bold text-slate-900 mb-6">
+              Pourquoi Nous Faire Confiance ?
+            </h2>
+            <p className="text-xl text-slate-600 max-w-3xl mx-auto">
+              Une approche personnalisée, une expertise reconnue et des résultats mesurables
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-3 gap-8">
+            <Card className="border-0 shadow-lg hover:shadow-xl transition-all duration-300 text-center">
+              <CardContent className="p-8">
+                <div className="w-16 h-16 bg-gradient-to-r from-blue-500 to-purple-600 rounded-full flex items-center justify-center mx-auto mb-6">
+                  <Zap className="h-8 w-8 text-white" />
+                </div>
+                <h3 className="text-xl font-bold text-slate-900 mb-4">Réactivité Exceptionnelle</h3>
+                <p className="text-slate-600 mb-4">
+                  Réponse garantie sous 24h, suivi personnalisé et communication transparente tout au long du projet.
+                </p>
+                <div className="flex items-center justify-center">
+                  {[...Array(5)].map((_, i) => (
+                    <Star key={i} className="h-4 w-4 text-yellow-400 fill-current" />
+                  ))}
+                  <span className="ml-2 text-sm text-slate-600">5/5 clients satisfaits</span>
+                </div>
+              </CardContent>
+            </Card>
+
+            <Card className="border-0 shadow-lg hover:shadow-xl transition-all duration-300 text-center">
+              <CardContent className="p-8">
+                <div className="w-16 h-16 bg-gradient-to-r from-green-500 to-emerald-600 rounded-full flex items-center justify-center mx-auto mb-6">
+                  <Target className="h-8 w-8 text-white" />
+                </div>
+                <h3 className="text-xl font-bold text-slate-900 mb-4">Expertise Technique</h3>
+                <p className="text-slate-600 mb-4">
+                  Équipe certifiée Google, Meta et HubSpot. Maîtrise des dernières technologies IA et automatisation.
+                </p>
+                <div className="flex justify-center space-x-2">
+                  <Badge className="bg-blue-100 text-blue-800">Google Partner</Badge>
+                  <Badge className="bg-blue-100 text-blue-800">Meta Certified</Badge>
+                </div>
+              </CardContent>
+            </Card>
+
+            <Card className="border-0 shadow-lg hover:shadow-xl transition-all duration-300 text-center">
+              <CardContent className="p-8">
+                <div className="w-16 h-16 bg-gradient-to-r from-orange-500 to-red-500 rounded-full flex items-center justify-center mx-auto mb-6">
+                  <Calendar className="h-8 w-8 text-white" />
+                </div>
+                <h3 className="text-xl font-bold text-slate-900 mb-4">Suivi Long Terme</h3>
+                <p className="text-slate-600 mb-4">
+                  Accompagnement continu, optimisations régulières et support technique pour maximiser vos résultats.
+                </p>
+                <div className="text-2xl font-bold text-orange-600">98%</div>
+                <div className="text-sm text-slate-600">Taux de rétention client</div>
+              </CardContent>
+            </Card>
+          </div>
+        </div>
+      </section>
+
+      <WhatsAppButton />
+    </div>
+  );
+};
+
+export default ContactPage;
