@@ -22,6 +22,7 @@ function App() {
             <Route path="/services-premium" element={<ServicesPremiumPage />} />
             <Route path="/contact" element={<ContactPage />} />
             <Route path="/palette-couleurs" element={<ColorPalettePage />} />
+            <Route path="/mockup-brand" element={<BrandMockupPage />} />
           </Routes>
         </main>
         <Footer />
