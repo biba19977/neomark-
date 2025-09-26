@@ -156,124 +156,298 @@ const HomePage = () => {
               </div>
             </ScrollReveal>
 
-            {/* Right Column - Advanced 3D Visual */}
+            {/* Right Column - Futuristic AI Visual */}
             <ScrollReveal direction="right" delay={400}>
               <div className="relative h-96 lg:h-[700px] overflow-hidden">
-                {/* Main rotating ecosystem */}
+                {/* Neural Network Background */}
+                <div className="absolute inset-0 opacity-30">
+                  <svg className="w-full h-full" viewBox="0 0 800 600">
+                    {/* Neural connections */}
+                    {[...Array(20)].map((_, i) => (
+                      <g key={i}>
+                        <line
+                          x1={Math.random() * 800}
+                          y1={Math.random() * 600}
+                          x2={Math.random() * 800}
+                          y2={Math.random() * 600}
+                          stroke="url(#neuralGradient)"
+                          strokeWidth="1"
+                          opacity="0.6"
+                          className="animate-pulse"
+                          style={{animationDelay: `${Math.random() * 3}s`}}
+                        />
+                        <circle
+                          cx={Math.random() * 800}
+                          cy={Math.random() * 600}
+                          r="2"
+                          fill="#60a5fa"
+                          className="animate-ping"
+                          style={{animationDelay: `${Math.random() * 2}s`}}
+                        />
+                      </g>
+                    ))}
+                    <defs>
+                      <linearGradient id="neuralGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stopColor="#3b82f6" />
+                        <stop offset="50%" stopColor="#8b5cf6" />
+                        <stop offset="100%" stopColor="#06b6d4" />
+                      </linearGradient>
+                    </defs>
+                  </svg>
+                </div>
+
+                {/* Hexagonal Grid Pattern */}
+                <div className="absolute inset-0 opacity-20">
+                  <svg className="w-full h-full" viewBox="0 0 800 600">
+                    {[...Array(12)].map((_, i) => (
+                      <polygon
+                        key={i}
+                        points="50,15 85,35 85,65 50,85 15,65 15,35"
+                        fill="none"
+                        stroke="#6366f1"
+                        strokeWidth="1"
+                        transform={`translate(${(i % 4) * 180 + 50}, ${Math.floor(i / 4) * 150 + 50}) scale(0.8)`}
+                        className="animate-pulse"
+                        style={{animationDelay: `${i * 0.2}s`}}
+                      />
+                    ))}
+                  </svg>
+                </div>
+
+                {/* Floating Data Particles */}
+                <div className="absolute inset-0">
+                  {[...Array(30)].map((_, i) => (
+                    <div
+                      key={i}
+                      className="absolute w-1 h-1 bg-cyan-400 rounded-full animate-float opacity-70"
+                      style={{
+                        left: `${Math.random() * 100}%`,
+                        top: `${Math.random() * 100}%`,
+                        animationDelay: `${Math.random() * 4}s`,
+                        animationDuration: `${3 + Math.random() * 4}s`,
+                        boxShadow: '0 0 10px #22d3ee'
+                      }}
+                    />
+                  ))}
+                </div>
+
+                {/* Central AI Core */}
                 <div className="absolute inset-0 flex items-center justify-center">
                   <div className="relative">
-                    {/* Outer orbital rings */}
+                    {/* Outer rotating rings with AI aesthetic */}
                     <div className="absolute inset-0 w-96 h-96">
-                      {/* Ring 1 - Outer most */}
-                      <div className="absolute inset-0 border-2 border-gradient-to-r from-blue-400 to-purple-500 rounded-full animate-spin-slow opacity-30" 
-                           style={{animationDuration: '30s'}}></div>
+                      {/* Ring 1 - Outer AI ring */}
+                      <div className="absolute inset-0 rounded-full animate-spin-slow opacity-40" 
+                           style={{
+                             animationDuration: '25s',
+                             background: 'conic-gradient(from 0deg, #3b82f6, #8b5cf6, #06b6d4, #3b82f6)',
+                             padding: '2px'
+                           }}>
+                        <div className="w-full h-full bg-transparent rounded-full border-2 border-dashed border-cyan-400"></div>
+                      </div>
                       
-                      {/* Ring 2 - Middle */}
-                      <div className="absolute inset-8 border-2 border-gradient-to-r from-purple-400 to-pink-500 rounded-full animate-spin-slow opacity-40" 
-                           style={{animationDuration: '20s', animationDirection: 'reverse'}}></div>
+                      {/* Ring 2 - Middle data ring */}
+                      <div className="absolute inset-8 rounded-full animate-spin-slow opacity-50" 
+                           style={{
+                             animationDuration: '18s', 
+                             animationDirection: 'reverse',
+                             background: 'conic-gradient(from 180deg, #06b6d4, #3b82f6, #8b5cf6, #06b6d4)',
+                             padding: '1px'
+                           }}>
+                        <div className="w-full h-full bg-transparent rounded-full border border-dotted border-blue-400"></div>
+                      </div>
                       
-                      {/* Ring 3 - Inner */}
-                      <div className="absolute inset-16 border-3 border-gradient-to-r from-cyan-400 to-blue-500 rounded-full animate-spin-slow opacity-50" 
-                           style={{animationDuration: '15s'}}></div>
+                      {/* Ring 3 - Inner neural ring */}
+                      <div className="absolute inset-16 border-2 border-purple-400 rounded-full animate-spin-slow opacity-60" 
+                           style={{animationDuration: '12s'}}>
+                        {/* Neural nodes on the ring */}
+                        {[...Array(8)].map((_, i) => (
+                          <div
+                            key={i}
+                            className="absolute w-3 h-3 bg-gradient-to-r from-cyan-400 to-blue-500 rounded-full animate-ping"
+                            style={{
+                              top: '50%',
+                              left: '50%',
+                              transform: `rotate(${i * 45}deg) translateX(60px) translateY(-50%)`,
+                              animationDelay: `${i * 0.3}s`
+                            }}
+                          />
+                        ))}
+                      </div>
                     </div>
                     
-                    {/* Central core with pulsing effect */}
+                    {/* Central AI Core with integrated NEOMARK */}
                     <div className="absolute inset-0 w-96 h-96 flex items-center justify-center">
-                      <div className="relative w-32 h-32 bg-gradient-to-r from-blue-600 via-purple-600 to-pink-600 rounded-full shadow-2xl animate-pulse-glow">
-                        <div className="absolute inset-2 bg-gradient-to-r from-blue-500 to-purple-700 rounded-full flex items-center justify-center overflow-hidden">
-                          {/* Logo SVG intégré */}
-                          <div className="text-center scale-75">
-                            {/* Symbole cerveau */}
-                            <svg 
-                              viewBox="0 0 60 30" 
-                              className="h-6 w-12 mx-auto mb-1"
-                              fill="none" 
-                              xmlns="http://www.w3.org/2000/svg"
-                            >
-                              <path 
-                                d="M15 8C10 8 8 12 10 16C12 20 15 22 20 20C25 18 28 16 30 12C32 8 28 6 25 8C22 10 20 8 18 6C16 4 14 6 15 8Z" 
-                                stroke="white" 
-                                strokeWidth="1.5" 
-                                fill="none"
-                              />
-                              <path 
-                                d="M45 8C50 8 52 12 50 16C48 20 45 22 40 20C35 18 32 16 30 12C28 8 32 6 35 8C38 10 40 8 42 6C44 4 46 6 45 8Z" 
-                                stroke="white" 
-                                strokeWidth="1.5" 
-                                fill="none"
-                              />
-                              <path 
-                                d="M20 12C22 14 25 14 28 12M32 12C35 14 38 14 40 12" 
-                                stroke="white" 
-                                strokeWidth="1" 
-                                strokeLinecap="round"
-                              />
-                            </svg>
+                      <div className="relative w-40 h-40 rounded-full overflow-hidden">
+                        {/* Animated background with AI matrix effect */}
+                        <div className="absolute inset-0 bg-gradient-to-br from-blue-900 via-purple-900 to-cyan-900 animate-pulse-glow"></div>
+                        
+                        {/* Matrix rain effect */}
+                        <div className="absolute inset-0 opacity-30">
+                          {[...Array(6)].map((_, i) => (
+                            <div
+                              key={i}
+                              className="absolute bg-gradient-to-b from-cyan-400 to-transparent w-0.5 animate-pulse"
+                              style={{
+                                left: `${15 + i * 15}%`,
+                                height: '100%',
+                                animationDelay: `${i * 0.5}s`,
+                                animationDuration: '2s'
+                              }}
+                            />
+                          ))}
+                        </div>
+                        
+                        {/* Central content */}
+                        <div className="absolute inset-2 bg-gradient-to-br from-blue-800/90 via-purple-800/90 to-cyan-800/90 rounded-full flex flex-col items-center justify-center backdrop-blur-sm border border-cyan-400/30">
+                          {/* AI Brain Symbol */}
+                          <svg 
+                            viewBox="0 0 80 40" 
+                            className="h-8 w-16 mb-2 drop-shadow-lg"
+                            fill="none" 
+                            xmlns="http://www.w3.org/2000/svg"
+                          >
+                            <defs>
+                              <linearGradient id="brainGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stopColor="#22d3ee" />
+                                <stop offset="50%" stopColor="#60a5fa" />
+                                <stop offset="100%" stopColor="#a855f7" />
+                              </linearGradient>
+                            </defs>
                             
-                            {/* Texte NEOMARK */}
-                            <div className="text-white text-xs font-black leading-none">
-                              <div className="mb-0.5">
-                                <span className="text-white">NEO</span>
-                                <span className="text-cyan-300">M</span>
-                                <span className="text-white">A</span>
-                                <span className="text-cyan-300">R</span>
-                                <span className="text-white">K</span>
-                              </div>
-                              <div className="text-[8px] font-medium tracking-wider opacity-80">
-                                AGENCY
-                              </div>
+                            {/* Left brain hemisphere */}
+                            <path 
+                              d="M20 12C14 12 10 16 12 22C14 28 18 32 26 30C34 28 38 24 40 18C42 12 36 8 32 12C28 16 24 12 22 8C20 4 18 8 20 12Z" 
+                              stroke="url(#brainGradient)" 
+                              strokeWidth="2" 
+                              fill="url(#brainGradient)"
+                              fillOpacity="0.3"
+                              className="animate-pulse"
+                            />
+                            
+                            {/* Right brain hemisphere */}
+                            <path 
+                              d="M60 12C66 12 70 16 68 22C66 28 62 32 54 30C46 28 42 24 40 18C38 12 44 8 48 12C52 16 56 12 58 8C60 4 62 8 60 12Z" 
+                              stroke="url(#brainGradient)" 
+                              strokeWidth="2" 
+                              fill="url(#brainGradient)"
+                              fillOpacity="0.3"
+                              className="animate-pulse"
+                              style={{animationDelay: '0.5s'}}
+                            />
+                            
+                            {/* Neural connections */}
+                            <path 
+                              d="M26 18C30 20 34 20 38 18M26 22C30 24 34 24 38 22M26 26C30 28 34 28 38 26" 
+                              stroke="url(#brainGradient)" 
+                              strokeWidth="1.5" 
+                              strokeLinecap="round"
+                              className="animate-ping"
+                              style={{animationDelay: '1s'}}
+                            />
+                          </svg>
+                          
+                          {/* NEOMARK Text integrated in circle */}
+                          <div className="text-center">
+                            <div className="text-white font-black text-sm leading-none mb-1 tracking-wide">
+                              <span className="text-white drop-shadow-lg">NEO</span>
+                              <span className="text-cyan-300 drop-shadow-lg animate-pulse">M</span>
+                              <span className="text-white drop-shadow-lg">A</span>
+                              <span className="text-cyan-300 drop-shadow-lg animate-pulse" style={{animationDelay: '0.3s'}}>R</span>
+                              <span className="text-white drop-shadow-lg">K</span>
                             </div>
+                            <div className="text-[10px] font-bold tracking-widest text-cyan-200 opacity-90 drop-shadow">
+                              AGENCY
+                            </div>
+                          </div>
+                          
+                          {/* AI Data Flow indicators */}
+                          <div className="absolute inset-0">
+                            {[...Array(4)].map((_, i) => (
+                              <div
+                                key={i}
+                                className="absolute w-2 h-2 bg-cyan-400 rounded-full animate-ping opacity-60"
+                                style={{
+                                  top: `${25 + Math.sin(i * Math.PI / 2) * 30}%`,
+                                  left: `${50 + Math.cos(i * Math.PI / 2) * 30}%`,
+                                  animationDelay: `${i * 0.4}s`,
+                                  boxShadow: '0 0 8px #22d3ee'
+                                }}
+                              />
+                            ))}
                           </div>
                         </div>
                         
-                        {/* Inner glow rings */}
-                        <div className="absolute -inset-4 bg-gradient-to-r from-blue-400 to-purple-500 rounded-full opacity-20 animate-ping"></div>
-                        <div className="absolute -inset-8 bg-gradient-to-r from-purple-400 to-pink-500 rounded-full opacity-10 animate-ping animation-delay-1000"></div>
+                        {/* Outer glow rings */}
+                        <div className="absolute -inset-4 bg-gradient-to-r from-blue-400/20 to-purple-500/20 rounded-full animate-ping"></div>
+                        <div className="absolute -inset-8 bg-gradient-to-r from-cyan-400/10 to-blue-500/10 rounded-full animate-ping animation-delay-1000"></div>
                       </div>
                     </div>
                     
-                    {/* Orbiting satellites with improved positioning */}
+                    {/* AI Satellites with tech icons */}
                     <div className="absolute inset-0 w-96 h-96 animate-spin-slow" style={{animationDuration: '40s'}}>
-                      {/* Satellite 1 - Top */}
-                      <div className="absolute -top-8 left-1/2 transform -translate-x-1/2 w-16 h-16 bg-gradient-to-r from-emerald-400 to-teal-500 rounded-2xl shadow-xl flex items-center justify-center animate-float">
-                        <TrendingUp className="h-8 w-8 text-white" />
+                      {/* AI Processing Satellite */}
+                      <div className="absolute -top-8 left-1/2 transform -translate-x-1/2 group">
+                        <div className="w-18 h-18 bg-gradient-to-r from-emerald-400 to-teal-500 rounded-2xl shadow-2xl flex items-center justify-center animate-float border-2 border-emerald-300">
+                          <svg className="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 20 20">
+                            <path fillRule="evenodd" d="M3 3a1 1 0 000 2v8a2 2 0 002 2h2.586l-1.293 1.293a1 1 0 101.414 1.414L10 15.414l2.293 2.293a1 1 0 001.414-1.414L12.414 15H15a2 2 0 002-2V5a1 1 0 100-2H3zm11.707 4.707a1 1 0 00-1.414-1.414L10 9.586 8.707 8.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
+                          </svg>
+                        </div>
+                        <div className="absolute inset-0 bg-emerald-400 rounded-2xl opacity-0 group-hover:opacity-30 transition-opacity animate-pulse"></div>
                       </div>
                       
-                      {/* Satellite 2 - Right */}
-                      <div className="absolute top-1/2 -right-8 transform -translate-y-1/2 w-14 h-14 bg-gradient-to-r from-orange-400 to-red-500 rounded-2xl shadow-xl flex items-center justify-center animate-float-delayed">
-                        <Zap className="h-7 w-7 text-white" />
+                      {/* Neural Network Satellite */}
+                      <div className="absolute top-1/2 -right-8 transform -translate-y-1/2 group">
+                        <div className="w-16 h-16 bg-gradient-to-r from-orange-400 to-red-500 rounded-2xl shadow-2xl flex items-center justify-center animate-float-delayed border-2 border-orange-300">
+                          <svg className="w-7 h-7 text-white" fill="currentColor" viewBox="0 0 20 20">
+                            <path fillRule="evenodd" d="M11.49 3.17c-.38-1.56-2.6-1.56-2.98 0a1.532 1.532 0 01-2.286.948c-1.372-.836-2.942.734-2.106 2.106.54.886.061 2.042-.947 2.287-1.561.379-1.561 2.6 0 2.978a1.532 1.532 0 01.947 2.287c-.836 1.372.734 2.942 2.106 2.106a1.532 1.532 0 012.287.947c.379 1.561 2.6 1.561 2.978 0a1.533 1.533 0 012.287-.947c1.372.836 2.942-.734 2.106-2.106a1.533 1.533 0 01.947-2.287c1.561-.379 1.561-2.6 0-2.978a1.532 1.532 0 01-.947-2.287c.836-1.372-.734-2.942-2.106-2.106a1.532 1.532 0 01-2.287-.947zM10 13a3 3 0 100-6 3 3 0 000 6z" clipRule="evenodd" />
+                          </svg>
+                        </div>
+                        <div className="absolute inset-0 bg-orange-400 rounded-2xl opacity-0 group-hover:opacity-30 transition-opacity animate-pulse"></div>
                       </div>
                       
-                      {/* Satellite 3 - Bottom */}
-                      <div className="absolute -bottom-8 left-1/2 transform -translate-x-1/2 w-12 h-12 bg-gradient-to-r from-pink-400 to-rose-500 rounded-2xl shadow-xl flex items-center justify-center animate-float">
-                        <Users className="h-6 w-6 text-white" />
+                      {/* Machine Learning Satellite */}
+                      <div className="absolute -bottom-8 left-1/2 transform -translate-x-1/2 group">
+                        <div className="w-14 h-14 bg-gradient-to-r from-pink-400 to-rose-500 rounded-2xl shadow-2xl flex items-center justify-center animate-float border-2 border-pink-300">
+                          <svg className="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" stroke="currentColor" strokeWidth="2" fill="none"/>
+                          </svg>
+                        </div>
+                        <div className="absolute inset-0 bg-pink-400 rounded-2xl opacity-0 group-hover:opacity-30 transition-opacity animate-pulse"></div>
                       </div>
                       
-                      {/* Satellite 4 - Left */}
-                      <div className="absolute top-1/2 -left-8 transform -translate-y-1/2 w-14 h-14 bg-gradient-to-r from-cyan-400 to-blue-500 rounded-2xl shadow-xl flex items-center justify-center animate-float-delayed">
-                        <Brain className="h-7 w-7 text-white" />
+                      {/* Data Analytics Satellite */}
+                      <div className="absolute top-1/2 -left-8 transform -translate-y-1/2 group">
+                        <div className="w-16 h-16 bg-gradient-to-r from-cyan-400 to-blue-500 rounded-2xl shadow-2xl flex items-center justify-center animate-float-delayed border-2 border-cyan-300">
+                          <svg className="w-7 h-7 text-white" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M2 11a1 1 0 011-1h2a1 1 0 011 1v5a1 1 0 01-1 1H3a1 1 0 01-1-1v-5zM8 7a1 1 0 011-1h2a1 1 0 011 1v9a1 1 0 01-1 1H9a1 1 0 01-1-1V7zM14 4a1 1 0 011-1h2a1 1 0 011 1v12a1 1 0 01-1 1h-2a1 1 0 01-1-1V4z" />
+                          </svg>
+                        </div>
+                        <div className="absolute inset-0 bg-cyan-400 rounded-2xl opacity-0 group-hover:opacity-30 transition-opacity animate-pulse"></div>
                       </div>
                     </div>
                   </div>
                 </div>
 
-                {/* Advanced floating metric cards */}
+                {/* Advanced AI Metric Cards */}
                 <ParallaxSection speed={0.3}>
                   <div className="absolute top-16 left-8 group">
-                    <div className="bg-white/90 backdrop-blur-lg rounded-3xl shadow-2xl p-6 hover:shadow-3xl transition-all duration-500 transform hover:scale-105 border border-white/20">
-                      <div className="flex items-center space-x-4 mb-2">
-                        <div className="w-14 h-14 bg-gradient-to-r from-emerald-400 to-teal-500 rounded-2xl flex items-center justify-center shadow-lg">
-                          <TrendingUp className="h-7 w-7 text-white" />
+                    <div className="bg-gradient-to-br from-white/95 to-white/85 backdrop-blur-lg rounded-3xl shadow-2xl p-6 hover:shadow-3xl transition-all duration-500 transform hover:scale-105 border border-emerald-300/30">
+                      <div className="flex items-center space-x-4 mb-3">
+                        <div className="w-14 h-14 bg-gradient-to-br from-emerald-400 to-teal-500 rounded-2xl flex items-center justify-center shadow-lg relative">
+                          <TrendingUp className="h-7 w-7 text-white drop-shadow-lg" />
+                          <div className="absolute inset-0 bg-emerald-400 rounded-2xl opacity-0 group-hover:opacity-30 animate-pulse"></div>
                         </div>
                         <div>
-                          <div className="text-sm font-semibold text-slate-600 uppercase tracking-wide">Retour sur Investissement</div>
-                          <div className="text-3xl font-black text-emerald-600">
+                          <div className="text-xs font-semibold text-emerald-700 uppercase tracking-wider mb-1">AI-Powered ROI</div>
+                          <div className="text-3xl font-black text-emerald-600 leading-none">
                             <AnimatedCounter end={450} suffix="%" />
                           </div>
                         </div>
                       </div>
-                      <div className="w-full bg-emerald-100 rounded-full h-2 mt-3">
-                        <div className="bg-gradient-to-r from-emerald-400 to-teal-500 h-2 rounded-full animate-pulse" style={{width: '95%'}}></div>
+                      <div className="w-full bg-gradient-to-r from-emerald-100 to-teal-100 rounded-full h-2 relative overflow-hidden">
+                        <div className="absolute inset-0 bg-gradient-to-r from-emerald-400 to-teal-500 h-full rounded-full animate-pulse shadow-lg" style={{width: '95%'}}></div>
+                        <div className="absolute top-0 left-0 w-full h-full bg-gradient-to-r from-transparent via-white/30 to-transparent animate-shimmer"></div>
                       </div>
                     </div>
                   </div>
@@ -281,20 +455,22 @@ const HomePage = () => {
 
                 <ParallaxSection speed={0.4}>
                   <div className="absolute top-48 right-4 group">
-                    <div className="bg-white/90 backdrop-blur-lg rounded-3xl shadow-2xl p-6 hover:shadow-3xl transition-all duration-500 transform hover:scale-105 border border-white/20">
-                      <div className="flex items-center space-x-4 mb-2">
-                        <div className="w-14 h-14 bg-gradient-to-r from-blue-400 to-cyan-500 rounded-2xl flex items-center justify-center shadow-lg">
-                          <Users className="h-7 w-7 text-white" />
+                    <div className="bg-gradient-to-br from-white/95 to-white/85 backdrop-blur-lg rounded-3xl shadow-2xl p-6 hover:shadow-3xl transition-all duration-500 transform hover:scale-105 border border-blue-300/30">
+                      <div className="flex items-center space-x-4 mb-3">
+                        <div className="w-14 h-14 bg-gradient-to-br from-blue-400 to-cyan-500 rounded-2xl flex items-center justify-center shadow-lg relative">
+                          <Users className="h-7 w-7 text-white drop-shadow-lg" />
+                          <div className="absolute inset-0 bg-blue-400 rounded-2xl opacity-0 group-hover:opacity-30 animate-pulse"></div>
                         </div>
                         <div>
-                          <div className="text-sm font-semibold text-slate-600 uppercase tracking-wide">Génération de Leads</div>
-                          <div className="text-3xl font-black text-blue-600">
+                          <div className="text-xs font-semibold text-blue-700 uppercase tracking-wider mb-1">Smart Lead Gen</div>
+                          <div className="text-3xl font-black text-blue-600 leading-none">
                             +<AnimatedCounter end={300} suffix="%" />
                           </div>
                         </div>
                       </div>
-                      <div className="w-full bg-blue-100 rounded-full h-2 mt-3">
-                        <div className="bg-gradient-to-r from-blue-400 to-cyan-500 h-2 rounded-full animate-pulse" style={{width: '85%'}}></div>
+                      <div className="w-full bg-gradient-to-r from-blue-100 to-cyan-100 rounded-full h-2 relative overflow-hidden">
+                        <div className="absolute inset-0 bg-gradient-to-r from-blue-400 to-cyan-500 h-full rounded-full animate-pulse shadow-lg" style={{width: '85%'}}></div>
+                        <div className="absolute top-0 left-0 w-full h-full bg-gradient-to-r from-transparent via-white/30 to-transparent animate-shimmer"></div>
                       </div>
                     </div>
                   </div>
@@ -302,64 +478,29 @@ const HomePage = () => {
 
                 <ParallaxSection speed={0.2}>
                   <div className="absolute bottom-20 left-16 group">
-                    <div className="bg-white/90 backdrop-blur-lg rounded-3xl shadow-2xl p-6 hover:shadow-3xl transition-all duration-500 transform hover:scale-105 border border-white/20">
-                      <div className="flex items-center space-x-4 mb-2">
-                        <div className="w-14 h-14 bg-gradient-to-r from-purple-400 to-pink-500 rounded-2xl flex items-center justify-center shadow-lg">
-                          <Zap className="h-7 w-7 text-white" />
+                    <div className="bg-gradient-to-br from-white/95 to-white/85 backdrop-blur-lg rounded-3xl shadow-2xl p-6 hover:shadow-3xl transition-all duration-500 transform hover:scale-105 border border-purple-300/30">
+                      <div className="flex items-center space-x-4 mb-3">
+                        <div className="w-14 h-14 bg-gradient-to-br from-purple-400 to-pink-500 rounded-2xl flex items-center justify-center shadow-lg relative">
+                          <Brain className="h-7 w-7 text-white drop-shadow-lg" />
+                          <div className="absolute inset-0 bg-purple-400 rounded-2xl opacity-0 group-hover:opacity-30 animate-pulse"></div>
                         </div>
                         <div>
-                          <div className="text-sm font-semibold text-slate-600 uppercase tracking-wide">Automatisation IA</div>
-                          <div className="text-3xl font-black text-purple-600">
+                          <div className="text-xs font-semibold text-purple-700 uppercase tracking-wider mb-1">AI Automation</div>
+                          <div className="text-3xl font-black text-purple-600 leading-none">
                             <AnimatedCounter end={90} suffix="%" />
                           </div>
                         </div>
                       </div>
-                      <div className="w-full bg-purple-100 rounded-full h-2 mt-3">
-                        <div className="bg-gradient-to-r from-purple-400 to-pink-500 h-2 rounded-full animate-pulse" style={{width: '90%'}}></div>
+                      <div className="w-full bg-gradient-to-r from-purple-100 to-pink-100 rounded-full h-2 relative overflow-hidden">
+                        <div className="absolute inset-0 bg-gradient-to-r from-purple-400 to-pink-500 h-full rounded-full animate-pulse shadow-lg" style={{width: '90%'}}></div>
+                        <div className="absolute top-0 left-0 w-full h-full bg-gradient-to-r from-transparent via-white/30 to-transparent animate-shimmer"></div>
                       </div>
                     </div>
                   </div>
                 </ParallaxSection>
 
-                <ParallaxSection speed={0.5}>
-                  <div className="absolute bottom-32 right-12 group">
-                    <div className="bg-white/90 backdrop-blur-lg rounded-3xl shadow-2xl p-6 hover:shadow-3xl transition-all duration-500 transform hover:scale-105 border border-white/20">
-                      <div className="flex items-center space-x-4 mb-2">
-                        <div className="w-14 h-14 bg-gradient-to-r from-orange-400 to-red-500 rounded-2xl flex items-center justify-center shadow-lg">
-                          <Target className="h-7 w-7 text-white" />
-                        </div>
-                        <div>
-                          <div className="text-sm font-semibold text-slate-600 uppercase tracking-wide">Taux de Conversion</div>
-                          <div className="text-3xl font-black text-orange-600">
-                            +<AnimatedCounter end={250} suffix="%" />
-                          </div>
-                        </div>
-                      </div>
-                      <div className="w-full bg-orange-100 rounded-full h-2 mt-3">
-                        <div className="bg-gradient-to-r from-orange-400 to-red-500 h-2 rounded-full animate-pulse" style={{width: '88%'}}></div>
-                      </div>
-                    </div>
-                  </div>
-                </ParallaxSection>
-
-                {/* Floating particles for extra dynamism */}
-                <div className="absolute inset-0 pointer-events-none">
-                  {[...Array(12)].map((_, i) => (
-                    <div
-                      key={i}
-                      className="absolute w-2 h-2 bg-gradient-to-r from-blue-400 to-purple-500 rounded-full opacity-40 animate-float"
-                      style={{
-                        left: `${Math.random() * 100}%`,
-                        top: `${Math.random() * 100}%`,
-                        animationDelay: `${Math.random() * 3}s`,
-                        animationDuration: `${2 + Math.random() * 3}s`
-                      }}
-                    />
-                  ))}
-                </div>
-
-                {/* Background glow effect */}
-                <div className="absolute inset-0 bg-gradient-to-r from-blue-600/10 via-purple-600/15 to-pink-600/10 rounded-full blur-3xl animate-pulse"></div>
+                {/* Holographic effect */}
+                <div className="absolute inset-0 bg-gradient-to-r from-blue-600/5 via-purple-600/10 to-cyan-600/5 rounded-full blur-3xl animate-pulse pointer-events-none"></div>
               </div>
             </ScrollReveal>
           </div>
