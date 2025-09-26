@@ -347,7 +347,7 @@ const HomePage = () => {
                             />
                           </svg>
                           
-                          {/* NEOMARK Text integrated in circle */}
+                            {/* Texte NEOMARK_AGENCY integrated in circle */}
                           <div className="text-center">
                             <div className="text-white font-black text-sm leading-none mb-1 tracking-wide">
                               <span className="text-white drop-shadow-lg">NEO</span>
@@ -357,7 +357,7 @@ const HomePage = () => {
                               <span className="text-white drop-shadow-lg">K</span>
                             </div>
                             <div className="text-[10px] font-bold tracking-widest text-cyan-200 opacity-90 drop-shadow">
-                              AGENCY
+                              _AGENCY
                             </div>
                           </div>
                           
