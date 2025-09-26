@@ -34,8 +34,55 @@ const Header = () => {
         <div className="flex items-center justify-between">
           {/* Logo */}
           <Link to="/" className="flex items-center space-x-3 group">
-            <div className="w-10 h-10 bg-gradient-to-r from-blue-600 to-purple-600 rounded-xl flex items-center justify-center group-hover:scale-105 transition-transform">
-              <span className="text-white font-bold text-lg">N</span>
+            <div className="w-10 h-10 bg-gradient-to-r from-blue-600 to-purple-600 rounded-xl flex items-center justify-center group-hover:scale-105 transition-transform shadow-lg">
+              {/* Logo SVG intégré */}
+              <div className="text-center scale-90">
+                {/* Symbole cerveau simplifié pour le header */}
+                <svg 
+                  viewBox="0 0 24 16" 
+                  className="h-3 w-6"
+                  fill="none" 
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <defs>
+                    <linearGradient id="headerBrainGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stopColor="#22d3ee" />
+                      <stop offset="100%" stopColor="#a855f7" />
+                    </linearGradient>
+                  </defs>
+                  
+                  {/* Left brain hemisphere */}
+                  <path 
+                    d="M6 4C3 4 2 6 3 8C4 10 6 11 9 10C12 9 14 8 15 6C16 4 13 3 11 4C9 5 8 4 7 3C6 2 5 3 6 4Z" 
+                    stroke="url(#headerBrainGradient)" 
+                    strokeWidth="1" 
+                    fill="url(#headerBrainGradient)"
+                    fillOpacity="0.3"
+                  />
+                  
+                  {/* Right brain hemisphere */}
+                  <path 
+                    d="M18 4C21 4 22 6 21 8C20 10 18 11 15 10C12 9 10 8 9 6C8 4 11 3 13 4C15 5 16 4 17 3C18 2 19 3 18 4Z" 
+                    stroke="url(#headerBrainGradient)" 
+                    strokeWidth="1" 
+                    fill="url(#headerBrainGradient)"
+                    fillOpacity="0.3"
+                  />
+                  
+                  {/* Neural connections */}
+                  <path 
+                    d="M9 6C10 7 11 7 12 6M12 6C13 7 14 7 15 6" 
+                    stroke="url(#headerBrainGradient)" 
+                    strokeWidth="0.8" 
+                    strokeLinecap="round"
+                  />
+                </svg>
+                
+                {/* Texte N miniaturisé */}
+                <div className="text-white text-[8px] font-black leading-none mt-0.5">
+                  N
+                </div>
+              </div>
             </div>
             <div className="hidden sm:block">
               <span className="text-xl font-bold bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
