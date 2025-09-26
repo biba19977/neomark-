@@ -260,10 +260,10 @@ const HomePage = () => {
                 <Award className="h-5 w-5 mr-2" />
                 Nos Expertises
               </Badge>
-              <h2 className="text-5xl lg:text-7xl font-black text-slate-900 mb-8 text-glow">
-                Solutions Digitales <span className="bg-gradient-to-r from-purple-600 to-pink-600 bg-clip-text text-transparent">Complètes</span>
+              <h2 className="text-5xl lg:text-7xl font-black text-white mb-8 text-glow">
+                Solutions Digitales <span className="bg-gradient-to-r from-cyan-400 to-pink-400 bg-clip-text text-transparent">Complètes</span>
               </h2>
-              <p className="text-2xl text-slate-600 max-w-4xl mx-auto leading-relaxed">
+              <p className="text-2xl text-gray-100 max-w-4xl mx-auto leading-relaxed">
                 De la création de votre présence en ligne aux solutions d'automatisation avancées avec IA, 
                 nous accompagnons votre transformation digitale.
               </p>
