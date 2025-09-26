@@ -156,72 +156,168 @@ const HomePage = () => {
               </div>
             </ScrollReveal>
 
-            {/* Right Column - 3D Visual */}
+            {/* Right Column - Advanced 3D Visual */}
             <ScrollReveal direction="right" delay={400}>
-              <div className="relative h-96 lg:h-[600px]">
-                {/* Central rotating element */}
+              <div className="relative h-96 lg:h-[700px] overflow-hidden">
+                {/* Main rotating ecosystem */}
                 <div className="absolute inset-0 flex items-center justify-center">
                   <div className="relative">
-                    {/* Outer rotating ring */}
-                    <div className="w-80 h-80 border-4 border-blue-300 rounded-full animate-spin-slow opacity-30"></div>
-                    
-                    {/* Middle ring */}
-                    <div className="absolute inset-6 border-2 border-purple-400 rounded-full animate-spin-slow animation-delay-2000 opacity-50" style={{animationDirection: 'reverse'}}></div>
-                    
-                    {/* Center core */}
-                    <div className="absolute inset-24 bg-gradient-to-r from-blue-500 to-purple-600 rounded-full shadow-2xl flex items-center justify-center animate-pulse-glow">
-                      <span className="text-6xl font-black text-white animate-bounce">N</span>
+                    {/* Outer orbital rings */}
+                    <div className="absolute inset-0 w-96 h-96">
+                      {/* Ring 1 - Outer most */}
+                      <div className="absolute inset-0 border-2 border-gradient-to-r from-blue-400 to-purple-500 rounded-full animate-spin-slow opacity-30" 
+                           style={{animationDuration: '30s'}}></div>
+                      
+                      {/* Ring 2 - Middle */}
+                      <div className="absolute inset-8 border-2 border-gradient-to-r from-purple-400 to-pink-500 rounded-full animate-spin-slow opacity-40" 
+                           style={{animationDuration: '20s', animationDirection: 'reverse'}}></div>
+                      
+                      {/* Ring 3 - Inner */}
+                      <div className="absolute inset-16 border-3 border-gradient-to-r from-cyan-400 to-blue-500 rounded-full animate-spin-slow opacity-50" 
+                           style={{animationDuration: '15s'}}></div>
                     </div>
                     
-                    {/* Floating orbs */}
-                    <div className="absolute -top-4 -right-4 w-16 h-16 bg-gradient-to-r from-green-400 to-emerald-500 rounded-full animate-float shadow-lg opacity-80"></div>
-                    <div className="absolute -bottom-6 -left-6 w-12 h-12 bg-gradient-to-r from-yellow-400 to-orange-500 rounded-full animate-float-delayed shadow-lg opacity-80"></div>
-                    <div className="absolute top-1/2 -right-8 w-8 h-8 bg-gradient-to-r from-pink-400 to-rose-500 rounded-full animate-float animation-delay-1000 shadow-lg opacity-80"></div>
+                    {/* Central core with pulsing effect */}
+                    <div className="absolute inset-0 w-96 h-96 flex items-center justify-center">
+                      <div className="relative w-32 h-32 bg-gradient-to-r from-blue-600 via-purple-600 to-pink-600 rounded-full shadow-2xl animate-pulse-glow">
+                        <div className="absolute inset-2 bg-gradient-to-r from-blue-500 to-purple-700 rounded-full flex items-center justify-center">
+                          <span className="text-4xl font-black text-white animate-bounce">N</span>
+                        </div>
+                        
+                        {/* Inner glow rings */}
+                        <div className="absolute -inset-4 bg-gradient-to-r from-blue-400 to-purple-500 rounded-full opacity-20 animate-ping"></div>
+                        <div className="absolute -inset-8 bg-gradient-to-r from-purple-400 to-pink-500 rounded-full opacity-10 animate-ping animation-delay-1000"></div>
+                      </div>
+                    </div>
+                    
+                    {/* Orbiting satellites with improved positioning */}
+                    <div className="absolute inset-0 w-96 h-96 animate-spin-slow" style={{animationDuration: '40s'}}>
+                      {/* Satellite 1 - Top */}
+                      <div className="absolute -top-8 left-1/2 transform -translate-x-1/2 w-16 h-16 bg-gradient-to-r from-emerald-400 to-teal-500 rounded-2xl shadow-xl flex items-center justify-center animate-float">
+                        <TrendingUp className="h-8 w-8 text-white" />
+                      </div>
+                      
+                      {/* Satellite 2 - Right */}
+                      <div className="absolute top-1/2 -right-8 transform -translate-y-1/2 w-14 h-14 bg-gradient-to-r from-orange-400 to-red-500 rounded-2xl shadow-xl flex items-center justify-center animate-float-delayed">
+                        <Zap className="h-7 w-7 text-white" />
+                      </div>
+                      
+                      {/* Satellite 3 - Bottom */}
+                      <div className="absolute -bottom-8 left-1/2 transform -translate-x-1/2 w-12 h-12 bg-gradient-to-r from-pink-400 to-rose-500 rounded-2xl shadow-xl flex items-center justify-center animate-float">
+                        <Users className="h-6 w-6 text-white" />
+                      </div>
+                      
+                      {/* Satellite 4 - Left */}
+                      <div className="absolute top-1/2 -left-8 transform -translate-y-1/2 w-14 h-14 bg-gradient-to-r from-cyan-400 to-blue-500 rounded-2xl shadow-xl flex items-center justify-center animate-float-delayed">
+                        <Brain className="h-7 w-7 text-white" />
+                      </div>
+                    </div>
                   </div>
                 </div>
 
-                {/* Floating metric cards */}
-                <ParallaxSection speed={0.2}>
-                  <div className="absolute top-12 left-8 bg-white rounded-2xl shadow-2xl p-6 animate-float card-glass hover-lift">
-                    <div className="flex items-center space-x-3">
-                      <div className="w-12 h-12 bg-gradient-to-r from-green-400 to-emerald-500 rounded-xl flex items-center justify-center">
-                        <TrendingUp className="h-6 w-6 text-white" />
-                      </div>
-                      <div>
-                        <div className="font-bold text-slate-800">ROI</div>
-                        <div className="text-2xl font-black text-green-600">+450%</div>
-                      </div>
-                    </div>
-                  </div>
-                </ParallaxSection>
-
+                {/* Advanced floating metric cards */}
                 <ParallaxSection speed={0.3}>
-                  <div className="absolute top-40 right-12 bg-white rounded-2xl shadow-2xl p-6 animate-float-delayed card-glass hover-lift">
-                    <div className="flex items-center space-x-3">
-                      <div className="w-12 h-12 bg-gradient-to-r from-blue-400 to-cyan-500 rounded-xl flex items-center justify-center">
-                        <Users className="h-6 w-6 text-white" />
+                  <div className="absolute top-16 left-8 group">
+                    <div className="bg-white/90 backdrop-blur-lg rounded-3xl shadow-2xl p-6 hover:shadow-3xl transition-all duration-500 transform hover:scale-105 border border-white/20">
+                      <div className="flex items-center space-x-4 mb-2">
+                        <div className="w-14 h-14 bg-gradient-to-r from-emerald-400 to-teal-500 rounded-2xl flex items-center justify-center shadow-lg">
+                          <TrendingUp className="h-7 w-7 text-white" />
+                        </div>
+                        <div>
+                          <div className="text-sm font-semibold text-slate-600 uppercase tracking-wide">Retour sur Investissement</div>
+                          <div className="text-3xl font-black text-emerald-600">
+                            <AnimatedCounter end={450} suffix="%" />
+                          </div>
+                        </div>
                       </div>
-                      <div>
-                        <div className="font-bold text-slate-800">Leads</div>
-                        <div className="text-2xl font-black text-blue-600">+300%</div>
+                      <div className="w-full bg-emerald-100 rounded-full h-2 mt-3">
+                        <div className="bg-gradient-to-r from-emerald-400 to-teal-500 h-2 rounded-full animate-pulse" style={{width: '95%'}}></div>
                       </div>
                     </div>
                   </div>
                 </ParallaxSection>
 
                 <ParallaxSection speed={0.4}>
-                  <div className="absolute bottom-24 left-16 bg-white rounded-2xl shadow-2xl p-6 animate-float card-glass hover-lift">
-                    <div className="flex items-center space-x-3">
-                      <div className="w-12 h-12 bg-gradient-to-r from-purple-400 to-pink-500 rounded-xl flex items-center justify-center">
-                        <Zap className="h-6 w-6 text-white" />
+                  <div className="absolute top-48 right-4 group">
+                    <div className="bg-white/90 backdrop-blur-lg rounded-3xl shadow-2xl p-6 hover:shadow-3xl transition-all duration-500 transform hover:scale-105 border border-white/20">
+                      <div className="flex items-center space-x-4 mb-2">
+                        <div className="w-14 h-14 bg-gradient-to-r from-blue-400 to-cyan-500 rounded-2xl flex items-center justify-center shadow-lg">
+                          <Users className="h-7 w-7 text-white" />
+                        </div>
+                        <div>
+                          <div className="text-sm font-semibold text-slate-600 uppercase tracking-wide">Génération de Leads</div>
+                          <div className="text-3xl font-black text-blue-600">
+                            +<AnimatedCounter end={300} suffix="%" />
+                          </div>
+                        </div>
                       </div>
-                      <div>
-                        <div className="font-bold text-slate-800">Automatisation</div>
-                        <div className="text-2xl font-black text-purple-600">90%</div>
+                      <div className="w-full bg-blue-100 rounded-full h-2 mt-3">
+                        <div className="bg-gradient-to-r from-blue-400 to-cyan-500 h-2 rounded-full animate-pulse" style={{width: '85%'}}></div>
                       </div>
                     </div>
                   </div>
                 </ParallaxSection>
+
+                <ParallaxSection speed={0.2}>
+                  <div className="absolute bottom-20 left-16 group">
+                    <div className="bg-white/90 backdrop-blur-lg rounded-3xl shadow-2xl p-6 hover:shadow-3xl transition-all duration-500 transform hover:scale-105 border border-white/20">
+                      <div className="flex items-center space-x-4 mb-2">
+                        <div className="w-14 h-14 bg-gradient-to-r from-purple-400 to-pink-500 rounded-2xl flex items-center justify-center shadow-lg">
+                          <Zap className="h-7 w-7 text-white" />
+                        </div>
+                        <div>
+                          <div className="text-sm font-semibold text-slate-600 uppercase tracking-wide">Automatisation IA</div>
+                          <div className="text-3xl font-black text-purple-600">
+                            <AnimatedCounter end={90} suffix="%" />
+                          </div>
+                        </div>
+                      </div>
+                      <div className="w-full bg-purple-100 rounded-full h-2 mt-3">
+                        <div className="bg-gradient-to-r from-purple-400 to-pink-500 h-2 rounded-full animate-pulse" style={{width: '90%'}}></div>
+                      </div>
+                    </div>
+                  </div>
+                </ParallaxSection>
+
+                <ParallaxSection speed={0.5}>
+                  <div className="absolute bottom-32 right-12 group">
+                    <div className="bg-white/90 backdrop-blur-lg rounded-3xl shadow-2xl p-6 hover:shadow-3xl transition-all duration-500 transform hover:scale-105 border border-white/20">
+                      <div className="flex items-center space-x-4 mb-2">
+                        <div className="w-14 h-14 bg-gradient-to-r from-orange-400 to-red-500 rounded-2xl flex items-center justify-center shadow-lg">
+                          <Target className="h-7 w-7 text-white" />
+                        </div>
+                        <div>
+                          <div className="text-sm font-semibold text-slate-600 uppercase tracking-wide">Taux de Conversion</div>
+                          <div className="text-3xl font-black text-orange-600">
+                            +<AnimatedCounter end={250} suffix="%" />
+                          </div>
+                        </div>
+                      </div>
+                      <div className="w-full bg-orange-100 rounded-full h-2 mt-3">
+                        <div className="bg-gradient-to-r from-orange-400 to-red-500 h-2 rounded-full animate-pulse" style={{width: '88%'}}></div>
+                      </div>
+                    </div>
+                  </div>
+                </ParallaxSection>
+
+                {/* Floating particles for extra dynamism */}
+                <div className="absolute inset-0 pointer-events-none">
+                  {[...Array(12)].map((_, i) => (
+                    <div
+                      key={i}
+                      className="absolute w-2 h-2 bg-gradient-to-r from-blue-400 to-purple-500 rounded-full opacity-40 animate-float"
+                      style={{
+                        left: `${Math.random() * 100}%`,
+                        top: `${Math.random() * 100}%`,
+                        animationDelay: `${Math.random() * 3}s`,
+                        animationDuration: `${2 + Math.random() * 3}s`
+                      }}
+                    />
+                  ))}
+                </div>
+
+                {/* Background glow effect */}
+                <div className="absolute inset-0 bg-gradient-to-r from-blue-600/10 via-purple-600/15 to-pink-600/10 rounded-full blur-3xl animate-pulse"></div>
               </div>
             </ScrollReveal>
           </div>
