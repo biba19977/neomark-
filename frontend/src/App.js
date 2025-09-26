@@ -7,6 +7,7 @@ import HomePage from "./pages/HomePage";
 import ServicesBasePage from "./pages/ServicesBasePage";
 import ServicesPremiumPage from "./pages/ServicesPremiumPage";
 import ContactPage from "./pages/ContactPage";
+import ColorPalettePage from "./pages/ColorPalettePage";
 import "./App.css";
 
 function App() {
@@ -20,6 +21,7 @@ function App() {
             <Route path="/services-base" element={<ServicesBasePage />} />
             <Route path="/services-premium" element={<ServicesPremiumPage />} />
             <Route path="/contact" element={<ContactPage />} />
+            <Route path="/palette-couleurs" element={<ColorPalettePage />} />
           </Routes>
         </main>
         <Footer />
