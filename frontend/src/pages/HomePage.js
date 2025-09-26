@@ -229,8 +229,29 @@ const HomePage = () => {
       </section>
 
       {/* Services Overview */}
-      <section className="py-32 bg-white relative">
-        <MorphingBackground className="absolute inset-0 opacity-30" />
+      <section className="py-32 bg-gradient-to-br from-indigo-900 via-purple-900 to-pink-900 relative overflow-hidden">
+        {/* Animated gradient overlay */}
+        <div className="absolute inset-0 bg-gradient-to-r from-blue-600/20 via-purple-600/30 to-pink-600/20 animate-gradient"></div>
+        
+        {/* Geometric pattern overlay */}
+        <div className="absolute inset-0 opacity-10" 
+             style={{
+               backgroundImage: `radial-gradient(circle at 25% 25%, #6366f1 2px, transparent 2px),
+                               radial-gradient(circle at 75% 75%, #8b5cf6 1px, transparent 1px),
+                               radial-gradient(circle at 50% 50%, #ec4899 1.5px, transparent 1.5px)`,
+               backgroundSize: '50px 50px, 80px 80px, 60px 60px'
+             }}>
+        </div>
+        
+        {/* Floating elements */}
+        <div className="absolute inset-0 pointer-events-none">
+          <div className="absolute top-20 left-20 w-32 h-32 bg-gradient-to-r from-cyan-400 to-blue-500 rounded-full opacity-20 animate-float blur-xl"></div>
+          <div className="absolute top-40 right-32 w-24 h-24 bg-gradient-to-r from-purple-400 to-pink-500 rounded-full opacity-25 animate-float-delayed blur-lg"></div>
+          <div className="absolute bottom-32 left-1/3 w-20 h-20 bg-gradient-to-r from-green-400 to-emerald-500 rounded-full opacity-20 animate-float blur-lg"></div>
+          <div className="absolute top-1/3 right-1/4 w-28 h-28 bg-gradient-to-r from-yellow-400 to-orange-500 rounded-full opacity-15 animate-float-delayed blur-xl"></div>
+        </div>
+        
+        <MorphingBackground className="absolute inset-0 opacity-20" />
         
         <div className="relative max-w-7xl mx-auto px-6 z-10">
           <ScrollReveal delay={200}>
