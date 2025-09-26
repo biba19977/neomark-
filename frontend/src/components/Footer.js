@@ -127,7 +127,7 @@ const Footer = () => {
         <div className="max-w-7xl mx-auto px-6 py-6">
           <div className="flex flex-col md:flex-row items-center justify-between">
             <p className="text-slate-400 text-sm">
-              © {currentYear} {agencyInfo.name}. Tous droits réservés.
+              © {currentYear} {agencyInfo.name.replace('_', ' ')}. Tous droits réservés.
             </p>
             <div className="flex space-x-6 mt-4 md:mt-0">
               <a href="#" className="text-slate-400 hover:text-white text-sm transition-colors">
