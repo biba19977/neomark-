@@ -8,6 +8,7 @@ import ServicesBasePage from "./pages/ServicesBasePage";
 import ServicesPremiumPage from "./pages/ServicesPremiumPage";
 import ContactPage from "./pages/ContactPage";
 import ColorPalettePage from "./pages/ColorPalettePage";
+import BrandMockupPage from "./pages/BrandMockupPage";
 import "./App.css";
 
 function App() {
