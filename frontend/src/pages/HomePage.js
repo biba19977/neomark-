@@ -180,8 +180,50 @@ const HomePage = () => {
                     {/* Central core with pulsing effect */}
                     <div className="absolute inset-0 w-96 h-96 flex items-center justify-center">
                       <div className="relative w-32 h-32 bg-gradient-to-r from-blue-600 via-purple-600 to-pink-600 rounded-full shadow-2xl animate-pulse-glow">
-                        <div className="absolute inset-2 bg-gradient-to-r from-blue-500 to-purple-700 rounded-full flex items-center justify-center">
-                          <span className="text-4xl font-black text-white animate-bounce">N</span>
+                        <div className="absolute inset-2 bg-gradient-to-r from-blue-500 to-purple-700 rounded-full flex items-center justify-center overflow-hidden">
+                          {/* Logo SVG intégré */}
+                          <div className="text-center scale-75">
+                            {/* Symbole cerveau */}
+                            <svg 
+                              viewBox="0 0 60 30" 
+                              className="h-6 w-12 mx-auto mb-1"
+                              fill="none" 
+                              xmlns="http://www.w3.org/2000/svg"
+                            >
+                              <path 
+                                d="M15 8C10 8 8 12 10 16C12 20 15 22 20 20C25 18 28 16 30 12C32 8 28 6 25 8C22 10 20 8 18 6C16 4 14 6 15 8Z" 
+                                stroke="white" 
+                                strokeWidth="1.5" 
+                                fill="none"
+                              />
+                              <path 
+                                d="M45 8C50 8 52 12 50 16C48 20 45 22 40 20C35 18 32 16 30 12C28 8 32 6 35 8C38 10 40 8 42 6C44 4 46 6 45 8Z" 
+                                stroke="white" 
+                                strokeWidth="1.5" 
+                                fill="none"
+                              />
+                              <path 
+                                d="M20 12C22 14 25 14 28 12M32 12C35 14 38 14 40 12" 
+                                stroke="white" 
+                                strokeWidth="1" 
+                                strokeLinecap="round"
+                              />
+                            </svg>
+                            
+                            {/* Texte NEOMARK */}
+                            <div className="text-white text-xs font-black leading-none">
+                              <div className="mb-0.5">
+                                <span className="text-white">NEO</span>
+                                <span className="text-cyan-300">M</span>
+                                <span className="text-white">A</span>
+                                <span className="text-cyan-300">R</span>
+                                <span className="text-white">K</span>
+                              </div>
+                              <div className="text-[8px] font-medium tracking-wider opacity-80">
+                                AGENCY
+                              </div>
+                            </div>
+                          </div>
                         </div>
                         
                         {/* Inner glow rings */}
