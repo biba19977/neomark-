@@ -17,7 +17,7 @@ const Footer = () => {
               <div className="w-12 h-12 bg-gradient-to-r from-blue-500 to-purple-500 rounded-xl flex items-center justify-center">
                 <span className="text-white font-bold text-xl">N</span>
               </div>
-              <span className="text-2xl font-bold">{agencyInfo.name}</span>
+              <span className="text-2xl font-bold">{agencyInfo.name.replace('_', ' ')}</span>
             </div>
             <p className="text-slate-300 mb-6 max-w-md leading-relaxed">
               {agencyInfo.description}
