@@ -761,30 +761,54 @@ const ContactPage = () => {
                         />
                       </div>
                       
-                      <div>
-                        <Label>Services souhaités *</Label>
-                        <div className="grid md:grid-cols-2 gap-3 mt-3">
-                          {services.map((service) => (
-                            <label 
-                              key={service}
-                              className={`flex items-center p-3 border-2 rounded-lg cursor-pointer transition-all ${
-                                quoteForm.services.includes(service)
-                                  ? 'border-blue-500 bg-blue-50 text-blue-700'
-                                  : 'border-slate-200 hover:border-slate-300'
-                              }`}
-                            >
-                              <input
-                                type="checkbox"
-                                checked={quoteForm.services.includes(service)}
-                                onChange={() => handleServiceToggle(service)}
-                                className="sr-only"
-                              />
-                              <CheckCircle className={`h-5 w-5 mr-3 ${
-                                quoteForm.services.includes(service) ? 'text-blue-600' : 'text-slate-400'
-                              }`} />
-                              <span className="text-sm font-medium">{service}</span>
-                            </label>
-                          ))}
+                      <div className="group">
+                        <Label className="text-pink-400 font-bold flex items-center mb-4">
+                          <Brain className="h-5 w-5 mr-2" />
+                          Modules IA Sélectionnés *
+                        </Label>
+                        <div className="grid md:grid-cols-2 gap-4">
+                          {services.map((service, index) => {
+                            const colors = [
+                              'from-cyan-400 to-blue-500',
+                              'from-blue-400 to-purple-500', 
+                              'from-purple-400 to-pink-500',
+                              'from-pink-400 to-red-500',
+                              'from-red-400 to-orange-500',
+                              'from-orange-400 to-yellow-500',
+                              'from-yellow-400 to-green-500',
+                              'from-green-400 to-emerald-500',
+                              'from-emerald-400 to-cyan-500'
+                            ];
+                            const colorClass = colors[index % colors.length];
+                            
+                            return (
+                              <label 
+                                key={service}
+                                className={`group/item flex items-center p-4 border-2 rounded-2xl cursor-pointer transition-all duration-500 transform hover:scale-105 ${
+                                  quoteForm.services.includes(service)
+                                    ? `border-cyan-400/70 bg-gradient-to-r ${colorClass} bg-opacity-20 text-white shadow-lg`
+                                    : 'border-slate-600/30 bg-white/10 backdrop-blur-sm hover:border-cyan-400/50 text-slate-300 hover:text-white'
+                                }`}
+                              >
+                                <input
+                                  type="checkbox"
+                                  checked={quoteForm.services.includes(service)}
+                                  onChange={() => handleServiceToggle(service)}
+                                  className="sr-only"
+                                />
+                                <div className={`w-6 h-6 rounded-full mr-4 flex items-center justify-center transition-all duration-300 ${
+                                  quoteForm.services.includes(service) 
+                                    ? `bg-gradient-to-r ${colorClass} shadow-lg` 
+                                    : 'bg-slate-600/50 group-hover/item:bg-cyan-400/50'
+                                }`}>
+                                  <CheckCircle className={`h-4 w-4 ${
+                                    quoteForm.services.includes(service) ? 'text-white' : 'text-transparent'
+                                  }`} />
+                                </div>
+                                <span className="font-medium">{service}</span>
+                              </label>
+                            );
+                          })}
                         </div>
                       </div>
                       
