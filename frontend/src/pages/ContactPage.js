@@ -812,35 +812,41 @@ const ContactPage = () => {
                         </div>
                       </div>
                       
-                      <div className="grid md:grid-cols-2 gap-6">
-                        <div>
-                          <Label htmlFor="quote-budget">Budget estimé</Label>
+                      <div className="grid md:grid-cols-2 gap-8">
+                        <div className="group">
+                          <Label htmlFor="quote-budget" className="text-emerald-400 font-bold flex items-center mb-3">
+                            <Database className="h-4 w-4 mr-2" />
+                            Allocation Budgétaire IA
+                          </Label>
                           <Select 
                             value={quoteForm.budget} 
                             onValueChange={(value) => setQuoteForm({...quoteForm, budget: value})}
                           >
-                            <SelectTrigger className="mt-2">
-                              <SelectValue placeholder="Sélectionnez votre budget" />
+                            <SelectTrigger className="bg-white/10 border-emerald-400/30 text-white focus:border-emerald-400 focus:ring-emerald-400/50 rounded-xl py-3 px-4 font-medium backdrop-blur-sm group-hover:bg-white/15 transition-all duration-300">
+                              <SelectValue placeholder="Définissez votre enveloppe d'investissement" />
                             </SelectTrigger>
-                            <SelectContent>
+                            <SelectContent className="bg-slate-900 border-emerald-400/30 text-white backdrop-blur-lg">
                               {budgetRanges.map((range) => (
-                                <SelectItem key={range} value={range}>{range}</SelectItem>
+                                <SelectItem key={range} value={range} className="hover:bg-emerald-500/20">💰 {range}</SelectItem>
                               ))}
                             </SelectContent>
                           </Select>
                         </div>
-                        <div>
-                          <Label htmlFor="quote-timeline">Délai souhaité</Label>
+                        <div className="group">
+                          <Label htmlFor="quote-timeline" className="text-orange-400 font-bold flex items-center mb-3">
+                            <Clock className="h-4 w-4 mr-2" />
+                            Chronologie d'Exécution
+                          </Label>
                           <Select 
                             value={quoteForm.timeline} 
                             onValueChange={(value) => setQuoteForm({...quoteForm, timeline: value})}
                           >
-                            <SelectTrigger className="mt-2">
-                              <SelectValue placeholder="Sélectionnez le délai" />
+                            <SelectTrigger className="bg-white/10 border-orange-400/30 text-white focus:border-orange-400 focus:ring-orange-400/50 rounded-xl py-3 px-4 font-medium backdrop-blur-sm group-hover:bg-white/15 transition-all duration-300">
+                              <SelectValue placeholder="Planifiez votre timeline d'innovation" />
                             </SelectTrigger>
-                            <SelectContent>
+                            <SelectContent className="bg-slate-900 border-orange-400/30 text-white backdrop-blur-lg">
                               {timelineOptions.map((option) => (
-                                <SelectItem key={option} value={option}>{option}</SelectItem>
+                                <SelectItem key={option} value={option} className="hover:bg-orange-500/20">⏱️ {option}</SelectItem>
                               ))}
                             </SelectContent>
                           </Select>
