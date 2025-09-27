@@ -351,20 +351,41 @@ const ContactPage = () => {
         </div>
       </section>
 
-      {/* Contact Forms */}
-      <section className="py-20 bg-white">
+      {/* Contact Forms - Futuristic Design */}
+      <section className="relative py-32">
         <div className="max-w-7xl mx-auto px-6">
           <div className="grid lg:grid-cols-3 gap-12">
-            {/* Contact Information */}
+            {/* Contact Information - Enhanced AI Design */}
             <div className="lg:col-span-1">
-              <Card className="border-0 shadow-xl bg-gradient-to-br from-slate-900 to-blue-900 text-white sticky top-24">
-                <CardHeader>
+              <Card className="border-0 shadow-2xl bg-gradient-to-br from-slate-900/90 to-blue-900/90 backdrop-blur-lg text-white sticky top-24 border border-cyan-400/30 relative overflow-hidden">
+                {/* Animated background on the card */}
+                <div className="absolute inset-0 bg-gradient-to-r from-cyan-500/10 to-blue-500/10 opacity-0 hover:opacity-100 transition-opacity duration-500"></div>
+                
+                {/* Neural connection lines inside card */}
+                <div className="absolute inset-0 opacity-20">
+                  {[...Array(6)].map((_, i) => (
+                    <div
+                      key={i}
+                      className="absolute bg-gradient-to-r from-cyan-400/30 to-transparent w-0.5 animate-pulse"
+                      style={{
+                        left: `${20 + i * 15}%`,
+                        height: '100%',
+                        animationDelay: `${i * 0.5}s`,
+                        animationDuration: '3s'
+                      }}
+                    />
+                  ))}
+                </div>
+
+                <CardHeader className="relative z-10">
                   <CardTitle className="text-2xl font-bold mb-6 flex items-center">
-                    <MessageCircle className="h-6 w-6 mr-3" />
-                    Informations de Contact
+                    <div className="w-12 h-12 bg-gradient-to-r from-cyan-500 to-blue-600 rounded-xl flex items-center justify-center mr-4 shadow-lg">
+                      <MessageCircle className="h-6 w-6" />
+                    </div>
+                    Hub de Communication IA
                   </CardTitle>
                 </CardHeader>
-                <CardContent className="space-y-6">
+                <CardContent className="space-y-6 relative z-10">
                   <div className="flex items-start space-x-4">
                     <div className="w-10 h-10 bg-white/20 rounded-lg flex items-center justify-center flex-shrink-0">
                       <Phone className="h-5 w-5" />
