@@ -235,7 +235,7 @@ const HomePage = () => {
                 <div className="absolute inset-0 flex items-center justify-center">
                   <div className="relative">
                     {/* Outer rotating rings with AI aesthetic */}
-                    <div className="absolute inset-0 w-96 h-96">
+                    <div className="absolute inset-0 w-48 h-48 sm:w-72 sm:h-72 lg:w-96 lg:h-96">
                       {/* Ring 1 - Outer AI ring */}
                       <div className="absolute inset-0 rounded-full animate-spin-slow opacity-40" 
                            style={{
