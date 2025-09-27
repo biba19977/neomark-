@@ -682,67 +682,82 @@ const ContactPage = () => {
                       Intelligence prédictive + personnalisation avancée = solution parfaite.
                     </p>
                   </CardHeader>
-                  <CardContent>
-                    <form onSubmit={handleQuoteSubmit} className="space-y-6">
-                      <div className="grid md:grid-cols-2 gap-6">
-                        <div>
-                          <Label htmlFor="quote-name">Nom complet *</Label>
+                  <CardContent className="relative z-10">
+                    <form onSubmit={handleQuoteSubmit} className="space-y-8">
+                      <div className="grid md:grid-cols-2 gap-8">
+                        <div className="group">
+                          <Label htmlFor="quote-name" className="text-cyan-400 font-bold flex items-center mb-3">
+                            <Cpu className="h-4 w-4 mr-2" />
+                            Profil Client IA *
+                          </Label>
                           <Input
                             id="quote-name"
                             value={quoteForm.name}
                             onChange={(e) => setQuoteForm({...quoteForm, name: e.target.value})}
-                            placeholder="Votre nom complet"
+                            placeholder="Votre identité complète"
                             required
-                            className="mt-2"
+                            className="bg-white/10 border-cyan-400/30 text-white placeholder-slate-400 focus:border-cyan-400 focus:ring-cyan-400/50 rounded-xl py-3 px-4 font-medium backdrop-blur-sm group-hover:bg-white/15 transition-all duration-300"
                           />
                         </div>
-                        <div>
-                          <Label htmlFor="quote-email">Email *</Label>
+                        <div className="group">
+                          <Label htmlFor="quote-email" className="text-blue-400 font-bold flex items-center mb-3">
+                            <Globe className="h-4 w-4 mr-2" />
+                            Interface Communication *
+                          </Label>
                           <Input
                             id="quote-email"
                             type="email"
                             value={quoteForm.email}
                             onChange={(e) => setQuoteForm({...quoteForm, email: e.target.value})}
-                            placeholder="votre@email.com"
+                            placeholder="contact@votre-domaine.com"
                             required
-                            className="mt-2"
+                            className="bg-white/10 border-blue-400/30 text-white placeholder-slate-400 focus:border-blue-400 focus:ring-blue-400/50 rounded-xl py-3 px-4 font-medium backdrop-blur-sm group-hover:bg-white/15 transition-all duration-300"
                           />
                         </div>
                       </div>
                       
-                      <div className="grid md:grid-cols-2 gap-6">
-                        <div>
-                          <Label htmlFor="quote-phone">Téléphone *</Label>
+                      <div className="grid md:grid-cols-2 gap-8">
+                        <div className="group">
+                          <Label htmlFor="quote-phone" className="text-purple-400 font-bold flex items-center mb-3">
+                            <Phone className="h-4 w-4 mr-2" />
+                            Canal Direct *
+                          </Label>
                           <Input
                             id="quote-phone"
                             value={quoteForm.phone}
                             onChange={(e) => setQuoteForm({...quoteForm, phone: e.target.value})}
                             placeholder="+33 6 12 34 56 78"
                             required
-                            className="mt-2"
+                            className="bg-white/10 border-purple-400/30 text-white placeholder-slate-400 focus:border-purple-400 focus:ring-purple-400/50 rounded-xl py-3 px-4 font-medium backdrop-blur-sm group-hover:bg-white/15 transition-all duration-300"
                           />
                         </div>
-                        <div>
-                          <Label htmlFor="quote-company">Entreprise *</Label>
+                        <div className="group">
+                          <Label htmlFor="quote-company" className="text-green-400 font-bold flex items-center mb-3">
+                            <Shield className="h-4 w-4 mr-2" />
+                            Entité Business *
+                          </Label>
                           <Input
                             id="quote-company"
                             value={quoteForm.company}
                             onChange={(e) => setQuoteForm({...quoteForm, company: e.target.value})}
-                            placeholder="Nom de votre entreprise"
+                            placeholder="Nom de votre organisation"
                             required
-                            className="mt-2"
+                            className="bg-white/10 border-green-400/30 text-white placeholder-slate-400 focus:border-green-400 focus:ring-green-400/50 rounded-xl py-3 px-4 font-medium backdrop-blur-sm group-hover:bg-white/15 transition-all duration-300"
                           />
                         </div>
                       </div>
                       
-                      <div>
-                        <Label htmlFor="quote-website">Site web actuel</Label>
+                      <div className="group">
+                        <Label htmlFor="quote-website" className="text-yellow-400 font-bold flex items-center mb-3">
+                          <Globe className="h-4 w-4 mr-2" />
+                          Plateforme Digitale Actuelle
+                        </Label>
                         <Input
                           id="quote-website"
                           value={quoteForm.website}
                           onChange={(e) => setQuoteForm({...quoteForm, website: e.target.value})}
-                          placeholder="https://www.votre-site.com"
-                          className="mt-2"
+                          placeholder="https://www.votre-ecosystem-digital.com"
+                          className="bg-white/10 border-yellow-400/30 text-white placeholder-slate-400 focus:border-yellow-400 focus:ring-yellow-400/50 rounded-xl py-3 px-4 font-medium backdrop-blur-sm group-hover:bg-white/15 transition-all duration-300"
                         />
                       </div>
                       
