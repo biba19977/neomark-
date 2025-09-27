@@ -99,10 +99,10 @@ const HomePage = () => {
                   </h1>
                   
                   <div className="relative">
-                    <p className="text-3xl text-slate-700 font-bold mb-2 animate-slide-in-left animation-delay-300">
+                    <p className="text-xl sm:text-2xl lg:text-3xl text-slate-700 font-bold mb-2 animate-slide-in-left animation-delay-300">
                       {agencyInfo.tagline}
                     </p>
-                    <div className="absolute -left-4 top-0 w-1 h-full bg-gradient-to-b from-blue-500 to-purple-600 rounded-full animate-scale-in animation-delay-500"></div>
+                    <div className="absolute -left-2 sm:-left-4 top-0 w-1 h-full bg-gradient-to-b from-blue-500 to-purple-600 rounded-full animate-scale-in animation-delay-500"></div>
                   </div>
                   
                   <ScrollReveal delay={600}>
