@@ -467,32 +467,32 @@ const ContactPage = () => {
               </Card>
             </div>
 
-            {/* Forms */}
+            {/* AI-Enhanced Forms */}
             <div className="lg:col-span-2">
-              {/* Form Toggle */}
-              <div className="flex justify-center mb-8">
-                <div className="bg-slate-100 rounded-2xl p-2 inline-flex">
+              {/* Futuristic Form Toggle */}
+              <div className="flex justify-center mb-12">
+                <div className="bg-white/10 backdrop-blur-lg border border-cyan-400/30 rounded-3xl p-3 inline-flex shadow-2xl">
                   <button
                     onClick={() => setActiveForm("contact")}
-                    className={`px-6 py-3 rounded-xl font-medium transition-all duration-300 ${
+                    className={`px-8 py-4 rounded-2xl font-bold transition-all duration-500 transform ${
                       activeForm === "contact"
-                        ? "bg-white text-blue-600 shadow-md"
-                        : "text-slate-600 hover:text-slate-800"
+                        ? "bg-gradient-to-r from-cyan-500 to-blue-600 text-white shadow-lg scale-105"
+                        : "text-slate-300 hover:text-white hover:bg-white/10"
                     }`}
                   >
-                    <Mail className="h-4 w-4 mr-2 inline" />
-                    Contact Simple
+                    <Mail className="h-5 w-5 mr-3 inline" />
+                    Message IA Rapide
                   </button>
                   <button
                     onClick={() => setActiveForm("quote")}
-                    className={`px-6 py-3 rounded-xl font-medium transition-all duration-300 ${
+                    className={`px-8 py-4 rounded-2xl font-bold transition-all duration-500 transform ${
                       activeForm === "quote"
-                        ? "bg-white text-blue-600 shadow-md"
-                        : "text-slate-600 hover:text-slate-800"
+                        ? "bg-gradient-to-r from-cyan-500 to-blue-600 text-white shadow-lg scale-105"
+                        : "text-slate-300 hover:text-white hover:bg-white/10"
                     }`}
                   >
-                    <Target className="h-4 w-4 mr-2 inline" />
-                    Demande de Devis
+                    <Target className="h-5 w-5 mr-3 inline" />
+                    Devis IA Personnalisé
                   </button>
                 </div>
               </div>
