@@ -386,47 +386,47 @@ const ContactPage = () => {
                   </CardTitle>
                 </CardHeader>
                 <CardContent className="space-y-6 relative z-10">
-                  <div className="flex items-start space-x-4">
-                    <div className="w-10 h-10 bg-white/20 rounded-lg flex items-center justify-center flex-shrink-0">
-                      <Phone className="h-5 w-5" />
+                  <div className="flex items-start space-x-4 group hover:bg-white/5 p-3 rounded-xl transition-all duration-300">
+                    <div className="w-12 h-12 bg-gradient-to-r from-cyan-400 to-blue-500 rounded-xl flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform duration-300 shadow-lg">
+                      <Phone className="h-6 w-6 text-white" />
                     </div>
                     <div>
-                      <div className="font-semibold mb-1">Téléphone</div>
-                      <a href={`tel:${agencyInfo.contact.phone}`} className="text-blue-200 hover:text-white transition-colors">
+                      <div className="font-bold mb-2 text-cyan-400">Ligne Directe IA</div>
+                      <a href={`tel:${agencyInfo.contact.phone}`} className="text-slate-200 hover:text-cyan-400 transition-colors font-medium text-lg">
                         {agencyInfo.contact.phone}
                       </a>
                     </div>
                   </div>
                   
-                  <div className="flex items-start space-x-4">
-                    <div className="w-10 h-10 bg-white/20 rounded-lg flex items-center justify-center flex-shrink-0">
-                      <Mail className="h-5 w-5" />
+                  <div className="flex items-start space-x-4 group hover:bg-white/5 p-3 rounded-xl transition-all duration-300">
+                    <div className="w-12 h-12 bg-gradient-to-r from-blue-400 to-purple-500 rounded-xl flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform duration-300 shadow-lg">
+                      <Mail className="h-6 w-6 text-white" />
                     </div>
                     <div>
-                      <div className="font-semibold mb-1">Email</div>
-                      <a href={`mailto:${agencyInfo.contact.email}`} className="text-blue-200 hover:text-white transition-colors">
+                      <div className="font-bold mb-2 text-blue-400">Contact Digital</div>
+                      <a href={`mailto:${agencyInfo.contact.email}`} className="text-slate-200 hover:text-blue-400 transition-colors font-medium">
                         {agencyInfo.contact.email}
                       </a>
                     </div>
                   </div>
                   
-                  <div className="flex items-start space-x-4">
-                    <div className="w-10 h-10 bg-white/20 rounded-lg flex items-center justify-center flex-shrink-0">
-                      <MapPin className="h-5 w-5" />
+                  <div className="flex items-start space-x-4 group hover:bg-white/5 p-3 rounded-xl transition-all duration-300">
+                    <div className="w-12 h-12 bg-gradient-to-r from-purple-400 to-pink-500 rounded-xl flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform duration-300 shadow-lg">
+                      <MapPin className="h-6 w-6 text-white" />
                     </div>
                     <div>
-                      <div className="font-semibold mb-1">Adresse</div>
-                      <div className="text-blue-200">{agencyInfo.contact.address}</div>
+                      <div className="font-bold mb-2 text-purple-400">Hub Innovation</div>
+                      <div className="text-slate-200 font-medium">{agencyInfo.contact.address}</div>
                     </div>
                   </div>
                   
-                  <div className="flex items-start space-x-4">
-                    <div className="w-10 h-10 bg-white/20 rounded-lg flex items-center justify-center flex-shrink-0">
-                      <Clock className="h-5 w-5" />
+                  <div className="flex items-start space-x-4 group hover:bg-white/5 p-3 rounded-xl transition-all duration-300">
+                    <div className="w-12 h-12 bg-gradient-to-r from-green-400 to-emerald-500 rounded-xl flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform duration-300 shadow-lg">
+                      <Clock className="h-6 w-6 text-white" />
                     </div>
                     <div>
-                      <div className="font-semibold mb-1">Horaires</div>
-                      <div className="text-blue-200">{agencyInfo.contact.hours}</div>
+                      <div className="font-bold mb-2 text-green-400">Disponibilité IA</div>
+                      <div className="text-slate-200 font-medium">{agencyInfo.contact.hours}</div>
                     </div>
                   </div>
 
