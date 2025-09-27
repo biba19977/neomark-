@@ -294,7 +294,7 @@ const ContactPage = () => {
         <div className="relative max-w-7xl mx-auto px-6 text-center z-10">
           <Badge className="bg-gradient-to-r from-cyan-500 to-blue-600 text-white px-8 py-4 mb-8 text-xl font-black shadow-2xl animate-pulse-glow">
             <Sparkles className="h-6 w-6 mr-3" />
-            🚀 Contact IA Intelligent
+            Contact Néomark Agency
           </Badge>
           
           <h1 className="text-6xl lg:text-8xl font-black text-white mb-8 leading-tight">
