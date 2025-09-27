@@ -18,7 +18,8 @@ import {
   Rocket,
   Award,
   Target,
-  BarChart3
+  BarChart3,
+  Sparkles
 } from "lucide-react";
 import { premiumServices, testimonials } from "../mockData";
 
