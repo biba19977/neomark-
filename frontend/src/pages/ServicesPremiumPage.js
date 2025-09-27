@@ -89,43 +89,142 @@ const ServicesPremiumPage = () => {
   ];
 
   return (
-    <div className="pt-20">
-      {/* Hero Section */}
-      <section className="bg-gradient-to-br from-slate-900 via-blue-900 to-slate-900 text-white py-20 relative overflow-hidden">
-        <div className="absolute inset-0" style={{backgroundImage: "url('data:image/svg+xml,%3Csvg width=\"60\" height=\"60\" viewBox=\"0 0 60 60\" xmlns=\"http://www.w3.org/2000/svg\"%3E%3Cg fill=\"none\" fill-rule=\"evenodd\"%3E%3Cg fill=\"%23ffffff\" fill-opacity=\"0.05\"%3E%3Ccircle cx=\"30\" cy=\"30\" r=\"1\"/%3E%3C/g%3E%3C/g%3E%3C/svg%3E')"}}></div>
+    <div className="pt-20 min-h-screen bg-gradient-to-br from-slate-900 via-blue-900 to-indigo-900 relative overflow-hidden">
+      {/* Advanced Neural Network Background */}
+      <div className="fixed inset-0 opacity-15">
+        <svg className="w-full h-full" viewBox="0 0 1200 800">
+          {[...Array(35)].map((_, i) => (
+            <g key={i}>
+              <line
+                x1={Math.random() * 1200}
+                y1={Math.random() * 800}
+                x2={Math.random() * 1200}
+                y2={Math.random() * 800}
+                stroke="url(#premiumNeuralGradient)"
+                strokeWidth="1.5"
+                opacity="0.6"
+                className="animate-pulse"
+                style={{animationDelay: `${Math.random() * 5}s`}}
+              />
+              <circle
+                cx={Math.random() * 1200}
+                cy={Math.random() * 800}
+                r="3"
+                fill="#fbbf24"
+                className="animate-ping"
+                style={{animationDelay: `${Math.random() * 4}s`}}
+              />
+            </g>
+          ))}
+          <defs>
+            <linearGradient id="premiumNeuralGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stopColor="#fbbf24" />
+              <stop offset="50%" stopColor="#f59e0b" />
+              <stop offset="100%" stopColor="#d97706" />
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
+
+      {/* Holographic Data Stream */}
+      <div className="fixed inset-0 pointer-events-none">
+        {[...Array(50)].map((_, i) => (
+          <div
+            key={i}
+            className="absolute rounded-full animate-float"
+            style={{
+              left: `${Math.random() * 100}%`,
+              top: `${Math.random() * 100}%`,
+              width: `${2 + Math.random() * 4}px`,
+              height: `${2 + Math.random() * 4}px`,
+              background: `linear-gradient(45deg, #fbbf24, #f59e0b, #d97706)`,
+              animationDelay: `${Math.random() * 6}s`,
+              animationDuration: `${5 + Math.random() * 8}s`,
+              boxShadow: '0 0 15px #f59e0b',
+              opacity: 0.7
+            }}
+          />
+        ))}
+      </div>
+
+      {/* Quantum Grid Pattern */}
+      <div className="absolute inset-0 opacity-5">
+        <div 
+          className="w-full h-full"
+          style={{
+            backgroundImage: `
+              radial-gradient(circle at 25% 25%, #fbbf24 2px, transparent 2px),
+              radial-gradient(circle at 75% 75%, #f59e0b 1px, transparent 1px),
+              radial-gradient(circle at 50% 50%, #d97706 1.5px, transparent 1.5px)
+            `,
+            backgroundSize: '80px 80px, 120px 120px, 100px 100px'
+          }}>
+        </div>
+      </div>
+
+      {/* Hero Section - Enhanced */}
+      <section className="bg-gradient-to-br from-slate-900 via-blue-900 to-slate-900 text-white py-32 relative overflow-hidden">
+        {/* Advanced Background Effects */}
+        <div className="absolute inset-0">
+          {[...Array(30)].map((_, i) => (
+            <div
+              key={i}
+              className="absolute rounded-full opacity-30 animate-float"
+              style={{
+                left: `${Math.random() * 100}%`,
+                top: `${Math.random() * 100}%`,
+                width: `${20 + Math.random() * 60}px`,
+                height: `${20 + Math.random() * 60}px`,
+                background: `linear-gradient(45deg, #fbbf24, #f59e0b)`,
+                filter: 'blur(20px)',
+                animationDelay: `${Math.random() * 8}s`,
+                animationDuration: `${8 + Math.random() * 10}s`
+              }}
+            />
+          ))}
+        </div>
         
-        <div className="relative max-w-7xl mx-auto px-6 text-center">
-          <Badge className="bg-yellow-500 text-black px-6 py-3 text-lg font-bold mb-8">
+        {/* Holographic UI Elements */}
+        <div className="absolute inset-0 flex items-center justify-center opacity-20">
+          <div className="w-96 h-96 border-2 border-yellow-400 rounded-full animate-spin-slow" style={{animationDuration: '30s'}}></div>
+          <div className="absolute w-80 h-80 border border-orange-400 rounded-full animate-spin-slow" style={{animationDuration: '25s', animationDirection: 'reverse'}}></div>
+          <div className="absolute w-64 h-64 border border-yellow-300 rounded-full animate-pulse"></div>
+        </div>
+        
+        <div className="relative max-w-7xl mx-auto px-6 text-center z-10">
+          <Badge className="bg-gradient-to-r from-yellow-500 to-orange-500 text-black px-8 py-4 mb-8 text-xl font-black shadow-2xl animate-pulse-glow">
+            <Sparkles className="h-6 w-6 mr-3" />
             🚀 Solutions Premium IA
           </Badge>
-          <h1 className="text-5xl lg:text-7xl font-bold mb-6">
-            Révolutionnez votre Business avec <span className="bg-gradient-to-r from-yellow-400 to-orange-500 bg-clip-text text-transparent">l'Intelligence Artificielle</span>
+          <h1 className="text-6xl lg:text-8xl font-black mb-8 leading-tight">
+            Révolutionnez votre Business avec <span className="bg-gradient-to-r from-yellow-400 via-orange-500 to-yellow-400 bg-clip-text text-transparent animate-gradient">l'Intelligence Artificielle</span>
           </h1>
-          <p className="text-xl text-slate-300 max-w-4xl mx-auto mb-8 leading-relaxed">
+          <p className="text-2xl text-slate-200 max-w-4xl mx-auto mb-8 leading-relaxed">
             Nos solutions premium intègrent l'IA la plus avancée pour automatiser vos processus, 
             multiplier vos leads et propulser votre croissance de manière exponentielle.
           </p>
           
-          {/* Key Stats */}
+          {/* Enhanced Key Stats with holographic effect */}
           <div className="grid md:grid-cols-3 gap-8 mb-12">
-            <div className="text-center">
-              <div className="text-4xl font-bold text-yellow-400 mb-2">+450%</div>
-              <div className="text-slate-300">ROI Moyen</div>
-            </div>
-            <div className="text-center">
-              <div className="text-4xl font-bold text-green-400 mb-2">90%</div>
-              <div className="text-slate-300">Tâches Automatisées</div>
-            </div>
-            <div className="text-center">
-              <div className="text-4xl font-bold text-blue-400 mb-2">24h</div>
-              <div className="text-slate-300">Délai de Réponse</div>
-            </div>
+            {[
+              { value: "+450%", label: "ROI Moyen", color: "from-yellow-400 to-orange-500" },
+              { value: "90%", label: "Tâches Automatisées", color: "from-orange-400 to-red-500" },
+              { value: "24h", label: "Délai de Réponse IA", color: "from-red-400 to-pink-500" }
+            ].map((stat, index) => (
+              <div key={index} className="bg-white/10 backdrop-blur-lg rounded-3xl p-6 border border-yellow-400/30 hover:border-yellow-400/70 transition-all duration-500 transform hover:scale-105">
+                <div className={`text-5xl font-black bg-gradient-to-r ${stat.color} bg-clip-text text-transparent mb-2`}>
+                  {stat.value}
+                </div>
+                <div className="text-slate-300 font-semibold">{stat.label}</div>
+              </div>
+            ))}
           </div>
           
           <Link to="/contact">
-            <Button className="bg-gradient-to-r from-yellow-500 to-orange-500 hover:from-yellow-600 hover:to-orange-600 text-black px-10 py-4 text-xl font-bold rounded-xl shadow-2xl hover:shadow-3xl transition-all duration-300 transform hover:scale-105">
-              Consultation Gratuite
-              <ArrowRight className="ml-3 h-6 w-6" />
+            <Button className="group bg-gradient-to-r from-yellow-500 to-orange-500 hover:from-yellow-600 hover:to-orange-600 text-black px-12 py-6 text-2xl font-black rounded-2xl shadow-2xl hover:shadow-3xl transition-all duration-500 transform hover:scale-110 btn-magnetic">
+              <Rocket className="mr-3 h-8 w-8 group-hover:rotate-12 transition-transform duration-300" />
+              Consultation Gratuite IA
+              <ArrowRight className="ml-3 h-8 w-8 group-hover:translate-x-2 transition-transform duration-300" />
             </Button>
           </Link>
         </div>
