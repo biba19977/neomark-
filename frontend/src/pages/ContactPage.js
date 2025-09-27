@@ -497,15 +497,34 @@ const ContactPage = () => {
                 </div>
               </div>
 
-              {/* Contact Form */}
+              {/* AI-Enhanced Contact Form */}
               {activeForm === "contact" && (
-                <Card className="border-0 shadow-xl">
-                  <CardHeader>
-                    <CardTitle className="text-2xl font-bold text-slate-900">
-                      Envoyez-nous un Message
+                <Card className="border-0 shadow-2xl bg-white/10 backdrop-blur-lg border border-cyan-400/30 relative overflow-hidden">
+                  {/* Neural network overlay on form */}
+                  <div className="absolute inset-0 opacity-10">
+                    {[...Array(8)].map((_, i) => (
+                      <div
+                        key={i}
+                        className="absolute bg-gradient-to-r from-cyan-400/30 to-transparent w-0.5 animate-pulse"
+                        style={{
+                          left: `${15 + i * 12}%`,
+                          height: '100%',
+                          animationDelay: `${i * 0.3}s`,
+                          animationDuration: '2.5s'
+                        }}
+                      />
+                    ))}
+                  </div>
+
+                  <CardHeader className="relative z-10">
+                    <CardTitle className="text-3xl font-black text-white flex items-center">
+                      <div className="w-12 h-12 bg-gradient-to-r from-cyan-500 to-blue-600 rounded-xl flex items-center justify-center mr-4 shadow-lg">
+                        <Brain className="h-6 w-6" />
+                      </div>
+                      Communication IA Intelligente
                     </CardTitle>
-                    <p className="text-slate-600">
-                      Une question ? Un projet en tête ? Contactez-nous et obtenez une réponse personnalisée sous 24h.
+                    <p className="text-slate-200 text-lg leading-relaxed">
+                      Connectez-vous à notre système IA avancé. Réponse garantie sous 24h avec analyse prédictive de vos besoins.
                     </p>
                   </CardHeader>
                   <CardContent>
