@@ -92,7 +92,7 @@ const HomePage = () => {
                 </div>
                 
                 <div className="space-y-4">
-                  <h1 className="text-6xl lg:text-8xl font-black text-slate-900 leading-tight">
+                  <h1 className="text-4xl sm:text-5xl lg:text-6xl xl:text-8xl font-black text-slate-900 leading-tight">
                     <span className="bg-gradient-to-r from-blue-600 via-purple-600 to-blue-800 bg-clip-text text-transparent animate-gradient text-glow">
                       {agencyInfo.name}
                     </span>
