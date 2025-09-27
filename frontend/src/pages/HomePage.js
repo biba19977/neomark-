@@ -106,7 +106,7 @@ const HomePage = () => {
                   </div>
                   
                   <ScrollReveal delay={600}>
-                    <p className="text-xl text-slate-600 leading-relaxed max-w-xl">
+                    <p className="text-lg sm:text-xl text-slate-600 leading-relaxed max-w-xl">
                       {agencyInfo.description}
                     </p>
                   </ScrollReveal>
