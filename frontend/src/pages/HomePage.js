@@ -277,8 +277,8 @@ const HomePage = () => {
                     </div>
                     
                     {/* Central AI Core with integrated NEOMARK */}
-                    <div className="absolute inset-0 w-96 h-96 flex items-center justify-center">
-                      <div className="relative w-40 h-40 rounded-full overflow-hidden">
+                    <div className="absolute inset-0 w-48 h-48 sm:w-72 sm:h-72 lg:w-96 lg:h-96 flex items-center justify-center">
+                      <div className="relative w-24 h-24 sm:w-32 sm:h-32 lg:w-40 lg:h-40 rounded-full overflow-hidden">
                         {/* Animated background with AI matrix effect */}
                         <div className="absolute inset-0 bg-gradient-to-br from-blue-900 via-purple-900 to-cyan-900 animate-pulse-glow"></div>
                         
