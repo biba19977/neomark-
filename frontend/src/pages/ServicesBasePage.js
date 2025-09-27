@@ -4,6 +4,9 @@ import { Card, CardContent, CardHeader, CardTitle } from "../components/ui/card"
 import { Button } from "../components/ui/button";
 import { Badge } from "../components/ui/badge";
 import WhatsAppButton from "../components/WhatsAppButton";
+import AnimatedBackground from "../components/AnimatedBackground";
+import ScrollReveal from "../components/ScrollReveal";
+import ParallaxSection from "../components/ParallaxSection";
 import { 
   ArrowRight, 
   CheckCircle, 
@@ -16,7 +19,12 @@ import {
   Clock,
   Users,
   TrendingUp,
-  Star
+  Star,
+  Zap,
+  Brain,
+  Cpu,
+  Database,
+  Network
 } from "lucide-react";
 import { basicServices } from "../mockData";
 
