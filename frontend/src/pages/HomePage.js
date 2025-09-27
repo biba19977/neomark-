@@ -158,7 +158,7 @@ const HomePage = () => {
 
             {/* Right Column - Futuristic AI Visual */}
             <ScrollReveal direction="right" delay={400}>
-              <div className="relative h-96 lg:h-[700px] overflow-hidden">
+              <div className="relative h-64 sm:h-96 lg:h-[700px] overflow-hidden">
                 {/* Neural Network Background */}
                 <div className="absolute inset-0 opacity-30">
                   <svg className="w-full h-full" viewBox="0 0 800 600">
