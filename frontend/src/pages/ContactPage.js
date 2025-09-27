@@ -651,15 +651,35 @@ const ContactPage = () => {
                 </Card>
               )}
 
-              {/* Quote Form */}
+              {/* AI-Enhanced Quote Form */}
               {activeForm === "quote" && (
-                <Card className="border-0 shadow-xl">
-                  <CardHeader>
-                    <CardTitle className="text-2xl font-bold text-slate-900">
-                      Demande de Devis Personnalisé
+                <Card className="border-0 shadow-2xl bg-white/10 backdrop-blur-lg border border-cyan-400/30 relative overflow-hidden">
+                  {/* Advanced neural network overlay */}
+                  <div className="absolute inset-0 opacity-10">
+                    {[...Array(12)].map((_, i) => (
+                      <div
+                        key={i}
+                        className="absolute bg-gradient-to-r from-cyan-400/40 to-transparent w-0.5 animate-pulse"
+                        style={{
+                          left: `${10 + i * 8}%`,
+                          height: '100%',
+                          animationDelay: `${i * 0.2}s`,
+                          animationDuration: '3s'
+                        }}
+                      />
+                    ))}
+                  </div>
+
+                  <CardHeader className="relative z-10">
+                    <CardTitle className="text-3xl font-black text-white flex items-center">
+                      <div className="w-12 h-12 bg-gradient-to-r from-yellow-500 to-orange-500 rounded-xl flex items-center justify-center mr-4 shadow-lg">
+                        <Target className="h-6 w-6 text-black" />
+                      </div>
+                      Calculateur IA de Devis Intelligent
                     </CardTitle>
-                    <p className="text-slate-600">
-                      Obtenez un devis détaillé et sur mesure pour votre projet digital. Plus vous nous donnez d'informations, plus notre proposition sera précise.
+                    <p className="text-slate-200 text-lg leading-relaxed">
+                      Notre système IA analyse vos besoins en temps réel pour générer un devis ultra-précis. 
+                      Intelligence prédictive + personnalisation avancée = solution parfaite.
                     </p>
                   </CardHeader>
                   <CardContent>
