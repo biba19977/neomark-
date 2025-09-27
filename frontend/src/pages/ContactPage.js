@@ -883,52 +883,79 @@ const ContactPage = () => {
             </p>
           </div>
 
-          <div className="grid md:grid-cols-3 gap-8">
-            <Card className="border-0 shadow-lg hover:shadow-xl transition-all duration-300 text-center">
-              <CardContent className="p-8">
-                <div className="w-16 h-16 bg-gradient-to-r from-blue-500 to-purple-600 rounded-full flex items-center justify-center mx-auto mb-6">
-                  <Zap className="h-8 w-8 text-white" />
+          <div className="grid md:grid-cols-3 gap-10">
+            <Card className="border-0 shadow-2xl bg-white/10 backdrop-blur-lg border border-cyan-400/30 hover:border-cyan-400/70 transition-all duration-500 transform hover:scale-105 text-center group relative overflow-hidden">
+              {/* Hover effect particles */}
+              <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none">
+                <div className="absolute top-4 right-4 w-2 h-2 bg-cyan-400 rounded-full animate-ping"></div>
+                <div className="absolute bottom-6 left-4 w-1 h-1 bg-blue-400 rounded-full animate-bounce animation-delay-500"></div>
+              </div>
+
+              <CardContent className="p-10 relative z-10">
+                <div className="w-20 h-20 bg-gradient-to-r from-cyan-500 to-blue-600 rounded-2xl flex items-center justify-center mx-auto mb-8 group-hover:rotate-12 transition-transform duration-500 shadow-2xl">
+                  <Zap className="h-10 w-10 text-white" />
                 </div>
-                <h3 className="text-xl font-bold text-slate-900 mb-4">Réactivité Exceptionnelle</h3>
-                <p className="text-slate-600 mb-4">
-                  Réponse garantie sous 24h, suivi personnalisé et communication transparente tout au long du projet.
+                <h3 className="text-2xl font-bold text-white mb-6 group-hover:text-cyan-400 transition-colors duration-300">Réactivité IA Quantique</h3>
+                <p className="text-slate-200 mb-6 leading-relaxed text-lg">
+                  Système de réponse IA sous 24h, suivi prédictif personnalisé et communication transparente optimisée par machine learning.
                 </p>
-                <div className="flex items-center justify-center">
+                <div className="flex items-center justify-center mb-4">
                   {[...Array(5)].map((_, i) => (
-                    <Star key={i} className="h-4 w-4 text-yellow-400 fill-current" />
+                    <Star key={i} className="h-6 w-6 text-yellow-400 fill-current" />
                   ))}
-                  <span className="ml-2 text-sm text-slate-600">5/5 clients satisfaits</span>
+                </div>
+                <div className="text-cyan-400 font-bold text-lg">5/5 clients satisfaits</div>
+              </CardContent>
+            </Card>
+
+            <Card className="border-0 shadow-2xl bg-white/10 backdrop-blur-lg border border-blue-400/30 hover:border-blue-400/70 transition-all duration-500 transform hover:scale-105 text-center group relative overflow-hidden">
+              {/* Matrix rain effect */}
+              <div className="absolute inset-0 opacity-20">
+                {[...Array(4)].map((_, i) => (
+                  <div
+                    key={i}
+                    className="absolute bg-gradient-to-b from-blue-400/30 to-transparent w-0.5 animate-pulse opacity-0 group-hover:opacity-100"
+                    style={{
+                      left: `${20 + i * 20}%`,
+                      height: '100%',
+                      animationDelay: `${i * 0.3}s`,
+                      animationDuration: '2s'
+                    }}
+                  />
+                ))}
+              </div>
+
+              <CardContent className="p-10 relative z-10">
+                <div className="w-20 h-20 bg-gradient-to-r from-blue-500 to-purple-600 rounded-2xl flex items-center justify-center mx-auto mb-8 group-hover:rotate-12 transition-transform duration-500 shadow-2xl">
+                  <Brain className="h-10 w-10 text-white" />
+                </div>
+                <h3 className="text-2xl font-bold text-white mb-6 group-hover:text-blue-400 transition-colors duration-300">Intelligence Certifiée</h3>
+                <p className="text-slate-200 mb-6 leading-relaxed text-lg">
+                  Équipe expert IA certifiée Google, Meta et HubSpot. Maîtrise des technologies de pointe et automatisation avancée.
+                </p>
+                <div className="flex flex-col space-y-2">
+                  <Badge className="bg-gradient-to-r from-blue-500 to-purple-600 text-white font-bold px-4 py-2">🤖 IA Certified</Badge>
+                  <Badge className="bg-gradient-to-r from-green-500 to-emerald-600 text-white font-bold px-4 py-2">🚀 Tech Pioneer</Badge>
                 </div>
               </CardContent>
             </Card>
 
-            <Card className="border-0 shadow-lg hover:shadow-xl transition-all duration-300 text-center">
-              <CardContent className="p-8">
-                <div className="w-16 h-16 bg-gradient-to-r from-green-500 to-emerald-600 rounded-full flex items-center justify-center mx-auto mb-6">
-                  <Target className="h-8 w-8 text-white" />
-                </div>
-                <h3 className="text-xl font-bold text-slate-900 mb-4">Expertise Technique</h3>
-                <p className="text-slate-600 mb-4">
-                  Équipe certifiée Google, Meta et HubSpot. Maîtrise des dernières technologies IA et automatisation.
-                </p>
-                <div className="flex justify-center space-x-2">
-                  <Badge className="bg-blue-100 text-blue-800">Google Partner</Badge>
-                  <Badge className="bg-blue-100 text-blue-800">Meta Certified</Badge>
-                </div>
-              </CardContent>
-            </Card>
+            <Card className="border-0 shadow-2xl bg-white/10 backdrop-blur-lg border border-purple-400/30 hover:border-purple-400/70 transition-all duration-500 transform hover:scale-105 text-center group relative overflow-hidden">
+              {/* Orbital animation */}
+              <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                <div className="absolute top-1/2 left-1/2 w-32 h-32 border border-purple-400/30 rounded-full animate-spin-slow" style={{animationDuration: '20s', transform: 'translate(-50%, -50%)'}}></div>
+              </div>
 
-            <Card className="border-0 shadow-lg hover:shadow-xl transition-all duration-300 text-center">
-              <CardContent className="p-8">
-                <div className="w-16 h-16 bg-gradient-to-r from-orange-500 to-red-500 rounded-full flex items-center justify-center mx-auto mb-6">
-                  <Calendar className="h-8 w-8 text-white" />
+              <CardContent className="p-10 relative z-10">
+                <div className="w-20 h-20 bg-gradient-to-r from-purple-500 to-pink-600 rounded-2xl flex items-center justify-center mx-auto mb-8 group-hover:rotate-12 transition-transform duration-500 shadow-2xl">
+                  <Rocket className="h-10 w-10 text-white" />
                 </div>
-                <h3 className="text-xl font-bold text-slate-900 mb-4">Suivi Long Terme</h3>
-                <p className="text-slate-600 mb-4">
-                  Accompagnement continu, optimisations régulières et support technique pour maximiser vos résultats.
+                <h3 className="text-2xl font-bold text-white mb-6 group-hover:text-purple-400 transition-colors duration-300">Évolution Perpétuelle</h3>
+                <p className="text-slate-200 mb-6 leading-relaxed text-lg">
+                  Accompagnement IA continu, optimisations prédictives automatiques et support technique neural pour croissance exponentielle.
                 </p>
-                <div className="text-2xl font-bold text-orange-600">98%</div>
-                <div className="text-sm text-slate-600">Taux de rétention client</div>
+                <div className="text-4xl font-black text-purple-400 mb-2">98%</div>
+                <div className="text-slate-300 font-bold">Rétention Client IA</div>
               </CardContent>
             </Card>
           </div>
