@@ -871,18 +871,19 @@ const ContactPage = () => {
                       
                       <Button 
                         type="submit" 
-                        className="w-full bg-gradient-to-r from-green-600 to-emerald-600 hover:from-green-700 hover:to-emerald-700 text-white py-3 text-lg font-semibold rounded-xl shadow-lg hover:shadow-xl transition-all duration-300"
+                        className="group w-full bg-gradient-to-r from-yellow-500 to-orange-500 hover:from-yellow-600 hover:to-orange-600 text-black py-4 text-xl font-black rounded-2xl shadow-2xl hover:shadow-3xl transition-all duration-500 transform hover:scale-105 border border-yellow-400/50"
                         disabled={isSubmitting}
                       >
                         {isSubmitting ? (
                           <>
-                            <div className="animate-spin rounded-full h-5 w-5 border-b-2 border-white mr-2"></div>
-                            Envoi en cours...
+                            <div className="animate-spin rounded-full h-6 w-6 border-b-2 border-black mr-3"></div>
+                            Calcul IA en cours...
                           </>
                         ) : (
                           <>
-                            <Target className="h-5 w-5 mr-2" />
-                            Demander un Devis Gratuit
+                            <Target className="h-6 w-6 mr-3 group-hover:rotate-12 transition-transform duration-300" />
+                            Générer Devis IA Intelligent
+                            <Sparkles className="h-6 w-6 ml-3 group-hover:scale-110 transition-transform duration-300" />
                           </>
                         )}
                       </Button>
