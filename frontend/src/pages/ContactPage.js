@@ -853,16 +853,19 @@ const ContactPage = () => {
                         </div>
                       </div>
                       
-                      <div>
-                        <Label htmlFor="quote-description">Description détaillée du projet *</Label>
+                      <div className="group">
+                        <Label htmlFor="quote-description" className="text-purple-400 font-bold flex items-center mb-3">
+                          <Brain className="h-5 w-5 mr-2" />
+                          Spécifications Projet IA *
+                        </Label>
                         <Textarea
                           id="quote-description"
                           value={quoteForm.description}
                           onChange={(e) => setQuoteForm({...quoteForm, description: e.target.value})}
-                          placeholder="Décrivez votre projet en détail : objectifs, cible, fonctionnalités souhaitées, contraintes particulières..."
+                          placeholder="Détaillez votre vision révolutionnaire : objectifs stratégiques, audience cible, fonctionnalités IA désirées, contraintes techniques, KPIs attendus... Notre algorithme d'analyse optimise votre demande."
                           required
-                          rows={6}
-                          className="mt-2"
+                          rows={7}
+                          className="bg-white/10 border-purple-400/30 text-white placeholder-slate-400 focus:border-purple-400 focus:ring-purple-400/50 rounded-xl py-4 px-4 font-medium backdrop-blur-sm group-hover:bg-white/15 transition-all duration-300 resize-none"
                         />
                       </div>
                       
