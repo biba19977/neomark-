@@ -590,21 +590,24 @@ const ContactPage = () => {
                         </div>
                       </div>
                       
-                      <div>
-                        <Label htmlFor="contact-subject">Sujet</Label>
+                      <div className="group">
+                        <Label htmlFor="contact-subject" className="text-yellow-400 font-bold flex items-center mb-3">
+                          <Target className="h-4 w-4 mr-2" />
+                          Catégorie Intelligence
+                        </Label>
                         <Select 
                           value={contactForm.subject} 
                           onValueChange={(value) => setContactForm({...contactForm, subject: value})}
                         >
-                          <SelectTrigger className="mt-2">
-                            <SelectValue placeholder="Choisissez un sujet" />
+                          <SelectTrigger className="bg-white/10 border-yellow-400/30 text-white focus:border-yellow-400 focus:ring-yellow-400/50 rounded-xl py-3 px-4 font-medium backdrop-blur-sm group-hover:bg-white/15 transition-all duration-300">
+                            <SelectValue placeholder="Sélectionnez votre domaine d'intérêt" />
                           </SelectTrigger>
-                          <SelectContent>
-                            <SelectItem value="Demande générale">Demande générale</SelectItem>
-                            <SelectItem value="Services de base">Services de base</SelectItem>
-                            <SelectItem value="Solutions Premium IA">Solutions Premium IA</SelectItem>
-                            <SelectItem value="Support technique">Support technique</SelectItem>
-                            <SelectItem value="Partenariat">Partenariat</SelectItem>
+                          <SelectContent className="bg-slate-900 border-cyan-400/30 text-white backdrop-blur-lg">
+                            <SelectItem value="Demande générale" className="hover:bg-cyan-500/20">🤖 Consultation IA Générale</SelectItem>
+                            <SelectItem value="Services de base" className="hover:bg-blue-500/20">⚡ Solutions Digitales Fondamentales</SelectItem>
+                            <SelectItem value="Solutions Premium IA" className="hover:bg-purple-500/20">🚀 Innovation IA Premium</SelectItem>
+                            <SelectItem value="Support technique" className="hover:bg-green-500/20">🔧 Assistance Technique Avancée</SelectItem>
+                            <SelectItem value="Partenariat" className="hover:bg-orange-500/20">🤝 Alliance Stratégique</SelectItem>
                           </SelectContent>
                         </Select>
                       </div>
