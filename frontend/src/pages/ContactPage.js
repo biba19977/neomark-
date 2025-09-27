@@ -194,38 +194,158 @@ const ContactPage = () => {
   };
 
   return (
-    <div className="pt-20">
-      {/* Hero Section */}
-      <section className="bg-gradient-to-br from-blue-50 via-white to-purple-50 py-20">
-        <div className="max-w-7xl mx-auto px-6 text-center">
-          <Badge className="bg-green-100 text-green-800 px-4 py-2 mb-6">
-            📞 Parlons de votre Projet
+    <div className="pt-20 min-h-screen bg-gradient-to-br from-slate-900 via-blue-900 to-slate-900 relative overflow-hidden">
+      {/* Animated Background */}
+      <AnimatedBackground />
+      
+      {/* Advanced Neural Network Background */}
+      <div className="fixed inset-0 opacity-15">
+        <svg className="w-full h-full" viewBox="0 0 1200 800">
+          {[...Array(40)].map((_, i) => (
+            <g key={i}>
+              <line
+                x1={Math.random() * 1200}
+                y1={Math.random() * 800}
+                x2={Math.random() * 1200}
+                y2={Math.random() * 800}
+                stroke="url(#contactNeuralGradient)"
+                strokeWidth="1.5"
+                opacity="0.6"
+                className="animate-pulse"
+                style={{animationDelay: `${Math.random() * 5}s`}}
+              />
+              <circle
+                cx={Math.random() * 1200}
+                cy={Math.random() * 800}
+                r="2.5"
+                fill="#22d3ee"
+                className="animate-ping"
+                style={{animationDelay: `${Math.random() * 4}s`}}
+              />
+            </g>
+          ))}
+          <defs>
+            <linearGradient id="contactNeuralGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stopColor="#3b82f6" />
+              <stop offset="50%" stopColor="#22d3ee" />
+              <stop offset="100%" stopColor="#8b5cf6" />
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
+
+      {/* Holographic Data Particles */}
+      <div className="fixed inset-0 pointer-events-none">
+        {[...Array(60)].map((_, i) => (
+          <div
+            key={i}
+            className="absolute rounded-full animate-float"
+            style={{
+              left: `${Math.random() * 100}%`,
+              top: `${Math.random() * 100}%`,
+              width: `${1 + Math.random() * 3}px`,
+              height: `${1 + Math.random() * 3}px`,
+              background: `linear-gradient(45deg, #22d3ee, #3b82f6, #8b5cf6)`,
+              animationDelay: `${Math.random() * 6}s`,
+              animationDuration: `${4 + Math.random() * 8}s`,
+              boxShadow: '0 0 10px #22d3ee',
+              opacity: 0.8
+            }}
+          />
+        ))}
+      </div>
+
+      {/* Quantum Contact Grid */}
+      <div className="absolute inset-0 opacity-5">
+        <div 
+          className="w-full h-full"
+          style={{
+            backgroundImage: `
+              radial-gradient(circle at 20% 80%, #22d3ee 2px, transparent 2px),
+              radial-gradient(circle at 80% 20%, #3b82f6 1.5px, transparent 1.5px),
+              radial-gradient(circle at 40% 40%, #8b5cf6 1px, transparent 1px)
+            `,
+            backgroundSize: '100px 100px, 150px 150px, 120px 120px'
+          }}>
+        </div>
+      </div>
+
+      {/* Hero Section - Futuristic */}
+      <section className="relative py-32 overflow-hidden">
+        {/* AI Circuit Pattern */}
+        <div className="absolute inset-0 opacity-10">
+          <svg className="w-full h-full" viewBox="0 0 1000 600">
+            {[...Array(15)].map((_, i) => (
+              <rect
+                key={i}
+                x={Math.random() * 900}
+                y={Math.random() * 500}
+                width="4"
+                height="30"
+                fill="#22d3ee"
+                transform={`rotate(${Math.random() * 360} ${Math.random() * 900} ${Math.random() * 500})`}
+                className="animate-pulse"
+                style={{animationDelay: `${i * 0.4}s`}}
+              />
+            ))}
+          </svg>
+        </div>
+
+        <div className="relative max-w-7xl mx-auto px-6 text-center z-10">
+          <Badge className="bg-gradient-to-r from-cyan-500 to-blue-600 text-white px-8 py-4 mb-8 text-xl font-black shadow-2xl animate-pulse-glow">
+            <Sparkles className="h-6 w-6 mr-3" />
+            🚀 Contact IA Intelligent
           </Badge>
-          <h1 className="text-5xl lg:text-6xl font-bold text-slate-900 mb-6">
-            Contactez <span className="bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">Néomark Agency</span>
+          
+          <h1 className="text-6xl lg:text-8xl font-black text-white mb-8 leading-tight">
+            Connectez-vous à <span className="bg-gradient-to-r from-cyan-400 via-blue-400 to-purple-400 bg-clip-text text-transparent animate-gradient">l'Avenir Digital</span>
           </h1>
-          <p className="text-xl text-slate-600 max-w-3xl mx-auto mb-8 leading-relaxed">
-            Prêt à transformer votre présence digitale ? Notre équipe d'experts vous accompagne 
-            pour concrétiser vos ambitions avec des solutions sur mesure.
+          
+          <p className="text-2xl text-slate-200 max-w-4xl mx-auto mb-12 leading-relaxed">
+            Notre équipe d'experts IA vous accompagne pour transformer vos idées en solutions digitales révolutionnaires. 
+            Commencez votre transformation dès maintenant.
           </p>
           
-          {/* Quick Stats */}
-          <div className="grid md:grid-cols-4 gap-6 max-w-4xl mx-auto">
-            <div className="text-center">
-              <div className="text-3xl font-bold text-blue-600 mb-2">24h</div>
-              <div className="text-slate-600">Réponse Garantie</div>
+          {/* Enhanced Futuristic Stats */}
+          <div className="grid md:grid-cols-4 gap-8 max-w-5xl mx-auto mb-12">
+            {[
+              { value: "24h", label: "Réponse Garantie", icon: Clock, color: "from-cyan-400 to-blue-500" },
+              { value: "Gratuit", label: "Consultation IA", icon: Brain, color: "from-blue-400 to-purple-500" },
+              { value: "200+", label: "Projets IA", icon: Rocket, color: "from-purple-400 to-pink-500" },
+              { value: "98%", label: "Satisfaction Client", icon: Star, color: "from-pink-400 to-cyan-400" }
+            ].map((stat, index) => {
+              const IconComponent = stat.icon;
+              return (
+                <div key={index} className="bg-white/10 backdrop-blur-lg rounded-3xl p-6 border border-cyan-400/30 hover:border-cyan-400/70 transition-all duration-500 transform hover:scale-105 group">
+                  <div className={`w-16 h-16 bg-gradient-to-r ${stat.color} rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:rotate-12 transition-transform duration-500 shadow-2xl`}>
+                    <IconComponent className="h-8 w-8 text-white" />
+                  </div>
+                  <div className="text-3xl font-black text-white mb-2">{stat.value}</div>
+                  <div className="text-slate-300 font-semibold">{stat.label}</div>
+                </div>
+              );
+            })}
+          </div>
+
+          {/* AI Integration Badges */}
+          <div className="flex items-center justify-center gap-6 mb-8">
+            <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-4 border border-cyan-400/30">
+              <div className="flex items-center gap-3">
+                <Brain className="h-6 w-6 text-cyan-400" />
+                <span className="text-white font-semibold">IA Conversationnelle</span>
+              </div>
             </div>
-            <div className="text-center">
-              <div className="text-3xl font-bold text-green-600 mb-2">Gratuit</div>
-              <div className="text-slate-600">Devis Personnalisé</div>
+            <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-4 border border-blue-400/30">
+              <div className="flex items-center gap-3">
+                <Database className="h-6 w-6 text-blue-400" />
+                <span className="text-white font-semibold">Smart Analytics</span>
+              </div>
             </div>
-            <div className="text-center">
-              <div className="text-3xl font-bold text-purple-600 mb-2">200+</div>
-              <div className="text-slate-600">Projets Réalisés</div>
-            </div>
-            <div className="text-center">
-              <div className="text-3xl font-bold text-orange-600 mb-2">5⭐</div>
-              <div className="text-slate-600">Satisfaction Client</div>
+            <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-4 border border-purple-400/30">
+              <div className="flex items-center gap-3">
+                <Network className="h-6 w-6 text-purple-400" />
+                <span className="text-white font-semibold">Automatisation</span>
+              </div>
             </div>
           </div>
         </div>
