@@ -612,16 +612,19 @@ const ContactPage = () => {
                         </Select>
                       </div>
                       
-                      <div>
-                        <Label htmlFor="contact-message">Message *</Label>
+                      <div className="group">
+                        <Label htmlFor="contact-message" className="text-pink-400 font-bold flex items-center mb-3">
+                          <Brain className="h-4 w-4 mr-2" />
+                          Transmission de Données *
+                        </Label>
                         <Textarea
                           id="contact-message"
                           value={contactForm.message}
                           onChange={(e) => setContactForm({...contactForm, message: e.target.value})}
-                          placeholder="Décrivez votre projet ou votre demande..."
+                          placeholder="Partagez votre vision, vos défis, vos objectifs... Notre IA analyse et optimise votre demande pour une réponse ultra-personnalisée."
                           required
-                          rows={5}
-                          className="mt-2"
+                          rows={6}
+                          className="bg-white/10 border-pink-400/30 text-white placeholder-slate-400 focus:border-pink-400 focus:ring-pink-400/50 rounded-xl py-4 px-4 font-medium backdrop-blur-sm group-hover:bg-white/15 transition-all duration-300 resize-none"
                         />
                       </div>
                       
