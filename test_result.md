@@ -209,7 +209,8 @@ metadata:
   run_ui: false
 
 test_plan:
-  current_focus: []
+  current_focus:
+    - "Contact Page Futuristic Design Enhancement"
   stuck_tasks: []
   test_all: false
   test_priority: "high_first"
