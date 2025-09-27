@@ -8,6 +8,7 @@ import { Label } from "../components/ui/label";
 import { Textarea } from "../components/ui/textarea";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "../components/ui/select";
 import WhatsAppButton from "../components/WhatsAppButton";
+import AnimatedBackground from "../components/AnimatedBackground";
 import { useToast } from "../hooks/use-toast";
 import { 
   Mail, 
@@ -20,7 +21,15 @@ import {
   Star,
   Zap,
   Target,
-  Calendar
+  Calendar,
+  Brain,
+  Cpu,
+  Database,
+  Network,
+  Sparkles,
+  Rocket,
+  Globe,
+  Shield
 } from "lucide-react";
 import { agencyInfo } from "../mockData";
 
