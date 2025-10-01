@@ -416,7 +416,7 @@ const ContactPage = () => {
                     </div>
                     <div>
                       <div className="font-bold mb-2 text-purple-400">Hub Innovation</div>
-                      <div className="text-slate-200 font-medium">{agencyInfo.contact.address}</div>
+                      <div className="text-white font-medium">{agencyInfo.contact.address}</div>
                     </div>
                   </div>
                   
