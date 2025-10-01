@@ -300,52 +300,14 @@ const HomePage = () => {
                         
                         {/* Central content */}
                         <div className="absolute inset-2 bg-gradient-to-br from-blue-800/90 via-purple-800/90 to-cyan-800/90 rounded-full flex flex-col items-center justify-center backdrop-blur-sm border border-cyan-400/30">
-                          {/* AI Brain Symbol */}
-                          <svg 
-                            viewBox="0 0 80 40" 
-                            className="h-8 w-16 mb-2 drop-shadow-lg"
-                            fill="none" 
-                            xmlns="http://www.w3.org/2000/svg"
-                          >
-                            <defs>
-                              <linearGradient id="brainGradient" x1="0%" y1="0%" x2="100%" y2="100%">
-                                <stop offset="0%" stopColor="#22d3ee" />
-                                <stop offset="50%" stopColor="#60a5fa" />
-                                <stop offset="100%" stopColor="#a855f7" />
-                              </linearGradient>
-                            </defs>
-                            
-                            {/* Left brain hemisphere */}
-                            <path 
-                              d="M20 12C14 12 10 16 12 22C14 28 18 32 26 30C34 28 38 24 40 18C42 12 36 8 32 12C28 16 24 12 22 8C20 4 18 8 20 12Z" 
-                              stroke="url(#brainGradient)" 
-                              strokeWidth="2" 
-                              fill="url(#brainGradient)"
-                              fillOpacity="0.3"
-                              className="animate-pulse"
+                          {/* Nouveau Logo Central */}
+                          <div className="w-12 h-12 sm:w-16 sm:h-16 mb-2 rounded-full overflow-hidden border-2 border-cyan-400/50 shadow-2xl">
+                            <img 
+                              src="https://customer-assets.emergentagent.com/job_futuristic-ai-8/artifacts/pv2hwopq_WhatsApp%20Image%202025-10-02%20at%2000.06.38.jpeg"
+                              alt="Néomark Agency Logo"
+                              className="w-full h-full object-cover animate-pulse"
                             />
-                            
-                            {/* Right brain hemisphere */}
-                            <path 
-                              d="M60 12C66 12 70 16 68 22C66 28 62 32 54 30C46 28 42 24 40 18C38 12 44 8 48 12C52 16 56 12 58 8C60 4 62 8 60 12Z" 
-                              stroke="url(#brainGradient)" 
-                              strokeWidth="2" 
-                              fill="url(#brainGradient)"
-                              fillOpacity="0.3"
-                              className="animate-pulse"
-                              style={{animationDelay: '0.5s'}}
-                            />
-                            
-                            {/* Neural connections */}
-                            <path 
-                              d="M26 18C30 20 34 20 38 18M26 22C30 24 34 24 38 22M26 26C30 28 34 28 38 26" 
-                              stroke="url(#brainGradient)" 
-                              strokeWidth="1.5" 
-                              strokeLinecap="round"
-                              className="animate-ping"
-                              style={{animationDelay: '1s'}}
-                            />
-                          </svg>
+                          </div>
                           
                             {/* Texte NEOMARK_AGENCY integrated in circle */}
                           <div className="text-center">
