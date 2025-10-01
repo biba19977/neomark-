@@ -1,4 +1,4 @@
-// Mock data for Néomark Agency website
+// Mock data for Neomark Agency website
 
 export const agencyInfo = {
   name: "NEOMARK AGENCY",
