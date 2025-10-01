@@ -404,7 +404,7 @@ const ContactPage = () => {
                     </div>
                     <div>
                       <div className="font-bold mb-2 text-blue-400">Contact Digital</div>
-                      <a href={`mailto:${agencyInfo.contact.email}`} className="text-slate-200 hover:text-blue-400 transition-colors font-medium">
+                      <a href={`mailto:${agencyInfo.contact.email}`} className="text-white hover:text-blue-400 transition-colors font-medium">
                         {agencyInfo.contact.email}
                       </a>
                     </div>
