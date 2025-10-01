@@ -301,7 +301,7 @@ const ContactPage = () => {
             Connectez-vous à <span className="bg-gradient-to-r from-cyan-400 via-blue-400 to-purple-400 bg-clip-text text-transparent animate-gradient">l'Avenir Digital</span>
           </h1>
           
-          <p className="text-2xl text-slate-200 max-w-4xl mx-auto mb-12 leading-relaxed">
+          <p className="text-lg sm:text-xl lg:text-2xl text-slate-200 max-w-4xl mx-auto mb-12 leading-relaxed">
             Notre équipe d'experts IA vous accompagne pour transformer vos idées en solutions digitales révolutionnaires. 
             Commencez votre transformation dès maintenant.
           </p>
