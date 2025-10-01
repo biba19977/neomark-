@@ -232,22 +232,25 @@ const ServicesBasePage = () => {
                       ))}
                     </div>
                     
-                    <CardHeader className="pb-6 relative z-10">
-                      <div className="flex items-center justify-between mb-6">
+                    <CardHeader className="pb-6 relative z-10 text-center">
+                      <div className="flex justify-center mb-6">
                         <div className="w-16 h-16 bg-gradient-to-r from-cyan-500 to-blue-600 rounded-2xl flex items-center justify-center group-hover:rotate-12 transition-transform duration-500 shadow-2xl">
                           <IconComponent className="h-8 w-8 text-white" />
                         </div>
-                        <div className="text-right">
-                          <div className="text-2xl font-bold text-cyan-400">{service.price}</div>
-                          <div className="text-sm text-slate-300">{service.duration}</div>
-                          {service.note && (
-                            <div className="text-xs text-orange-400 mt-1 font-medium">{service.note}</div>
-                          )}
-                        </div>
                       </div>
-                      <CardTitle className="text-xl font-bold text-white group-hover:text-cyan-400 transition-colors duration-300">
+                      <CardTitle className="text-xl font-bold text-white group-hover:text-cyan-400 transition-colors duration-300 mb-4">
                         {service.title}
                       </CardTitle>
+                      <div className="text-center">
+                        <div className="text-2xl font-bold text-cyan-400 mb-1">{service.price}</div>
+                        {service.priceDetails && (
+                          <div className="text-sm text-slate-300 mb-2">{service.priceDetails}</div>
+                        )}
+                        <div className="text-sm text-slate-300">{service.duration}</div>
+                        {service.note && (
+                          <div className="text-xs text-orange-400 mt-2 font-medium">{service.note}</div>
+                        )}
+                      </div>
                     </CardHeader>
                     
                     <CardContent className="relative z-10">
