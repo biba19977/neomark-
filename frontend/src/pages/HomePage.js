@@ -666,8 +666,8 @@ const HomePage = () => {
           <div className="grid md:grid-cols-3 gap-10">
             {testimonials.map((testimonial, index) => (
               <ScrollReveal key={testimonial.id} delay={index * 200} direction="up">
-                <Card className="group border-0 shadow-2xl hover:shadow-3xl transition-all duration-500 bg-white hover:bg-gradient-to-br hover:from-white hover:to-green-50 card-3d relative overflow-hidden">
-                  <CardContent className="p-10">
+                <Card className="group border-0 shadow-2xl hover:shadow-3xl transition-all duration-500 bg-white hover:bg-gradient-to-br hover:from-white hover:to-green-50 card-3d relative overflow-hidden h-full flex flex-col">
+                  <CardContent className="p-10 flex-1 flex flex-col">
                     <div className="flex items-center mb-6">
                       {[...Array(5)].map((_, i) => (
                         <Star key={i} className="h-6 w-6 text-yellow-400 fill-current animate-bounce" style={{animationDelay: `${i * 0.1}s`}} />
