@@ -265,33 +265,17 @@ const ServicesPremiumPage = () => {
                       ))}
                     </div>
 
-                    <Link to="/contact" state={{ selectedService: service.title }}>
-                      <Button className="bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white px-8 py-3 rounded-xl font-semibold shadow-lg hover:shadow-xl transition-all duration-300">
-                        En Savoir Plus
-                        <ArrowRight className="ml-2 h-5 w-5" />
-                      </Button>
-                    </Link>
-                  </div>
-
-                  {/* Features Card */}
-                  <div className={!isEven ? 'lg:col-start-1' : ''}>
-                    <Card className="border-0 shadow-2xl bg-gradient-to-br from-slate-50 to-white">
-                      <CardHeader>
-                        <CardTitle className="text-xl font-bold text-slate-800">Fonctionnalités Incluses</CardTitle>
-                      </CardHeader>
-                      <CardContent>
-                        <div className="space-y-3">
-                          {service.features.map((feature, idx) => (
-                            <div key={idx} className="flex items-start">
-                              <CheckCircle className="h-5 w-5 text-blue-500 mr-3 mt-0.5 flex-shrink-0" />
-                              <span className="text-slate-700">{feature}</span>
-                            </div>
-                          ))}
-                        </div>
-                      </CardContent>
-                    </Card>
-                  </div>
-                </div>
+                    {/* Bouton d'action */}
+                    <div className="mt-auto">
+                      <Link to="/contact" state={{ selectedService: service.title }} className="block">
+                        <Button className={`w-full bg-gradient-to-r ${colorClass} hover:opacity-90 text-white px-6 py-4 rounded-xl font-bold shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-105`}>
+                          Découvrir ce Service
+                          <ArrowRight className="ml-2 h-5 w-5" />
+                        </Button>
+                      </Link>
+                    </div>
+                  </CardContent>
+                </Card>
               );
             })}
           </div>
