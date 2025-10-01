@@ -70,10 +70,10 @@ const ServicesPremiumPage = () => {
     },
     {
       id: "enterprise",
-      name: "PACK ELITE",
+      name: "💎 PACK ELITE",
       price: "Sur mesure",
       duration: "",
-      description: "Solutions IA sur mesure pour grandes entreprises",
+      description: "Solution d'automatisation sur-mesure",
       features: [
         "Solutions illimitées",
         "IA sur mesure développée",
