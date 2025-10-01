@@ -195,7 +195,7 @@ const ServicesBasePage = () => {
                 Services <span className="bg-gradient-to-r from-cyan-400 to-purple-400 bg-clip-text text-transparent">Intelligents</span>
               </h2>
               <p className="text-xl text-slate-300 max-w-3xl mx-auto">
-                Chaque service intègre des technologies IA pour maximiser vos performances
+                Des solutions digitales complètes pour développer votre entreprise
               </p>
             </div>
           </ScrollReveal>
