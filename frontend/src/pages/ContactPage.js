@@ -677,7 +677,7 @@ const ContactPage = () => {
                       </div>
                       Calculateur IA de Devis Intelligent
                     </CardTitle>
-                    <p className="text-slate-200 text-lg leading-relaxed">
+                    <p className="text-white text-lg leading-relaxed">
                       Notre système IA analyse vos besoins en temps réel pour générer un devis ultra-précis. 
                       Intelligence prédictive + personnalisation avancée = solution parfaite.
                     </p>
