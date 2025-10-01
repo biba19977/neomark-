@@ -316,12 +316,12 @@ const ContactPage = () => {
             ].map((stat, index) => {
               const IconComponent = stat.icon;
               return (
-                <div key={index} className="bg-white/10 backdrop-blur-lg rounded-3xl p-6 border border-cyan-400/30 hover:border-cyan-400/70 transition-all duration-500 transform hover:scale-105 group">
-                  <div className={`w-16 h-16 bg-gradient-to-r ${stat.color} rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:rotate-12 transition-transform duration-500 shadow-2xl`}>
-                    <IconComponent className="h-8 w-8 text-white" />
+                <div key={index} className="bg-white/10 backdrop-blur-lg rounded-3xl p-4 sm:p-6 border border-cyan-400/30 hover:border-cyan-400/70 transition-all duration-500 transform hover:scale-105 group">
+                  <div className={`w-12 h-12 sm:w-16 sm:h-16 bg-gradient-to-r ${stat.color} rounded-2xl flex items-center justify-center mx-auto mb-3 sm:mb-4 group-hover:rotate-12 transition-transform duration-500 shadow-2xl`}>
+                    <IconComponent className="h-6 w-6 sm:h-8 sm:w-8 text-white" />
                   </div>
-                  <div className="text-3xl font-black text-white mb-2">{stat.value}</div>
-                  <div className="text-slate-300 font-semibold">{stat.label}</div>
+                  <div className="text-2xl sm:text-3xl font-black text-white mb-2">{stat.value}</div>
+                  <div className="text-slate-300 font-semibold text-sm sm:text-base">{stat.label}</div>
                 </div>
               );
             })}
