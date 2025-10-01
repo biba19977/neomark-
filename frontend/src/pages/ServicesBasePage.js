@@ -208,7 +208,7 @@ const ServicesBasePage = () => {
               return (
                 <ScrollReveal key={service.id} delay={index * 150} direction="up">
                   <Card 
-                    className={`group border-0 shadow-2xl transition-all duration-500 transform hover:scale-105 cursor-pointer bg-white/10 backdrop-blur-lg border border-white/20 hover:border-cyan-400/50 relative overflow-hidden ${
+                    className={`group border-0 shadow-2xl transition-all duration-500 transform hover:scale-105 cursor-pointer bg-white/10 backdrop-blur-lg border border-white/20 hover:border-cyan-400/50 relative overflow-hidden h-full flex flex-col ${
                       isSelected ? 'ring-2 ring-cyan-400 shadow-3xl scale-105 border-cyan-400/70' : ''
                     }`}
                     onClick={() => setSelectedService(isSelected ? null : service.id)}
