@@ -328,7 +328,7 @@ const ContactPage = () => {
           </div>
 
           {/* AI Integration Badges */}
-          <div className="flex items-center justify-center gap-6 mb-8">
+          <div className="flex flex-wrap items-center justify-center gap-3 sm:gap-6 mb-8">
             <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-4 border border-cyan-400/30">
               <div className="flex items-center gap-3">
                 <Brain className="h-6 w-6 text-cyan-400" />
