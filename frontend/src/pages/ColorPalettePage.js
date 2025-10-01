@@ -8,7 +8,7 @@ import { useToast } from "../hooks/use-toast";
 const ColorPalettePage = () => {
   const { toast } = useToast();
 
-  // Palette de couleurs officielle Néomark_Agency
+  // Palette de couleurs officielle Neomark_Agency
   const colorPalette = {
     primary: {
       name: "Couleurs Principales",
