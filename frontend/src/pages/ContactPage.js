@@ -358,28 +358,22 @@ const ContactPage = () => {
                       Une question ? Un projet en tête ? Contactez-nous et obtenez une réponse personnalisée sous 24h.
                     </p>
                   </CardHeader>
-                  <CardContent className="relative z-10">
-                    <form onSubmit={handleContactSubmit} className="space-y-8">
-                      <div className="grid md:grid-cols-2 gap-8">
-                        <div className="group">
-                          <Label htmlFor="contact-name" className="text-cyan-400 font-bold flex items-center mb-3">
-                            <Cpu className="h-4 w-4 mr-2" />
-                            Identité Digitale *
-                          </Label>
+                  <CardContent>
+                    <form onSubmit={handleContactSubmit} className="space-y-6">
+                      <div className="grid md:grid-cols-2 gap-6">
+                        <div>
+                          <Label htmlFor="contact-name">Nom complet *</Label>
                           <Input
                             id="contact-name"
                             value={contactForm.name}
                             onChange={(e) => setContactForm({...contactForm, name: e.target.value})}
                             placeholder="Votre nom complet"
                             required
-                            className="bg-white/10 border-cyan-400/30 text-white placeholder-slate-400 focus:border-cyan-400 focus:ring-cyan-400/50 rounded-xl py-3 px-4 font-medium backdrop-blur-sm group-hover:bg-white/15 transition-all duration-300"
+                            className="mt-2"
                           />
                         </div>
-                        <div className="group">
-                          <Label htmlFor="contact-email" className="text-blue-400 font-bold flex items-center mb-3">
-                            <Globe className="h-4 w-4 mr-2" />
-                            Adresse Électronique *
-                          </Label>
+                        <div>
+                          <Label htmlFor="contact-email">Email *</Label>
                           <Input
                             id="contact-email"
                             type="email"
@@ -387,7 +381,7 @@ const ContactPage = () => {
                             onChange={(e) => setContactForm({...contactForm, email: e.target.value})}
                             placeholder="votre@email.com"
                             required
-                            className="bg-white/10 border-blue-400/30 text-white placeholder-slate-400 focus:border-blue-400 focus:ring-blue-400/50 rounded-xl py-3 px-4 font-medium backdrop-blur-sm group-hover:bg-white/15 transition-all duration-300"
+                            className="mt-2"
                           />
                         </div>
                       </div>
