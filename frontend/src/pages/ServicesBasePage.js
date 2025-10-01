@@ -200,7 +200,7 @@ const ServicesBasePage = () => {
             </div>
           </ScrollReveal>
 
-          <div className="grid lg:grid-cols-2 xl:grid-cols-3 gap-8">
+          <div className="grid lg:grid-cols-2 xl:grid-cols-3 gap-8 items-stretch">
             {basicServices.map((service, index) => {
               const IconComponent = getServiceIcon(service.icon);
               const isSelected = selectedService === service.id;
