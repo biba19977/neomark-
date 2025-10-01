@@ -266,7 +266,15 @@ const ServicesPremiumPage = () => {
                     <p className="text-lg text-slate-600 mb-6 leading-relaxed">{service.description}</p>
                     
                     <div className="mb-8">
-                      <div className="text-3xl font-bold text-blue-600 mb-2">{service.price}</div>
+                      <div className="flex items-center gap-3 mb-2">
+                        <div className="text-3xl font-bold text-blue-600">{service.price}</div>
+                        {service.originalPrice && (
+                          <div className="text-lg text-slate-400 line-through">{service.originalPrice}</div>
+                        )}
+                      </div>
+                      {service.promoText && (
+                        <div className="text-sm text-green-600 font-semibold mb-1">{service.promoText}</div>
+                      )}
                       <div className="text-slate-500">{service.duration}</div>
                     </div>
 
