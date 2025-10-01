@@ -205,48 +205,59 @@ const ServicesPremiumPage = () => {
             </p>
           </div>
 
-          <div className="space-y-16">
+          {/* Services mis en valeur */}
+          <div className="grid md:grid-cols-3 gap-8 mb-16">
             {premiumServices.map((service, index) => {
               const IconComponent = getServiceIcon(service.icon);
-              const isEven = index % 2 === 0;
+              const colors = [
+                'from-blue-600 to-purple-600',
+                'from-green-600 to-emerald-600', 
+                'from-orange-600 to-red-600'
+              ];
+              const colorClass = colors[index % colors.length];
               
               return (
-                <div key={service.id} className={`grid lg:grid-cols-2 gap-12 items-center ${!isEven ? 'lg:grid-flow-col-dense' : ''}`}>
-                  {/* Content */}
-                  <div className={isEven ? 'lg:pr-8' : 'lg:pl-8'}>
-                    <div className="flex items-center mb-6">
-                      <div className="w-16 h-16 bg-gradient-to-r from-yellow-400 to-orange-500 rounded-2xl flex items-center justify-center mr-4">
-                        <IconComponent className="h-8 w-8 text-white" />
-                      </div>
-                      {service.popular && (
-                        <Badge className="bg-yellow-500 text-black font-bold">
-                          ⭐ Plus Populaire
-                        </Badge>
-                      )}
+                <Card key={service.id} className="group border-0 shadow-2xl hover:shadow-3xl transition-all duration-500 transform hover:scale-105 bg-white relative overflow-hidden h-full flex flex-col">
+                  {/* Badge populaire */}
+                  {service.popular && (
+                    <div className="absolute top-4 right-4 z-10">
+                      <Badge className="bg-yellow-500 text-black font-bold animate-pulse">
+                        ⭐ Plus Populaire
+                      </Badge>
                     </div>
+                  )}
+
+                  {/* Header avec icône et gradient */}
+                  <div className={`bg-gradient-to-r ${colorClass} p-8 text-white text-center`}>
+                    <div className="w-20 h-20 bg-white/20 backdrop-blur-sm rounded-3xl flex items-center justify-center mx-auto mb-4 group-hover:rotate-12 transition-transform duration-500">
+                      <IconComponent className="h-10 w-10 text-white" />
+                    </div>
+                    <h3 className="text-2xl font-bold mb-3">{service.title}</h3>
                     
-                    <h3 className="text-3xl font-bold text-slate-900 mb-4">{service.title}</h3>
-                    <p className="text-lg text-slate-600 mb-6 leading-relaxed">{service.description}</p>
-                    
-                    <div className="mb-8">
-                      <div className="flex items-center gap-3 mb-2">
-                        <div className="text-3xl font-bold text-blue-600">{service.price}</div>
+                    {/* Prix */}
+                    <div className="mb-4">
+                      <div className="flex items-center justify-center gap-3 mb-1">
+                        <div className="text-3xl font-black">{service.price}</div>
                         {service.originalPrice && (
-                          <div className="text-lg text-slate-400 line-through">{service.originalPrice}</div>
+                          <div className="text-lg text-white/70 line-through">{service.originalPrice}</div>
                         )}
                       </div>
                       {service.promoText && (
-                        <div className="text-sm text-green-600 font-semibold mb-1">{service.promoText}</div>
+                        <div className="text-sm bg-white/20 rounded-full px-3 py-1 inline-block">{service.promoText}</div>
                       )}
-                      <div className="text-slate-500">{service.duration}</div>
                     </div>
+                  </div>
 
-                    {/* Benefits */}
-                    <div className="space-y-4 mb-8">
-                      <h4 className="font-semibold text-slate-800 mb-3">Bénéfices Clés :</h4>
-                      {service.benefits.map((benefit, idx) => (
+                  {/* Contenu principal */}
+                  <CardContent className="p-8 flex-1 flex flex-col">
+                    <p className="text-slate-600 mb-6 leading-relaxed text-center flex-grow">{service.description}</p>
+                    
+                    {/* Bénéfices */}
+                    <div className="space-y-3 mb-8">
+                      <h4 className="font-bold text-slate-800 text-center mb-4">Bénéfices Clés :</h4>
+                      {service.benefits.slice(0, 3).map((benefit, idx) => (
                         <div key={idx} className="flex items-center">
-                          <div className="w-6 h-6 bg-green-500 rounded-full flex items-center justify-center mr-3">
+                          <div className={`w-6 h-6 bg-gradient-to-r ${colorClass} rounded-full flex items-center justify-center mr-3 flex-shrink-0`}>
                             <CheckCircle className="h-4 w-4 text-white" />
                           </div>
                           <span className="text-slate-700 font-medium">{benefit}</span>
