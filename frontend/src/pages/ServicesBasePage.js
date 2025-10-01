@@ -294,11 +294,13 @@ const ServicesBasePage = () => {
                         </div>
                       )}
                       
-                      <Link to="/contact" state={{ selectedService: service.title }}>
-                        <Button className="w-full bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-600 hover:to-blue-700 text-white font-semibold rounded-xl transition-all duration-300 shadow-lg hover:shadow-2xl transform hover:scale-105">
-                          Commencer ce projet
-                        </Button>
-                      </Link>
+                      <div className="mt-auto">
+                        <Link to="/contact" state={{ selectedService: service.title }}>
+                          <Button className="w-full bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-600 hover:to-blue-700 text-white font-semibold rounded-xl transition-all duration-300 shadow-lg hover:shadow-2xl transform hover:scale-105">
+                            Commencer ce projet
+                          </Button>
+                        </Link>
+                      </div>
                     </CardContent>
 
                     {/* Hover effect particles */}
