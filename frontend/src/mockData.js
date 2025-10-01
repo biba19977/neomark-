@@ -86,7 +86,7 @@ export const basicServices = [
 export const premiumServices = [
   {
     id: 1,
-    title: "Génération de Leads Automatisée",
+    title: "GENERATION DE LEADS",
     description: "Systèmes avancés de capture et qualification de leads avec IA pour maximiser vos conversions.",
     icon: "users",
     features: [
@@ -102,7 +102,9 @@ export const premiumServices = [
       "Réduction de 70% du temps de qualification",
       "ROI moyen de 450% sur 6 mois"
     ],
-    price: "À partir de 2 500€/mois",
+    price: "3 495€/mois",
+    originalPrice: "3 995€",
+    promoText: "(Prix promo jusqu'au 1er janvier 2026)",
     duration: "Setup 2 semaines + gestion continue",
     popular: true
   },
