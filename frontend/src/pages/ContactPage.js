@@ -204,7 +204,7 @@ const ContactPage = () => {
             📞 Parlons de votre Projet
           </Badge>
           <h1 className="text-5xl lg:text-6xl font-bold text-slate-900 mb-6">
-            Contactez <span className="bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">Néomark Agency</span>
+            Contactez <span className="bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">Neomark Agency</span>
           </h1>
           <p className="text-xl text-slate-600 max-w-3xl mx-auto mb-8 leading-relaxed">
             Prêt à transformer votre présence digitale ? Notre équipe d'experts vous accompagne 
