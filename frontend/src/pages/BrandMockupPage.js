@@ -277,7 +277,7 @@ const BrandMockupPage = () => {
               <div className="absolute inset-0 bg-gradient-to-r from-blue-900/80 via-purple-900/80 to-blue-900/80 flex items-center justify-center">
                 <div className="text-center text-white max-w-4xl mx-4">
                   <div className="mb-8">
-                    <h2 className="text-4xl font-bold mb-4">Néomark_Agency</h2>
+                    <h2 className="text-4xl font-bold mb-4">Neomark_Agency</h2>
                     <p className="text-xl opacity-90">Brand Identity & Color System</p>
                   </div>
                   
