@@ -178,7 +178,7 @@ const ServicesBasePage = () => {
               <Link to="/services-premium">
                 <Button variant="outline" className="group border-2 border-cyan-400 text-cyan-400 hover:bg-cyan-400 hover:text-slate-900 px-10 py-4 text-xl font-bold rounded-2xl transition-all duration-500">
                   <Brain className="mr-3 h-6 w-6 group-hover:text-slate-900 transition-colors duration-300" />
-                  Solutions IA Premium
+                  Solutions Automatisation Premium
                 </Button>
               </Link>
             </div>
