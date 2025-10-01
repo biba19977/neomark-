@@ -29,57 +29,102 @@ export const agencyInfo = {
 export const basicServices = [
   {
     id: 1,
-    title: "Création de Sites Web",
-    description: "Sites web sur mesure, responsives et optimisés SEO pour convertir vos visiteurs en clients.",
+    title: "Pack ESSENTIAL",
+    description: "Création complète du site internet vitrine avec optimisation SEO basique et hébergement sécurisé.",
     icon: "globe",
-    features: ["Design responsive", "Optimisation SEO", "Interface admin", "Support technique"],
-    price: "À partir de 1 200€",
-    duration: "2-4 semaines"
+    features: [
+      "Création complète du site internet vitrine (jusqu'à 5 pages)",
+      "Achat et configuration du nom de domaine",
+      "Mise en place d'un hébergement sécurisé (serveur rapide et fiable)",
+      "Intégration d'un certificat SSL (HTTPS)",
+      "Système de sauvegarde automatique du site",
+      "Rédaction de contenu optimisé pour le référencement",
+      "Intégration de mots-clés pertinents",
+      "Optimisation des balises (titres, meta, Hn)",
+      "Suivi mensuel basique du référencement"
+    ],
+    price: "145€/mois",
+    duration: "Service continu"
   },
   {
     id: 2,
-    title: "Publicités Meta & Google",
-    description: "Campagnes publicitaires ciblées sur Facebook, Instagram et Google pour maximiser votre ROI.",
-    icon: "target",
-    features: ["Ciblage précis", "Création visuelle", "Optimisation ROI", "Rapports détaillés"],
-    price: "À partir de 800€/mois",
-    duration: "Campaign continue"
+    title: "Pack STRATEGY",
+    description: "Tout le contenu du Pack Essential avec SEO & Référencement avancé et optimisé.",
+    icon: "search",
+    features: [
+      "Tout le contenu du Pack Essential",
+      "Analyse concurrentielle avec nos logiciels experts",
+      "Étude de mots-clés à fort potentiel",
+      "Optimisation technique (vitesse, indexation, maillage interne)",
+      "Création de backlinks de qualité",
+      "Suivi et reporting détaillé de la performance SEO"
+    ],
+    price: "235€/mois",
+    duration: "Service continu"
   },
   {
     id: 3,
-    title: "SEO & Référencement",
-    description: "Améliorez votre visibilité sur Google et attirez plus de clients qualifiés.",
-    icon: "search",
-    features: ["Audit SEO", "Optimisation technique", "Content marketing", "Link building"],
-    price: "À partir de 600€/mois",
-    duration: "3-6 mois"
+    title: "Pack ADVANCE",
+    description: "Mise en place et gestion complète d'une campagne Google Ads optimisée.",
+    icon: "target",
+    features: [
+      "Mise en place et gestion d'une campagne Google Ads",
+      "Création des annonces (textes + extensions)",
+      "Configuration du compte Google Ads et suivi des conversions",
+      "Optimisation de la campagne (CPC, ciblage, mots-clés)"
+    ],
+    price: "245€",
+    duration: "Mise en place",
+    note: "⚠️ Hors budget publicitaire (à la charge du client)"
   },
   {
     id: 4,
-    title: "Gestion Réseaux Sociaux",
-    description: "Développez votre présence sur les réseaux sociaux avec du contenu engageant.",
+    title: "Pack ORGANIC",
+    description: "Création et gestion d'un compte Instagram professionnel avec identité visuelle cohérente.",
     icon: "share2",
-    features: ["Stratégie content", "Création visuels", "Community management", "Analytics"],
-    price: "À partir de 500€/mois",
-    duration: "Gestion continue"
+    features: [
+      "Création et configuration d'un compte Instagram professionnel",
+      "Élaboration d'une identité visuelle cohérente (charte graphique adaptée au feed)",
+      "Rédaction et publication de 4 ou 8 posts par mois (selon formule)",
+      "Création de visuels professionnels (images, carrousels, mini-vidéos)",
+      "Optimisation des descriptions avec hashtags ciblés",
+      "Animation de la communauté (engagement basique)"
+    ],
+    price: "245€ (4 posts) / 450€ (8 posts)",
+    duration: "Service mensuel"
   },
   {
     id: 5,
-    title: "Email Marketing",
-    description: "Créez des campagnes email personnalisées pour fidéliser et convertir vos prospects.",
-    icon: "mail",
-    features: ["Templates design", "Segmentation", "Automatisation", "A/B testing"],
-    price: "À partir de 300€/mois",
-    duration: "Campaign continue"
+    title: "Pack IMPACT",
+    description: "Création et gestion de campagnes publicitaires sur Meta Ads (Facebook & Instagram).",
+    icon: "target",
+    features: [
+      "Création et gestion de campagnes publicitaires sur Meta Ads (Facebook & Instagram)",
+      "Paramétrage complet du Business Manager",
+      "Définition des audiences cibles",
+      "Création de visuels et textes publicitaires",
+      "Suivi et optimisation de la campagne"
+    ],
+    price: "245€",
+    duration: "Mise en place",
+    note: "⚠️ Hors budget publicitaire (à la charge du client)"
   },
   {
     id: 6,
-    title: "Analytics & Reporting",
-    description: "Suivez et analysez vos performances digitales avec des rapports détaillés.",
+    title: "Pack DESIGN",
+    description: "Création d'un logo professionnel unique avec charte graphique complète.",
     icon: "barChart3",
-    features: ["Dashboard custom", "KPI tracking", "Rapports mensuels", "Recommandations"],
-    price: "À partir de 200€/mois",
-    duration: "Suivi continu"
+    features: [
+      "Création d'un logo professionnel unique",
+      "Palette de couleurs",
+      "Typographies officielles", 
+      "Règles d'utilisation du logo",
+      "Exemples d'application (site, réseaux sociaux, print)",
+      "Dossier livré en différents formats (PNG, JPG, PDF, vectoriel)",
+      "Adaptation du design à la direction artistique (DA) de l'entreprise"
+    ],
+    price: "400€",
+    duration: "Prestation unique"
   }
 ];
 
