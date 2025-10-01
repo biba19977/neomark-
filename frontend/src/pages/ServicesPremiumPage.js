@@ -38,7 +38,7 @@ const ServicesPremiumPage = () => {
   const pricingPlans = [
     {
       id: "starter",
-      name: "Starter IA",
+      name: "PACK PRIMER",
       price: "1,500€",
       duration: "/mois",
       description: "Parfait pour débuter avec l'automatisation",
@@ -53,7 +53,7 @@ const ServicesPremiumPage = () => {
     },
     {
       id: "pro",
-      name: "Pro Business",
+      name: "PACK REVOLUTION",
       price: "2,800€",
       duration: "/mois",
       description: "Solution complète pour entreprises ambitieuses",
@@ -70,7 +70,7 @@ const ServicesPremiumPage = () => {
     },
     {
       id: "enterprise",
-      name: "Enterprise",
+      name: "PACK ELITE",
       price: "Sur mesure",
       duration: "",
       description: "Solutions IA sur mesure pour grandes entreprises",
