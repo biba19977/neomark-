@@ -1,7 +1,7 @@
 // Mock data for Néomark Agency website
 
 export const agencyInfo = {
-  name: "Néomark_Agency",
+  name: "NEOMARK AGENCY",
   tagline: "Votre Partenaire Digital de Confiance",
   description: "Agence digitale spécialisée dans la création de sites web, le marketing digital et l'automatisation intelligente pour propulser votre entreprise vers le succès.",
   
