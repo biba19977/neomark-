@@ -307,7 +307,7 @@ const ContactPage = () => {
           </p>
           
           {/* Enhanced Futuristic Stats */}
-          <div className="grid md:grid-cols-4 gap-8 max-w-5xl mx-auto mb-12">
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-8 max-w-5xl mx-auto mb-12">
             {[
               { value: "24h", label: "Réponse Garantie", icon: Clock, color: "from-cyan-400 to-blue-500" },
               { value: "Gratuit", label: "Consultation IA", icon: Brain, color: "from-blue-400 to-purple-500" },
