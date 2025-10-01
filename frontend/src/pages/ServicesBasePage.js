@@ -240,6 +240,9 @@ const ServicesBasePage = () => {
                         <div className="text-right">
                           <div className="text-2xl font-bold text-cyan-400">{service.price}</div>
                           <div className="text-sm text-slate-300">{service.duration}</div>
+                          {service.note && (
+                            <div className="text-xs text-orange-400 mt-1 font-medium">{service.note}</div>
+                          )}
                         </div>
                       </div>
                       <CardTitle className="text-xl font-bold text-white group-hover:text-cyan-400 transition-colors duration-300">
