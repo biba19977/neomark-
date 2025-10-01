@@ -386,31 +386,25 @@ const ContactPage = () => {
                         </div>
                       </div>
                       
-                      <div className="grid md:grid-cols-2 gap-8">
-                        <div className="group">
-                          <Label htmlFor="contact-phone" className="text-purple-400 font-bold flex items-center mb-3">
-                            <Phone className="h-4 w-4 mr-2" />
-                            Liaison Directe
-                          </Label>
+                      <div className="grid md:grid-cols-2 gap-6">
+                        <div>
+                          <Label htmlFor="contact-phone">Téléphone</Label>
                           <Input
                             id="contact-phone"
                             value={contactForm.phone}
                             onChange={(e) => setContactForm({...contactForm, phone: e.target.value})}
                             placeholder="+33 6 12 34 56 78"
-                            className="bg-white/10 border-purple-400/30 text-white placeholder-slate-400 focus:border-purple-400 focus:ring-purple-400/50 rounded-xl py-3 px-4 font-medium backdrop-blur-sm group-hover:bg-white/15 transition-all duration-300"
+                            className="mt-2"
                           />
                         </div>
-                        <div className="group">
-                          <Label htmlFor="contact-company" className="text-green-400 font-bold flex items-center mb-3">
-                            <Shield className="h-4 w-4 mr-2" />
-                            Organisation
-                          </Label>
+                        <div>
+                          <Label htmlFor="contact-company">Entreprise</Label>
                           <Input
                             id="contact-company"
                             value={contactForm.company}
                             onChange={(e) => setContactForm({...contactForm, company: e.target.value})}
                             placeholder="Nom de votre entreprise"
-                            className="bg-white/10 border-green-400/30 text-white placeholder-slate-400 focus:border-green-400 focus:ring-green-400/50 rounded-xl py-3 px-4 font-medium backdrop-blur-sm group-hover:bg-white/15 transition-all duration-300"
+                            className="mt-2"
                           />
                         </div>
                       </div>
