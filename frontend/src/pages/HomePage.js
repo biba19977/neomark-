@@ -309,19 +309,7 @@ const HomePage = () => {
                             />
                           </div>
                           
-                            {/* Texte NEOMARK_AGENCY integrated in circle */}
-                          <div className="text-center">
-                            <div className="text-white font-black text-sm leading-none mb-1 tracking-wide">
-                              <span className="text-white drop-shadow-lg">NEO</span>
-                              <span className="text-cyan-300 drop-shadow-lg animate-pulse">M</span>
-                              <span className="text-white drop-shadow-lg">A</span>
-                              <span className="text-cyan-300 drop-shadow-lg animate-pulse" style={{animationDelay: '0.3s'}}>R</span>
-                              <span className="text-white drop-shadow-lg">K</span>
-                            </div>
-                            <div className="text-[10px] font-bold tracking-widest text-cyan-200 opacity-90 drop-shadow">
-                              _AGENCY
-                            </div>
-                          </div>
+                          {/* Agency name removed as requested */}
                           
                           {/* AI Data Flow indicators */}
                           <div className="absolute inset-0">
