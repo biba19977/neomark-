@@ -409,41 +409,35 @@ const ContactPage = () => {
                         </div>
                       </div>
                       
-                      <div className="group">
-                        <Label htmlFor="contact-subject" className="text-yellow-400 font-bold flex items-center mb-3">
-                          <Target className="h-4 w-4 mr-2" />
-                          Catégorie Intelligence
-                        </Label>
+                      <div>
+                        <Label htmlFor="contact-subject">Sujet</Label>
                         <Select 
                           value={contactForm.subject} 
                           onValueChange={(value) => setContactForm({...contactForm, subject: value})}
                         >
-                          <SelectTrigger className="bg-white/10 border-yellow-400/30 text-white focus:border-yellow-400 focus:ring-yellow-400/50 rounded-xl py-3 px-4 font-medium backdrop-blur-sm group-hover:bg-white/15 transition-all duration-300">
-                            <SelectValue placeholder="Sélectionnez votre domaine d'intérêt" />
+                          <SelectTrigger className="mt-2">
+                            <SelectValue placeholder="Choisissez un sujet" />
                           </SelectTrigger>
-                          <SelectContent className="bg-slate-900 border-cyan-400/30 text-white backdrop-blur-lg">
-                            <SelectItem value="Demande générale" className="hover:bg-cyan-500/20">🤖 Consultation IA Générale</SelectItem>
-                            <SelectItem value="Services de base" className="hover:bg-blue-500/20">⚡ Solutions Digitales Fondamentales</SelectItem>
-                            <SelectItem value="Solutions Premium IA" className="hover:bg-purple-500/20">🚀 Innovation IA Premium</SelectItem>
-                            <SelectItem value="Support technique" className="hover:bg-green-500/20">🔧 Assistance Technique Avancée</SelectItem>
-                            <SelectItem value="Partenariat" className="hover:bg-orange-500/20">🤝 Alliance Stratégique</SelectItem>
+                          <SelectContent>
+                            <SelectItem value="Demande générale">Demande générale</SelectItem>
+                            <SelectItem value="Services de base">Services de base</SelectItem>
+                            <SelectItem value="Solutions Premium">Solutions Premium</SelectItem>
+                            <SelectItem value="Support technique">Support technique</SelectItem>
+                            <SelectItem value="Partenariat">Partenariat</SelectItem>
                           </SelectContent>
                         </Select>
                       </div>
                       
-                      <div className="group">
-                        <Label htmlFor="contact-message" className="text-pink-400 font-bold flex items-center mb-3">
-                          <Brain className="h-4 w-4 mr-2" />
-                          Transmission de Données *
-                        </Label>
+                      <div>
+                        <Label htmlFor="contact-message">Message *</Label>
                         <Textarea
                           id="contact-message"
                           value={contactForm.message}
                           onChange={(e) => setContactForm({...contactForm, message: e.target.value})}
-                          placeholder="Partagez votre vision, vos défis, vos objectifs... Notre IA analyse et optimise votre demande pour une réponse ultra-personnalisée."
+                          placeholder="Décrivez votre projet ou votre demande..."
                           required
-                          rows={6}
-                          className="bg-white/10 border-pink-400/30 text-white placeholder-slate-400 focus:border-pink-400 focus:ring-pink-400/50 rounded-xl py-4 px-4 font-medium backdrop-blur-sm group-hover:bg-white/15 transition-all duration-300 resize-none"
+                          rows={5}
+                          className="mt-2"
                         />
                       </div>
                       
