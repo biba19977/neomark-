@@ -474,208 +474,159 @@ const ContactPage = () => {
                       Obtenez un devis détaillé et sur mesure pour votre projet digital. Plus vous nous donnez d'informations, plus notre proposition sera précise.
                     </p>
                   </CardHeader>
-                  <CardContent className="relative z-10">
-                    <form onSubmit={handleQuoteSubmit} className="space-y-8">
-                      <div className="grid md:grid-cols-2 gap-8">
-                        <div className="group">
-                          <Label htmlFor="quote-name" className="text-cyan-400 font-bold flex items-center mb-3">
-                            <Cpu className="h-4 w-4 mr-2" />
-                            Profil Client IA *
-                          </Label>
+                  <CardContent>
+                    <form onSubmit={handleQuoteSubmit} className="space-y-6">
+                      <div className="grid md:grid-cols-2 gap-6">
+                        <div>
+                          <Label htmlFor="quote-name">Nom complet *</Label>
                           <Input
                             id="quote-name"
                             value={quoteForm.name}
                             onChange={(e) => setQuoteForm({...quoteForm, name: e.target.value})}
-                            placeholder="Votre identité complète"
+                            placeholder="Votre nom complet"
                             required
-                            className="bg-white/10 border-cyan-400/30 text-white placeholder-slate-400 focus:border-cyan-400 focus:ring-cyan-400/50 rounded-xl py-3 px-4 font-medium backdrop-blur-sm group-hover:bg-white/15 transition-all duration-300"
+                            className="mt-2"
                           />
                         </div>
-                        <div className="group">
-                          <Label htmlFor="quote-email" className="text-blue-400 font-bold flex items-center mb-3">
-                            <Globe className="h-4 w-4 mr-2" />
-                            Interface Communication *
-                          </Label>
+                        <div>
+                          <Label htmlFor="quote-email">Email *</Label>
                           <Input
                             id="quote-email"
                             type="email"
                             value={quoteForm.email}
                             onChange={(e) => setQuoteForm({...quoteForm, email: e.target.value})}
-                            placeholder="contact@votre-domaine.com"
+                            placeholder="votre@email.com"
                             required
-                            className="bg-white/10 border-blue-400/30 text-white placeholder-slate-400 focus:border-blue-400 focus:ring-blue-400/50 rounded-xl py-3 px-4 font-medium backdrop-blur-sm group-hover:bg-white/15 transition-all duration-300"
+                            className="mt-2"
                           />
                         </div>
                       </div>
                       
-                      <div className="grid md:grid-cols-2 gap-8">
-                        <div className="group">
-                          <Label htmlFor="quote-phone" className="text-purple-400 font-bold flex items-center mb-3">
-                            <Phone className="h-4 w-4 mr-2" />
-                            Canal Direct *
-                          </Label>
+                      <div className="grid md:grid-cols-2 gap-6">
+                        <div>
+                          <Label htmlFor="quote-phone">Téléphone *</Label>
                           <Input
                             id="quote-phone"
                             value={quoteForm.phone}
                             onChange={(e) => setQuoteForm({...quoteForm, phone: e.target.value})}
                             placeholder="+33 6 12 34 56 78"
                             required
-                            className="bg-white/10 border-purple-400/30 text-white placeholder-slate-400 focus:border-purple-400 focus:ring-purple-400/50 rounded-xl py-3 px-4 font-medium backdrop-blur-sm group-hover:bg-white/15 transition-all duration-300"
+                            className="mt-2"
                           />
                         </div>
-                        <div className="group">
-                          <Label htmlFor="quote-company" className="text-green-400 font-bold flex items-center mb-3">
-                            <Shield className="h-4 w-4 mr-2" />
-                            Entité Business *
-                          </Label>
+                        <div>
+                          <Label htmlFor="quote-company">Entreprise *</Label>
                           <Input
                             id="quote-company"
                             value={quoteForm.company}
                             onChange={(e) => setQuoteForm({...quoteForm, company: e.target.value})}
-                            placeholder="Nom de votre organisation"
+                            placeholder="Nom de votre entreprise"
                             required
-                            className="bg-white/10 border-green-400/30 text-white placeholder-slate-400 focus:border-green-400 focus:ring-green-400/50 rounded-xl py-3 px-4 font-medium backdrop-blur-sm group-hover:bg-white/15 transition-all duration-300"
+                            className="mt-2"
                           />
                         </div>
                       </div>
                       
-                      <div className="group">
-                        <Label htmlFor="quote-website" className="text-yellow-400 font-bold flex items-center mb-3">
-                          <Globe className="h-4 w-4 mr-2" />
-                          Plateforme Digitale Actuelle
-                        </Label>
+                      <div>
+                        <Label htmlFor="quote-website">Site web actuel</Label>
                         <Input
                           id="quote-website"
                           value={quoteForm.website}
                           onChange={(e) => setQuoteForm({...quoteForm, website: e.target.value})}
-                          placeholder="https://www.votre-ecosystem-digital.com"
-                          className="bg-white/10 border-yellow-400/30 text-white placeholder-slate-400 focus:border-yellow-400 focus:ring-yellow-400/50 rounded-xl py-3 px-4 font-medium backdrop-blur-sm group-hover:bg-white/15 transition-all duration-300"
+                          placeholder="https://www.votre-site.com"
+                          className="mt-2"
                         />
                       </div>
                       
-                      <div className="group">
-                        <Label className="text-pink-400 font-bold flex items-center mb-4">
-                          <Brain className="h-5 w-5 mr-2" />
-                          Modules IA Sélectionnés *
-                        </Label>
-                        <div className="grid md:grid-cols-2 gap-4">
-                          {services.map((service, index) => {
-                            const colors = [
-                              'from-cyan-400 to-blue-500',
-                              'from-blue-400 to-purple-500', 
-                              'from-purple-400 to-pink-500',
-                              'from-pink-400 to-red-500',
-                              'from-red-400 to-orange-500',
-                              'from-orange-400 to-yellow-500',
-                              'from-yellow-400 to-green-500',
-                              'from-green-400 to-emerald-500',
-                              'from-emerald-400 to-cyan-500'
-                            ];
-                            const colorClass = colors[index % colors.length];
-                            
-                            return (
-                              <label 
-                                key={service}
-                                className={`group/item flex items-center p-4 border-2 rounded-2xl cursor-pointer transition-all duration-500 transform hover:scale-105 ${
-                                  quoteForm.services.includes(service)
-                                    ? `border-cyan-400/70 bg-gradient-to-r ${colorClass} bg-opacity-20 text-white shadow-lg`
-                                    : 'border-slate-600/30 bg-white/10 backdrop-blur-sm hover:border-cyan-400/50 text-slate-300 hover:text-white'
-                                }`}
-                              >
-                                <input
-                                  type="checkbox"
-                                  checked={quoteForm.services.includes(service)}
-                                  onChange={() => handleServiceToggle(service)}
-                                  className="sr-only"
-                                />
-                                <div className={`w-6 h-6 rounded-full mr-4 flex items-center justify-center transition-all duration-300 ${
-                                  quoteForm.services.includes(service) 
-                                    ? `bg-gradient-to-r ${colorClass} shadow-lg` 
-                                    : 'bg-slate-600/50 group-hover/item:bg-cyan-400/50'
-                                }`}>
-                                  <CheckCircle className={`h-4 w-4 ${
-                                    quoteForm.services.includes(service) ? 'text-white' : 'text-transparent'
-                                  }`} />
-                                </div>
-                                <span className="font-medium">{service}</span>
-                              </label>
-                            );
-                          })}
+                      <div>
+                        <Label>Services souhaités *</Label>
+                        <div className="grid md:grid-cols-2 gap-3 mt-3">
+                          {services.map((service) => (
+                            <label 
+                              key={service}
+                              className={`flex items-center p-3 border-2 rounded-lg cursor-pointer transition-all ${
+                                quoteForm.services.includes(service)
+                                  ? 'border-blue-500 bg-blue-50 text-blue-700'
+                                  : 'border-slate-200 hover:border-slate-300'
+                              }`}
+                            >
+                              <input
+                                type="checkbox"
+                                checked={quoteForm.services.includes(service)}
+                                onChange={() => handleServiceToggle(service)}
+                                className="sr-only"
+                              />
+                              <CheckCircle className={`h-5 w-5 mr-3 ${
+                                quoteForm.services.includes(service) ? 'text-blue-600' : 'text-slate-400'
+                              }`} />
+                              <span className="text-sm font-medium">{service}</span>
+                            </label>
+                          ))}
                         </div>
                       </div>
                       
-                      <div className="grid md:grid-cols-2 gap-8">
-                        <div className="group">
-                          <Label htmlFor="quote-budget" className="text-emerald-400 font-bold flex items-center mb-3">
-                            <Database className="h-4 w-4 mr-2" />
-                            Allocation Budgétaire IA
-                          </Label>
+                      <div className="grid md:grid-cols-2 gap-6">
+                        <div>
+                          <Label htmlFor="quote-budget">Budget estimé</Label>
                           <Select 
                             value={quoteForm.budget} 
                             onValueChange={(value) => setQuoteForm({...quoteForm, budget: value})}
                           >
-                            <SelectTrigger className="bg-white/10 border-emerald-400/30 text-white focus:border-emerald-400 focus:ring-emerald-400/50 rounded-xl py-3 px-4 font-medium backdrop-blur-sm group-hover:bg-white/15 transition-all duration-300">
-                              <SelectValue placeholder="Définissez votre enveloppe d'investissement" />
+                            <SelectTrigger className="mt-2">
+                              <SelectValue placeholder="Sélectionnez votre budget" />
                             </SelectTrigger>
-                            <SelectContent className="bg-slate-900 border-emerald-400/30 text-white backdrop-blur-lg">
+                            <SelectContent>
                               {budgetRanges.map((range) => (
-                                <SelectItem key={range} value={range} className="hover:bg-emerald-500/20">💰 {range}</SelectItem>
+                                <SelectItem key={range} value={range}>{range}</SelectItem>
                               ))}
                             </SelectContent>
                           </Select>
                         </div>
-                        <div className="group">
-                          <Label htmlFor="quote-timeline" className="text-orange-400 font-bold flex items-center mb-3">
-                            <Clock className="h-4 w-4 mr-2" />
-                            Chronologie d'Exécution
-                          </Label>
+                        <div>
+                          <Label htmlFor="quote-timeline">Délai souhaité</Label>
                           <Select 
                             value={quoteForm.timeline} 
                             onValueChange={(value) => setQuoteForm({...quoteForm, timeline: value})}
                           >
-                            <SelectTrigger className="bg-white/10 border-orange-400/30 text-white focus:border-orange-400 focus:ring-orange-400/50 rounded-xl py-3 px-4 font-medium backdrop-blur-sm group-hover:bg-white/15 transition-all duration-300">
-                              <SelectValue placeholder="Planifiez votre timeline d'innovation" />
+                            <SelectTrigger className="mt-2">
+                              <SelectValue placeholder="Sélectionnez le délai" />
                             </SelectTrigger>
-                            <SelectContent className="bg-slate-900 border-orange-400/30 text-white backdrop-blur-lg">
+                            <SelectContent>
                               {timelineOptions.map((option) => (
-                                <SelectItem key={option} value={option} className="hover:bg-orange-500/20">⏱️ {option}</SelectItem>
+                                <SelectItem key={option} value={option}>{option}</SelectItem>
                               ))}
                             </SelectContent>
                           </Select>
                         </div>
                       </div>
                       
-                      <div className="group">
-                        <Label htmlFor="quote-description" className="text-purple-400 font-bold flex items-center mb-3">
-                          <Brain className="h-5 w-5 mr-2" />
-                          Spécifications Projet IA *
-                        </Label>
+                      <div>
+                        <Label htmlFor="quote-description">Description détaillée du projet *</Label>
                         <Textarea
                           id="quote-description"
                           value={quoteForm.description}
                           onChange={(e) => setQuoteForm({...quoteForm, description: e.target.value})}
-                          placeholder="Détaillez votre vision révolutionnaire : objectifs stratégiques, audience cible, fonctionnalités IA désirées, contraintes techniques, KPIs attendus... Notre algorithme d'analyse optimise votre demande."
+                          placeholder="Décrivez votre projet en détail : objectifs, cible, fonctionnalités souhaitées, contraintes particulières..."
                           required
-                          rows={7}
-                          className="bg-white/10 border-purple-400/30 text-white placeholder-slate-400 focus:border-purple-400 focus:ring-purple-400/50 rounded-xl py-4 px-4 font-medium backdrop-blur-sm group-hover:bg-white/15 transition-all duration-300 resize-none"
+                          rows={6}
+                          className="mt-2"
                         />
                       </div>
                       
                       <Button 
                         type="submit" 
-                        className="group w-full bg-gradient-to-r from-yellow-500 to-orange-500 hover:from-yellow-600 hover:to-orange-600 text-black py-4 text-xl font-black rounded-2xl shadow-2xl hover:shadow-3xl transition-all duration-500 transform hover:scale-105 border border-yellow-400/50"
+                        className="w-full bg-gradient-to-r from-green-600 to-emerald-600 hover:from-green-700 hover:to-emerald-700 text-white py-3 text-lg font-semibold rounded-xl shadow-lg hover:shadow-xl transition-all duration-300"
                         disabled={isSubmitting}
                       >
                         {isSubmitting ? (
                           <>
-                            <div className="animate-spin rounded-full h-6 w-6 border-b-2 border-black mr-3"></div>
-                            Calcul IA en cours...
+                            <div className="animate-spin rounded-full h-5 w-5 border-b-2 border-white mr-2"></div>
+                            Envoi en cours...
                           </>
                         ) : (
                           <>
-                            <Target className="h-6 w-6 mr-3 group-hover:rotate-12 transition-transform duration-300" />
-                            Générer Devis IA Intelligent
-                            <Sparkles className="h-6 w-6 ml-3 group-hover:scale-110 transition-transform duration-300" />
+                            <Target className="h-5 w-5 mr-2" />
+                            Demander un Devis Gratuit
                           </>
                         )}
                       </Button>
