@@ -123,7 +123,7 @@ const HomePage = () => {
                           </div>
                           <div className="absolute inset-0 bg-blue-500 opacity-0 group-hover:opacity-10 rounded-lg transition-opacity duration-300"></div>
                         </div>
-                        <div className="text-sm text-slate-600 font-medium capitalize">
+                        <div className="text-xs sm:text-sm text-slate-600 font-medium capitalize">
                           {key === 'projects' ? 'Projets' : 
                            key === 'clients' ? 'Clients' : 
                            key === 'experience' ? 'Ans d\'exp.' : 'Satisfaction'}
