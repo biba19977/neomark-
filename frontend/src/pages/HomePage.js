@@ -118,7 +118,7 @@ const HomePage = () => {
                     {Object.entries(agencyInfo.stats).map(([key, value], index) => (
                       <div key={key} className="text-center group hover-lift">
                         <div className="relative">
-                          <div className="text-4xl font-black text-blue-600 mb-2">
+                          <div className="text-2xl sm:text-3xl lg:text-4xl font-black text-blue-600 mb-2">
                             <AnimatedCounter end={value} suffix={key === 'satisfaction' ? '%' : '+'} />
                           </div>
                           <div className="absolute inset-0 bg-blue-500 opacity-0 group-hover:opacity-10 rounded-lg transition-opacity duration-300"></div>
