@@ -230,7 +230,7 @@ export const testimonials = [
     name: "Marc Dubois",
     company: "InnovCorp",
     role: "CEO",
-    content: "Les solutions IA développées par Néomark ont révolutionné notre service client. Un ROI exceptionnel et une équipe à l'écoute.",
+    content: "Les solutions IA développées par Neomark ont révolutionné notre service client. Un ROI exceptionnel et une équipe à l'écoute.",
     rating: 5,
     avatar: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop&crop=face"
   },
