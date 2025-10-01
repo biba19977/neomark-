@@ -519,9 +519,9 @@ const HomePage = () => {
                     </CardHeader>
                     <CardContent className="relative z-10">
                       <p className="text-slate-600 mb-6 leading-relaxed text-lg">{service.description}</p>
-                      <div className="space-y-3">
+                      <div className="flex items-center gap-3">
                         <div className="text-2xl font-black text-blue-600">{service.price}</div>
-                        <div className="text-sm text-slate-500 font-medium">{service.duration}</div>
+                        <div className="text-sm text-slate-500 font-medium">• {service.duration}</div>
                       </div>
                     </CardContent>
 
