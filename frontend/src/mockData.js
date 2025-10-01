@@ -83,7 +83,7 @@ export const basicServices = [
     ],
     price: "245€",
     duration: "Mise en place",
-    note: "⚠️ Hors budget publicitaire (à la charge du client)"
+    note: "⚠️ Hors budget publicitaire"
   },
   {
     id: 4,
@@ -123,7 +123,7 @@ export const basicServices = [
     ],
     price: "245€",
     duration: "Mise en place",
-    note: "⚠️ Hors budget publicitaire (à la charge du client)"
+    note: "⚠️ Hors budget publicitaire"
   },
   {
     id: 6,
