@@ -38,7 +38,7 @@ const ServicesPremiumPage = () => {
   const pricingPlans = [
     {
       id: "starter",
-      name: "PACK PRIMER",
+      name: "🚀 PACK PRIMER",
       price: "1,500€",
       duration: "/mois",
       description: "Parfait pour débuter avec l'automatisation",
