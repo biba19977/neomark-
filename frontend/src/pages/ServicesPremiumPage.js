@@ -549,7 +549,7 @@ const ServicesPremiumPage = () => {
           </h2>
           <p className="text-xl mb-8 opacity-90">
             Ne laissez pas vos concurrents prendre l'avantage. Découvrez dès aujourd'hui 
-            comment nos solutions IA premium peuvent révolutionner votre business.
+            comment nos solutions Automatisation premium peuvent révolutionner votre business.
           </p>
           
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
