@@ -639,39 +639,15 @@ const ContactPage = () => {
         </div>
       </section>
 
-      {/* Why Choose Us - AI Enhanced */}
-      <section className="relative py-32">
-        {/* Advanced Background Effects */}
-        <div className="absolute inset-0 opacity-20">
-          {[...Array(20)].map((_, i) => (
-            <div
-              key={i}
-              className="absolute rounded-full opacity-40 animate-float"
-              style={{
-                left: `${Math.random() * 100}%`,
-                top: `${Math.random() * 100}%`,
-                width: `${30 + Math.random() * 50}px`,
-                height: `${30 + Math.random() * 50}px`,
-                background: `linear-gradient(45deg, #22d3ee, #3b82f6)`,
-                filter: 'blur(15px)',
-                animationDelay: `${Math.random() * 6}s`,
-                animationDuration: `${6 + Math.random() * 8}s`
-              }}
-            />
-          ))}
-        </div>
-
-        <div className="relative max-w-7xl mx-auto px-6">
-          <div className="text-center mb-20">
-            <Badge className="bg-gradient-to-r from-yellow-500 to-orange-500 text-black px-6 py-3 mb-8 text-lg font-black shadow-2xl">
-              <Star className="h-5 w-5 mr-2" />
-              Excellence IA Certifiée
-            </Badge>
-            <h2 className="text-5xl lg:text-7xl font-black text-white mb-8">
-              L'Avantage <span className="bg-gradient-to-r from-cyan-400 to-purple-400 bg-clip-text text-transparent">Intelligence Artificielle</span>
+      {/* Why Choose Us */}
+      <section className="py-20 bg-gradient-to-br from-slate-50 to-white">
+        <div className="max-w-7xl mx-auto px-6">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl font-bold text-slate-900 mb-6">
+              Pourquoi Nous Faire Confiance ?
             </h2>
-            <p className="text-2xl text-slate-200 max-w-4xl mx-auto leading-relaxed">
-              Une approche révolutionnaire alimentée par l'IA, une expertise de pointe et des résultats exponentiels
+            <p className="text-xl text-slate-600 max-w-3xl mx-auto">
+              Une approche personnalisée, une expertise reconnue et des résultats mesurables
             </p>
           </div>
 
