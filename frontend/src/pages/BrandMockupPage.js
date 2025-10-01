@@ -21,7 +21,7 @@ const BrandMockupPage = () => {
             <h1 className="text-5xl font-bold">Mockups Palette de Couleurs</h1>
           </div>
           <Badge className="bg-white/20 text-white px-6 py-3 text-lg font-semibold mb-6">
-            Néomark_Agency - Brand Identity
+            Neomark_Agency - Brand Identity
           </Badge>
           <p className="text-xl opacity-90 max-w-3xl mx-auto">
             Mockups professionnels de la palette de couleurs pour vos brochures, 
