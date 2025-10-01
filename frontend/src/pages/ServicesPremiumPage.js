@@ -126,26 +126,7 @@ const ServicesPremiumPage = () => {
         </svg>
       </div>
 
-      {/* Holographic Data Stream */}
-      <div className="fixed inset-0 pointer-events-none">
-        {[...Array(50)].map((_, i) => (
-          <div
-            key={i}
-            className="absolute rounded-full animate-float"
-            style={{
-              left: `${Math.random() * 100}%`,
-              top: `${Math.random() * 100}%`,
-              width: `${2 + Math.random() * 4}px`,
-              height: `${2 + Math.random() * 4}px`,
-              background: `linear-gradient(45deg, #fbbf24, #f59e0b, #d97706)`,
-              animationDelay: `${Math.random() * 6}s`,
-              animationDuration: `${5 + Math.random() * 8}s`,
-              boxShadow: '0 0 15px #f59e0b',
-              opacity: 0.7
-            }}
-          />
-        ))}
-      </div>
+      {/* Particles removed as requested */}
 
       {/* Quantum Grid Pattern */}
       <div className="absolute inset-0 opacity-5">
