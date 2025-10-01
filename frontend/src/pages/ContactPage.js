@@ -329,22 +329,22 @@ const ContactPage = () => {
 
           {/* AI Integration Badges */}
           <div className="flex flex-wrap items-center justify-center gap-3 sm:gap-6 mb-8">
-            <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-4 border border-cyan-400/30">
-              <div className="flex items-center gap-3">
-                <Brain className="h-6 w-6 text-cyan-400" />
-                <span className="text-white font-semibold">IA Conversationnelle</span>
+            <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-3 sm:p-4 border border-cyan-400/30">
+              <div className="flex items-center gap-2 sm:gap-3">
+                <Brain className="h-4 w-4 sm:h-6 sm:w-6 text-cyan-400" />
+                <span className="text-white font-semibold text-sm sm:text-base">IA Conversationnelle</span>
               </div>
             </div>
-            <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-4 border border-blue-400/30">
-              <div className="flex items-center gap-3">
-                <Database className="h-6 w-6 text-blue-400" />
-                <span className="text-white font-semibold">Smart Analytics</span>
+            <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-3 sm:p-4 border border-blue-400/30">
+              <div className="flex items-center gap-2 sm:gap-3">
+                <Database className="h-4 w-4 sm:h-6 sm:w-6 text-blue-400" />
+                <span className="text-white font-semibold text-sm sm:text-base">Smart Analytics</span>
               </div>
             </div>
-            <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-4 border border-purple-400/30">
-              <div className="flex items-center gap-3">
-                <Network className="h-6 w-6 text-purple-400" />
-                <span className="text-white font-semibold">Automatisation</span>
+            <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-3 sm:p-4 border border-purple-400/30">
+              <div className="flex items-center gap-2 sm:gap-3">
+                <Network className="h-4 w-4 sm:h-6 sm:w-6 text-purple-400" />
+                <span className="text-white font-semibold text-sm sm:text-base">Automatisation</span>
               </div>
             </div>
           </div>
