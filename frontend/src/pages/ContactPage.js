@@ -426,7 +426,7 @@ const ContactPage = () => {
                     </div>
                     <div>
                       <div className="font-bold mb-2 text-green-400">Disponibilité IA</div>
-                      <div className="text-slate-200 font-medium">{agencyInfo.contact.hours}</div>
+                      <div className="text-white font-medium">{agencyInfo.contact.hours}</div>
                     </div>
                   </div>
 
