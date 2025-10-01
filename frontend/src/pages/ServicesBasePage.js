@@ -253,17 +253,24 @@ const ServicesBasePage = () => {
                       </div>
                     </CardHeader>
                     
-                    <CardContent className="relative z-10">
-                      <p className="text-slate-300 mb-6 leading-relaxed">{service.description}</p>
+                    <CardContent className="relative z-10 flex-grow flex flex-col">
+                      <p className="text-slate-300 mb-6 leading-relaxed text-center">{service.description}</p>
                       
                       {/* Features List */}
-                      <div className="space-y-3 mb-6">
-                        {service.features.map((feature, idx) => (
-                          <div key={idx} className="flex items-center">
-                            <CheckCircle className="h-5 w-5 text-cyan-400 mr-3 flex-shrink-0" />
-                            <span className="text-slate-200">{feature}</span>
+                      <div className="space-y-3 mb-6 flex-grow">
+                        {service.features.slice(0, 6).map((feature, idx) => (
+                          <div key={idx} className="flex items-start">
+                            <CheckCircle className="h-5 w-5 text-cyan-400 mr-3 flex-shrink-0 mt-0.5" />
+                            <span className="text-slate-200 text-sm">{feature}</span>
                           </div>
                         ))}
+                        {service.features.length > 6 && (
+                          <div className="text-center mt-4">
+                            <span className="text-cyan-400 text-sm font-medium">
+                              + {service.features.length - 6} autres fonctionnalités
+                            </span>
+                          </div>
+                        )}
                       </div>
 
                       {/* Expanded Content */}
