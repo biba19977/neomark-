@@ -145,25 +145,7 @@ const ServicesPremiumPage = () => {
 
       {/* Hero Section - Enhanced */}
       <section className="bg-gradient-to-br from-slate-900 via-blue-900 to-slate-900 text-white py-32 relative overflow-hidden">
-        {/* Advanced Background Effects */}
-        <div className="absolute inset-0">
-          {[...Array(30)].map((_, i) => (
-            <div
-              key={i}
-              className="absolute rounded-full opacity-30 animate-float"
-              style={{
-                left: `${Math.random() * 100}%`,
-                top: `${Math.random() * 100}%`,
-                width: `${20 + Math.random() * 60}px`,
-                height: `${20 + Math.random() * 60}px`,
-                background: `linear-gradient(45deg, #fbbf24, #f59e0b)`,
-                filter: 'blur(20px)',
-                animationDelay: `${Math.random() * 8}s`,
-                animationDuration: `${8 + Math.random() * 10}s`
-              }}
-            />
-          ))}
-        </div>
+        {/* Background effects removed as requested */}
         
         {/* Holographic UI Elements */}
         <div className="absolute inset-0 flex items-center justify-center opacity-20">
