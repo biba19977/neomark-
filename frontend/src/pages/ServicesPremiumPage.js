@@ -53,7 +53,7 @@ const ServicesPremiumPage = () => {
     },
     {
       id: "pro",
-      name: "PACK REVOLUTION",
+      name: "⭐ PACK REVOLUTION",
       price: "2,800€",
       duration: "/mois",
       description: "Solution complète pour entreprises ambitieuses",
