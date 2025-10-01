@@ -637,7 +637,7 @@ const HomePage = () => {
               <Link to="/services-premium">
                 <Button className="group bg-gradient-to-r from-yellow-500 to-orange-500 hover:from-yellow-600 hover:to-orange-600 text-black px-12 py-6 text-2xl font-black rounded-2xl shadow-2xl hover:shadow-3xl transition-all duration-500 transform hover:scale-110 btn-magnetic">
                   <Rocket className="mr-3 h-7 w-7 group-hover:rotate-12 transition-transform duration-300" />
-                  <span className="group-hover:animate-shimmer">Découvrir nos Solutions IA Premium</span>
+                  <span className="group-hover:animate-shimmer">Découvrir nos Solutions Automatisation Premium</span>
                   <ArrowRight className="ml-3 h-7 w-7 group-hover:translate-x-2 transition-transform duration-300" />
                 </Button>
               </Link>
