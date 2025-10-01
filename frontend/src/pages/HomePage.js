@@ -676,11 +676,11 @@ const HomePage = () => {
                     
                     <Quote className="h-12 w-12 text-slate-300 mb-6 group-hover:text-green-400 transition-colors duration-300" />
                     
-                    <p className="text-slate-700 mb-8 italic leading-relaxed text-lg">
+                    <p className="text-slate-700 mb-8 italic leading-relaxed text-lg flex-grow">
                       "{testimonial.content}"
                     </p>
                     
-                    <div className="flex items-center space-x-4">
+                    <div className="flex items-center space-x-4 mt-auto">
                       <div className="relative">
                         <img 
                           src={testimonial.avatar} 
