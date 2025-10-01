@@ -304,7 +304,7 @@ const HomePage = () => {
                           <div className="w-12 h-12 sm:w-16 sm:h-16 mb-2 rounded-full overflow-hidden border-2 border-cyan-400/50 shadow-2xl">
                             <img 
                               src="https://customer-assets.emergentagent.com/job_futuristic-ai-8/artifacts/pv2hwopq_WhatsApp%20Image%202025-10-02%20at%2000.06.38.jpeg"
-                              alt="Néomark Agency Logo"
+                              alt="Neomark Agency Logo"
                               className="w-full h-full object-cover animate-pulse"
                             />
                           </div>
