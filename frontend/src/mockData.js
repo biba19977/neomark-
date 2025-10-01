@@ -29,7 +29,7 @@ export const agencyInfo = {
 export const basicServices = [
   {
     id: 1,
-    title: "Pack ESSENTIAL",
+    title: "PACK ESSENTIAL",
     description: "Création complète du site internet vitrine avec optimisation SEO basique et hébergement sécurisé.",
     icon: "globe",
     features: [
@@ -48,7 +48,7 @@ export const basicServices = [
   },
   {
     id: 2,
-    title: "Pack STRATEGY",
+    title: "PACK STRATEGY",
     description: "Tout le contenu du Pack Essential avec SEO & Référencement avancé et optimisé.",
     icon: "search",
     features: [
@@ -57,21 +57,29 @@ export const basicServices = [
       "Étude de mots-clés à fort potentiel",
       "Optimisation technique (vitesse, indexation, maillage interne)",
       "Création de backlinks de qualité",
-      "Suivi et reporting détaillé de la performance SEO"
+      "Suivi et reporting détaillé de la performance SEO",
+      "Audit SEO mensuel complet",
+      "Stratégie de contenu SEO personnalisée",
+      "Tracking des positions et ROI"
     ],
     price: "235€/mois",
     duration: "Service continu"
   },
   {
     id: 3,
-    title: "Pack ADVANCE",
-    description: "Mise en place et gestion complète d'une campagne Google Ads optimisée.",
+    title: "PACK ADVANCE",
+    description: "Mise en place et gestion complète d'une campagne Google Ads optimisée pour maximiser votre ROI.",
     icon: "target",
     features: [
       "Mise en place et gestion d'une campagne Google Ads",
       "Création des annonces (textes + extensions)",
       "Configuration du compte Google Ads et suivi des conversions",
-      "Optimisation de la campagne (CPC, ciblage, mots-clés)"
+      "Optimisation de la campagne (CPC, ciblage, mots-clés)",
+      "Recherche de mots-clés stratégiques",
+      "A/B testing des annonces",
+      "Rapports de performance détaillés",
+      "Ajustements budgétaires optimisés",
+      "Support et conseils personnalisés"
     ],
     price: "245€",
     duration: "Mise en place",
@@ -79,31 +87,39 @@ export const basicServices = [
   },
   {
     id: 4,
-    title: "Pack ORGANIC",
-    description: "Création et gestion d'un compte Instagram professionnel avec identité visuelle cohérente.",
+    title: "PACK ORGANIC",
+    description: "Création et gestion d'un compte Instagram professionnel avec identité visuelle cohérente. 245€ pour 4 posts par mois et 450€ pour 8 posts mensuels.",
     icon: "share2",
     features: [
       "Création et configuration d'un compte Instagram professionnel",
       "Élaboration d'une identité visuelle cohérente (charte graphique adaptée au feed)",
-      "Rédaction et publication de 4 ou 8 posts par mois (selon formule)",
+      "Rédaction et publication de posts professionnels",
       "Création de visuels professionnels (images, carrousels, mini-vidéos)",
       "Optimisation des descriptions avec hashtags ciblés",
-      "Animation de la communauté (engagement basique)"
+      "Animation de la communauté (engagement basique)",
+      "Planification de contenu mensuel",
+      "Analyse des performances et insights",
+      "Conseils stratégiques pour l'engagement"
     ],
-    price: "245€ (4 posts) / 450€ (8 posts)",
+    price: "À partir de 245€ *",
+    priceDetails: "245€ pour 4 posts • 450€ pour 8 posts mensuels",
     duration: "Service mensuel"
   },
   {
     id: 5,
-    title: "Pack IMPACT",
-    description: "Création et gestion de campagnes publicitaires sur Meta Ads (Facebook & Instagram).",
+    title: "PACK IMPACT",
+    description: "Création et gestion de campagnes publicitaires sur Meta Ads (Facebook & Instagram) pour booster votre visibilité.",
     icon: "target",
     features: [
       "Création et gestion de campagnes publicitaires sur Meta Ads (Facebook & Instagram)",
       "Paramétrage complet du Business Manager",
       "Définition des audiences cibles",
       "Création de visuels et textes publicitaires",
-      "Suivi et optimisation de la campagne"
+      "Suivi et optimisation de la campagne",
+      "Tests A/B des créatives",
+      "Retargeting et lookalike audiences",
+      "Rapports de performance hebdomadaires",
+      "Conseils d'optimisation continue"
     ],
     price: "245€",
     duration: "Mise en place",
@@ -111,17 +127,19 @@ export const basicServices = [
   },
   {
     id: 6,
-    title: "Pack DESIGN",
-    description: "Création d'un logo professionnel unique avec charte graphique complète.",
+    title: "PACK DESIGN",
+    description: "Création d'un logo professionnel unique avec charte graphique complète pour votre identité de marque.",
     icon: "barChart3",
     features: [
       "Création d'un logo professionnel unique",
-      "Palette de couleurs",
+      "Palette de couleurs personnalisée",
       "Typographies officielles", 
       "Règles d'utilisation du logo",
       "Exemples d'application (site, réseaux sociaux, print)",
       "Dossier livré en différents formats (PNG, JPG, PDF, vectoriel)",
-      "Adaptation du design à la direction artistique (DA) de l'entreprise"
+      "Adaptation du design à la direction artistique (DA) de l'entreprise",
+      "Manuel d'identité visuelle complet",
+      "Support après-livraison inclus"
     ],
     price: "400€",
     duration: "Prestation unique"
