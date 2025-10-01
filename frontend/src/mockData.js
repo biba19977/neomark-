@@ -221,7 +221,7 @@ export const testimonials = [
     name: "Sophie Martin",
     company: "TechStart SAS",
     role: "Directrice Marketing",
-    content: "Néomark Agency a transformé notre présence digitale. Leur approche data-driven et leurs solutions d'automatisation nous ont fait gagner un temps précieux.",
+    content: "Neomark Agency a transformé notre présence digitale. Leur approche data-driven et leurs solutions d'automatisation nous ont fait gagner un temps précieux.",
     rating: 5,
     avatar: "https://images.unsplash.com/photo-1494790108755-2616b612b786?w=100&h=100&fit=crop&crop=face"
   },
