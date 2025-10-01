@@ -135,19 +135,19 @@ const HomePage = () => {
 
                 {/* CTA Buttons */}
                 <ScrollReveal delay={1000}>
-                  <div className="flex flex-col sm:flex-row gap-6">
-                    <Link to="/contact">
-                      <Button className="group relative w-full sm:w-auto bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white px-10 py-6 text-xl font-bold rounded-2xl shadow-2xl hover:shadow-3xl transition-all duration-500 transform hover:scale-105 btn-magnetic overflow-hidden">
+                  <div className="flex flex-col sm:flex-row gap-4 sm:gap-6">
+                    <Link to="/contact" className="w-full sm:w-auto">
+                      <Button className="group relative w-full bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white px-6 sm:px-10 py-4 sm:py-6 text-lg sm:text-xl font-bold rounded-2xl shadow-2xl hover:shadow-3xl transition-all duration-500 transform hover:scale-105 btn-magnetic overflow-hidden">
                         <div className="absolute inset-0 bg-white opacity-0 group-hover:opacity-20 transition-opacity duration-300"></div>
-                        <Rocket className="mr-3 h-6 w-6 group-hover:rotate-12 transition-transform duration-300" />
+                        <Rocket className="mr-2 sm:mr-3 h-5 w-5 sm:h-6 sm:w-6 group-hover:rotate-12 transition-transform duration-300" />
                         Devis Gratuit
-                        <ArrowRight className="ml-3 h-6 w-6 group-hover:translate-x-2 transition-transform duration-300" />
+                        <ArrowRight className="ml-2 sm:ml-3 h-5 w-5 sm:h-6 sm:w-6 group-hover:translate-x-2 transition-transform duration-300" />
                       </Button>
                     </Link>
                     
-                    <Link to="/services-premium">
-                      <Button variant="outline" className="group w-full sm:w-auto border-3 border-slate-300 text-slate-700 hover:bg-slate-50 px-10 py-6 text-xl font-bold rounded-2xl transition-all duration-500 hover-lift hover:border-purple-400">
-                        <Brain className="mr-3 h-6 w-6 group-hover:text-purple-600 transition-colors duration-300" />
+                    <Link to="/services-premium" className="w-full sm:w-auto">
+                      <Button variant="outline" className="group w-full border-3 border-slate-300 text-slate-700 hover:bg-slate-50 px-6 sm:px-10 py-4 sm:py-6 text-lg sm:text-xl font-bold rounded-2xl transition-all duration-500 hover-lift hover:border-purple-400">
+                        <Brain className="mr-2 sm:mr-3 h-5 w-5 sm:h-6 sm:w-6 group-hover:text-purple-600 transition-colors duration-300" />
                         Solutions IA
                       </Button>
                     </Link>
