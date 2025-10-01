@@ -392,7 +392,7 @@ const ContactPage = () => {
                     </div>
                     <div>
                       <div className="font-bold mb-2 text-cyan-400">Ligne Directe IA</div>
-                      <a href={`tel:${agencyInfo.contact.phone}`} className="text-slate-200 hover:text-cyan-400 transition-colors font-medium text-lg">
+                      <a href={`tel:${agencyInfo.contact.phone}`} className="text-white hover:text-cyan-400 transition-colors font-medium text-lg">
                         {agencyInfo.contact.phone}
                       </a>
                     </div>
