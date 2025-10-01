@@ -256,7 +256,7 @@ const ColorPalettePage = () => {
             <h1 className="text-4xl font-bold text-slate-900">Guide des Couleurs</h1>
           </div>
           <Badge className="bg-blue-100 text-blue-800 px-4 py-2 text-lg font-semibold mb-4">
-            Néomark_Agency - Palette Officielle
+            Neomark_Agency - Palette Officielle
           </Badge>
           <p className="text-xl text-slate-600 max-w-3xl mx-auto mb-8">
             Palette de couleurs officielle pour tous les supports de communication, 
