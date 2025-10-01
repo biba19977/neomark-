@@ -37,7 +37,7 @@ const Header = () => {
             <div className="w-10 h-10 rounded-xl overflow-hidden group-hover:scale-105 transition-transform shadow-lg">
               <img 
                 src="https://customer-assets.emergentagent.com/job_futuristic-ai-8/artifacts/pv2hwopq_WhatsApp%20Image%202025-10-02%20at%2000.06.38.jpeg"
-                alt="Néomark Agency Logo"
+                alt="Neomark Agency Logo"
                 className="w-full h-full object-cover"
               />
             </div>
