@@ -46,7 +46,7 @@ const BrandMockupPage = () => {
               <div className="absolute inset-0 bg-black/40 flex items-center justify-center">
                 <div className="bg-white/95 backdrop-blur-sm rounded-3xl p-8 max-w-4xl mx-4">
                   <div className="text-center mb-8">
-                    <h2 className="text-3xl font-bold text-slate-900 mb-4">Palette Officielle Néomark_Agency</h2>
+                    <h2 className="text-3xl font-bold text-slate-900 mb-4">Palette Officielle Neomark_Agency</h2>
                     <p className="text-slate-600">Guide de couleurs pour supports de communication</p>
                   </div>
                   
