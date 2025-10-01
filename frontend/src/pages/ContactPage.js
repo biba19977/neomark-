@@ -297,7 +297,7 @@ const ContactPage = () => {
             Contact Néomark Agency
           </Badge>
           
-          <h1 className="text-6xl lg:text-8xl font-black text-white mb-8 leading-tight">
+          <h1 className="text-4xl sm:text-5xl lg:text-6xl xl:text-8xl font-black text-white mb-8 leading-tight">
             Connectez-vous à <span className="bg-gradient-to-r from-cyan-400 via-blue-400 to-purple-400 bg-clip-text text-transparent animate-gradient">l'Avenir Digital</span>
           </h1>
           
