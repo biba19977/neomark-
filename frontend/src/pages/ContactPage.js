@@ -291,37 +291,26 @@ const ContactPage = () => {
                     </div>
                   </div>
 
-                  {/* AI-Enhanced Quick Contact Options */}
-                  <div className="pt-6 border-t border-cyan-400/30 relative">
-                    <div className="font-bold mb-6 text-cyan-400 flex items-center">
-                      <Zap className="h-5 w-5 mr-2" />
-                      Contact Intelligent Instantané
-                    </div>
-                    <div className="flex flex-col space-y-4">
+                  {/* Quick Contact Options */}
+                  <div className="pt-6 border-t border-white/20">
+                    <div className="font-semibold mb-4">Contact Rapide</div>
+                    <div className="flex flex-col space-y-3">
                       <a 
                         href={`tel:${agencyInfo.contact.phone}`}
-                        className="group w-full bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-600 hover:to-blue-700 py-4 px-6 rounded-xl flex items-center justify-center transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-2xl font-bold"
+                        className="w-full bg-white/20 hover:bg-white/30 py-3 px-4 rounded-lg flex items-center justify-center transition-colors"
                       >
-                        <Phone className="h-5 w-5 mr-3 group-hover:rotate-12 transition-transform duration-300" />
-                        Appel IA Immédiat
+                        <Phone className="h-4 w-4 mr-2" />
+                        Appeler Maintenant
                       </a>
                       <a 
                         href={`https://wa.me/${agencyInfo.contact.whatsapp.replace(/[^0-9]/g, '')}`}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="group w-full bg-gradient-to-r from-green-500 to-emerald-600 hover:from-green-600 hover:to-emerald-700 py-4 px-6 rounded-xl flex items-center justify-center transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-2xl font-bold"
+                        className="w-full bg-green-600 hover:bg-green-700 py-3 px-4 rounded-lg flex items-center justify-center transition-colors"
                       >
-                        <MessageCircle className="h-5 w-5 mr-3 group-hover:scale-110 transition-transform duration-300" />
-                        Chat WhatsApp
+                        <MessageCircle className="h-4 w-4 mr-2" />
+                        WhatsApp
                       </a>
-                    </div>
-                    
-                    {/* AI Status Indicator */}
-                    <div className="mt-6 flex items-center justify-center">
-                      <div className="flex items-center bg-green-500/20 border border-green-400/30 rounded-full px-4 py-2">
-                        <div className="w-2 h-2 bg-green-400 rounded-full animate-pulse mr-2"></div>
-                        <span className="text-green-400 text-sm font-medium">IA Active 24/7</span>
-                      </div>
                     </div>
                   </div>
                 </CardContent>
