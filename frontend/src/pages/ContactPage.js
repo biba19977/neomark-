@@ -197,82 +197,37 @@ const ContactPage = () => {
     <div className="pt-20">
       {/* Clean Background */}
 
-      {/* Hero Section - Futuristic */}
-      <section className="relative py-32 overflow-hidden">
-        {/* AI Circuit Pattern */}
-        <div className="absolute inset-0 opacity-10">
-          <svg className="w-full h-full" viewBox="0 0 1000 600">
-            {[...Array(15)].map((_, i) => (
-              <rect
-                key={i}
-                x={Math.random() * 900}
-                y={Math.random() * 500}
-                width="4"
-                height="30"
-                fill="#22d3ee"
-                transform={`rotate(${Math.random() * 360} ${Math.random() * 900} ${Math.random() * 500})`}
-                className="animate-pulse"
-                style={{animationDelay: `${i * 0.4}s`}}
-              />
-            ))}
-          </svg>
-        </div>
-
-        <div className="relative max-w-7xl mx-auto px-6 text-center z-10">
-          <Badge className="bg-gradient-to-r from-cyan-500 to-blue-600 text-white px-8 py-4 mb-8 text-xl font-black shadow-2xl animate-pulse-glow">
-            <Sparkles className="h-6 w-6 mr-3" />
-            Contact Néomark Agency
+      {/* Hero Section */}
+      <section className="bg-gradient-to-br from-blue-50 via-white to-purple-50 py-20">
+        <div className="max-w-7xl mx-auto px-6 text-center">
+          <Badge className="bg-green-100 text-green-800 px-4 py-2 mb-6">
+            📞 Parlons de votre Projet
           </Badge>
-          
-          <h1 className="text-4xl sm:text-5xl lg:text-6xl xl:text-8xl font-black text-white mb-8 leading-tight">
-            Connectez-vous à <span className="bg-gradient-to-r from-cyan-400 via-blue-400 to-purple-400 bg-clip-text text-transparent animate-gradient">l'Avenir Digital</span>
+          <h1 className="text-5xl lg:text-6xl font-bold text-slate-900 mb-6">
+            Contactez <span className="bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">Néomark Agency</span>
           </h1>
-          
-          <p className="text-lg sm:text-xl lg:text-2xl text-slate-200 max-w-4xl mx-auto mb-12 leading-relaxed">
-            Notre équipe d'experts IA vous accompagne pour transformer vos idées en solutions digitales révolutionnaires. 
-            Commencez votre transformation dès maintenant.
+          <p className="text-xl text-slate-600 max-w-3xl mx-auto mb-8 leading-relaxed">
+            Prêt à transformer votre présence digitale ? Notre équipe d'experts vous accompagne 
+            pour concrétiser vos ambitions avec des solutions sur mesure.
           </p>
           
-          {/* Enhanced Futuristic Stats */}
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-8 max-w-5xl mx-auto mb-12">
-            {[
-              { value: "24h", label: "Réponse Garantie", icon: Clock, color: "from-cyan-400 to-blue-500" },
-              { value: "Gratuit", label: "Consultation IA", icon: Brain, color: "from-blue-400 to-purple-500" },
-              { value: "200+", label: "Projets IA", icon: Rocket, color: "from-purple-400 to-pink-500" },
-              { value: "98%", label: "Satisfaction Client", icon: Star, color: "from-pink-400 to-cyan-400" }
-            ].map((stat, index) => {
-              const IconComponent = stat.icon;
-              return (
-                <div key={index} className="bg-white/10 backdrop-blur-lg rounded-3xl p-4 sm:p-6 border border-cyan-400/30 hover:border-cyan-400/70 transition-all duration-500 transform hover:scale-105 group">
-                  <div className={`w-12 h-12 sm:w-16 sm:h-16 bg-gradient-to-r ${stat.color} rounded-2xl flex items-center justify-center mx-auto mb-3 sm:mb-4 group-hover:rotate-12 transition-transform duration-500 shadow-2xl`}>
-                    <IconComponent className="h-6 w-6 sm:h-8 sm:w-8 text-white" />
-                  </div>
-                  <div className="text-2xl sm:text-3xl font-black text-white mb-2">{stat.value}</div>
-                  <div className="text-slate-300 font-semibold text-sm sm:text-base">{stat.label}</div>
-                </div>
-              );
-            })}
-          </div>
-
-          {/* AI Integration Badges */}
-          <div className="flex flex-wrap items-center justify-center gap-3 sm:gap-6 mb-8">
-            <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-3 sm:p-4 border border-cyan-400/30">
-              <div className="flex items-center gap-2 sm:gap-3">
-                <Brain className="h-4 w-4 sm:h-6 sm:w-6 text-cyan-400" />
-                <span className="text-white font-semibold text-sm sm:text-base">IA Conversationnelle</span>
-              </div>
+          {/* Quick Stats */}
+          <div className="grid md:grid-cols-4 gap-6 max-w-4xl mx-auto">
+            <div className="text-center">
+              <div className="text-3xl font-bold text-blue-600 mb-2">24h</div>
+              <div className="text-slate-600">Réponse Garantie</div>
             </div>
-            <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-3 sm:p-4 border border-blue-400/30">
-              <div className="flex items-center gap-2 sm:gap-3">
-                <Database className="h-4 w-4 sm:h-6 sm:w-6 text-blue-400" />
-                <span className="text-white font-semibold text-sm sm:text-base">Smart Analytics</span>
-              </div>
+            <div className="text-center">
+              <div className="text-3xl font-bold text-green-600 mb-2">Gratuit</div>
+              <div className="text-slate-600">Devis Personnalisé</div>
             </div>
-            <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-3 sm:p-4 border border-purple-400/30">
-              <div className="flex items-center gap-2 sm:gap-3">
-                <Network className="h-4 w-4 sm:h-6 sm:w-6 text-purple-400" />
-                <span className="text-white font-semibold text-sm sm:text-base">Automatisation</span>
-              </div>
+            <div className="text-center">
+              <div className="text-3xl font-bold text-purple-600 mb-2">200+</div>
+              <div className="text-slate-600">Projets Réalisés</div>
+            </div>
+            <div className="text-center">
+              <div className="text-3xl font-bold text-orange-600 mb-2">5⭐</div>
+              <div className="text-slate-600">Satisfaction Client</div>
             </div>
           </div>
         </div>
