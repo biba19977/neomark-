@@ -92,6 +92,12 @@ const ServicesPremiumPage = () => {
 
   return (
     <div className="pt-20 min-h-screen bg-gradient-to-br from-slate-900 via-blue-900 to-indigo-900 relative overflow-hidden">
+      <SEOHead 
+        title="Services Premium & Génération de Leads IA | Automatisation Marketing - NEOMARK AGENCY"
+        description="Services premium NEOMARK AGENCY : génération de leads par IA, automatisation marketing avancée, CRM intelligent. Plans PRO et ENTERPRISE. Augmentez vos conversions de 300% avec nos solutions d'intelligence artificielle."
+        keywords="génération de leads IA, automatisation marketing, CRM intelligent, services premium, intelligence artificielle marketing, conversion leads, marketing automation, IA personnalisée, solutions entreprise"
+        url="/services-premium"
+      />
       {/* Advanced Neural Network Background */}
       <div className="fixed inset-0 opacity-15">
         <svg className="w-full h-full" viewBox="0 0 1200 800">
