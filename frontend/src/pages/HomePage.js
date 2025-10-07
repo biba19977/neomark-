@@ -65,9 +65,9 @@ const HomePage = () => {
   return (
     <div className="pt-20 overflow-hidden relative">
       <SEOHead 
-        title="NEOMARK AGENCY - Agence Marketing Digital & Automatisation IA | Solutions Innovantes"
-        description="Transformez votre entreprise avec NEOMARK AGENCY. Spécialistes en marketing digital, automatisation IA, génération de leads et SEO. Consultation gratuite et solutions sur mesure pour booster votre croissance."
-        keywords="agence marketing digital, automatisation IA, génération de leads, SEO, publicité en ligne, marketing automation, intelligence artificielle, agence digitale France"
+        title="NEOMARK AGENCY - Agence Marketing IA & Automatisation Marketing | Growth Marketing"
+        description="Agence marketing IA spécialisée en automatisation marketing et intelligence artificielle. Optimisation des ventes par l'IA, funnel de conversion intelligent, génération de leads automatisée. Boostez votre croissance avec nos stratégies marketing automatisées."
+        keywords="agence marketing IA, automatisation marketing, agence d'intelligence artificielle, growth marketing, marketing automation, agence digitale IA, stratégie marketing automatisée, optimisation des ventes par l'IA, funnel de conversion intelligent, génération de leads automatisée"
         url="/"
       />
       {/* Animated Background */}
