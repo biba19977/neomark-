@@ -8,6 +8,7 @@ import HomePage from "./pages/HomePage";
 import ServicesBasePage from "./pages/ServicesBasePage";
 import ServicesPremiumPage from "./pages/ServicesPremiumPage";
 import ContactPage from "./pages/ContactPage";
+import BlogPage from "./pages/BlogPage";
 import ColorPalettePage from "./pages/ColorPalettePage";
 import BrandMockupPage from "./pages/BrandMockupPage";
 import "./App.css";
