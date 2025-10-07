@@ -649,7 +649,7 @@ const HomePage = () => {
                   optimisant chaque étape de votre parcours client.
                 </p>
                 <p className="text-lg text-slate-600 mb-6 leading-relaxed">
-                  La génération de leads automatisée devient un jeu d'enfant avec nos algorithmes d'IA qui identifient les prospects 
+                  La <Link to="/services-premium" className="text-blue-600 hover:text-blue-800 font-semibold">génération de leads automatisée</Link> devient un jeu d'enfant avec nos algorithmes d'IA qui identifient les prospects 
                   les plus qualifiés et personnalisent automatiquement vos campagnes pour maximiser les conversions.
                 </p>
                 <div className="flex flex-wrap gap-3 mb-6">
