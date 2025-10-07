@@ -287,6 +287,168 @@ const ServicesPremiumPage = () => {
         </div>
       </section>
 
+      {/* Section SEO - Automatisation pour entreprises */}
+      <section className="py-20 bg-gradient-to-br from-slate-50 to-white">
+        <div className="max-w-7xl mx-auto px-6">
+          <ScrollReveal>
+            <div className="text-center mb-16">
+              <h2 className="text-4xl lg:text-5xl font-bold text-slate-900 mb-6">
+                Pourquoi l'Automatisation est Essentielle pour Votre Entreprise ?
+              </h2>
+              <p className="text-xl text-slate-600 max-w-4xl mx-auto">
+                L'automatisation des processus métier et la génération de leads automatisée permettent aux entreprises 
+                d'économiser jusqu'à 60% de temps sur les tâches répétitives et d'augmenter leur chiffre d'affaires de 40% en moyenne.
+              </p>
+            </div>
+          </ScrollReveal>
+
+          <div className="grid lg:grid-cols-3 gap-8">
+            <div className="bg-white p-8 rounded-3xl shadow-lg hover:shadow-xl transition-all duration-300">
+              <div className="w-16 h-16 bg-gradient-to-r from-blue-500 to-purple-600 rounded-2xl flex items-center justify-center mb-6">
+                <Users className="h-8 w-8 text-white" />
+              </div>
+              <h3 className="text-xl font-bold text-slate-900 mb-4">Génération de Leads Automatisée</h3>
+              <p className="text-slate-600 leading-relaxed mb-4">
+                Nos systèmes de génération de leads automatisée capturent et qualifient vos prospects 24h/24. 
+                Chatbots intelligents, landing pages optimisées et séquences email automatisées pour 
+                convertir plus de visiteurs en clients qualifiés.
+              </p>
+              <ul className="text-sm text-slate-600 space-y-2">
+                <li>• 300% d'augmentation des leads qualifiés</li>
+                <li>• Réduction de 70% du temps de qualification</li>
+                <li>• ROI moyen de 450% sur 6 mois</li>
+              </ul>
+            </div>
+
+            <div className="bg-white p-8 rounded-3xl shadow-lg hover:shadow-xl transition-all duration-300">
+              <div className="w-16 h-16 bg-gradient-to-r from-green-500 to-emerald-600 rounded-2xl flex items-center justify-center mb-6">
+                <Zap className="h-8 w-8 text-white" />
+              </div>
+              <h3 className="text-xl font-bold text-slate-900 mb-4">Automatisation des Tâches Chronophages</h3>
+              <p className="text-slate-600 leading-relaxed mb-4">
+                Libérez votre équipe des tâches répétitives grâce à l'automatisation intelligente. 
+                Gestion automatique des emails, facturation, relances clients, reporting et workflows personnalisés 
+                pour optimiser votre productivité.
+              </p>
+              <ul className="text-sm text-slate-600 space-y-2">
+                <li>• Économie de 60% du temps opérationnel</li>
+                <li>• Réduction des erreurs humaines de 85%</li>
+                <li>• Amélioration de la satisfaction client</li>
+              </ul>
+            </div>
+
+            <div className="bg-white p-8 rounded-3xl shadow-lg hover:shadow-xl transition-all duration-300">
+              <div className="w-16 h-16 bg-gradient-to-r from-orange-500 to-red-600 rounded-2xl flex items-center justify-center mb-6">
+                <Brain className="h-8 w-8 text-white" />
+              </div>
+              <h3 className="text-xl font-bold text-slate-900 mb-4">Solutions IA pour Entreprises</h3>
+              <p className="text-slate-600 leading-relaxed mb-4">
+                Intelligence artificielle sur mesure pour analyser vos données, prédire les tendances et 
+                optimiser vos décisions business. Chatbots avancés, analyse prédictive et automatisation 
+                intelligente des processus métier.
+              </p>
+              <ul className="text-sm text-slate-600 space-y-2">
+                <li>• Analyse prédictive des ventes</li>
+                <li>• Optimisation automatique des prix</li>
+                <li>• Support client intelligent 24/7</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Section SEO - Études de cas et résultats */}
+      <section className="py-20 bg-white">
+        <div className="max-w-7xl mx-auto px-6">
+          <ScrollReveal>
+            <div className="text-center mb-16">
+              <h2 className="text-4xl lg:text-5xl font-bold text-slate-900 mb-6">
+                Résultats Concrets de nos Solutions d'Automatisation
+              </h2>
+              <p className="text-xl text-slate-600 max-w-4xl mx-auto">
+                Découvrez comment nos clients ont transformé leur business grâce à l'automatisation intelligente, 
+                la génération de leads automatisée et les solutions IA sur mesure.
+              </p>
+            </div>
+          </ScrollReveal>
+
+          <div className="grid lg:grid-cols-2 gap-16 items-center">
+            <div>
+              <div className="bg-gradient-to-r from-blue-600 to-purple-600 rounded-3xl p-8 text-white">
+                <h3 className="text-2xl font-bold mb-6">Étude de Cas : E-commerce Mode</h3>
+                <div className="space-y-4">
+                  <div className="flex items-center">
+                    <div className="w-12 h-12 bg-white/20 rounded-full flex items-center justify-center mr-4">
+                      <TrendingUp className="h-6 w-6" />
+                    </div>
+                    <div>
+                      <div className="text-2xl font-bold">+285%</div>
+                      <div className="text-blue-100">Leads qualifiés générés</div>
+                    </div>
+                  </div>
+                  <div className="flex items-center">
+                    <div className="w-12 h-12 bg-white/20 rounded-full flex items-center justify-center mr-4">
+                      <Target className="h-6 w-6" />
+                    </div>
+                    <div>
+                      <div className="text-2xl font-bold">-65%</div>
+                      <div className="text-blue-100">Temps consacré aux tâches admin</div>
+                    </div>
+                  </div>
+                  <div className="flex items-center">
+                    <div className="w-12 h-12 bg-white/20 rounded-full flex items-center justify-center mr-4">
+                      <Star className="h-6 w-6" />
+                    </div>
+                    <div>
+                      <div className="text-2xl font-bold">+420%</div>
+                      <div className="text-blue-100">Retour sur investissement</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div className="space-y-8">
+              <div className="bg-gradient-to-br from-green-50 to-white p-8 rounded-3xl shadow-lg">
+                <h4 className="text-xl font-bold text-slate-900 mb-4">Secteur B2B Services</h4>
+                <p className="text-slate-600 leading-relaxed mb-4">
+                  Entreprise de conseil en transformation digitale qui a automatisé sa prospection et 
+                  sa génération de leads grâce à nos solutions IA.
+                </p>
+                <div className="grid grid-cols-2 gap-4 text-center">
+                  <div>
+                    <div className="text-2xl font-bold text-green-600">150%</div>
+                    <div className="text-sm text-slate-600">Croissance CA</div>
+                  </div>
+                  <div>
+                    <div className="text-2xl font-bold text-green-600">3 mois</div>
+                    <div className="text-sm text-slate-600">ROI positif</div>
+                  </div>
+                </div>
+              </div>
+
+              <div className="bg-gradient-to-br from-purple-50 to-white p-8 rounded-3xl shadow-lg">
+                <h4 className="text-xl font-bold text-slate-900 mb-4">Industrie Manufacturing</h4>
+                <p className="text-slate-600 leading-relaxed mb-4">
+                  PME industrielle qui a optimisé ses processus de production et de relation client 
+                  avec nos solutions d'automatisation intelligente.
+                </p>
+                <div className="grid grid-cols-2 gap-4 text-center">
+                  <div>
+                    <div className="text-2xl font-bold text-purple-600">80%</div>
+                    <div className="text-sm text-slate-600">Temps économisé</div>
+                  </div>
+                  <div>
+                    <div className="text-2xl font-bold text-purple-600">95%</div>
+                    <div className="text-sm text-slate-600">Satisfaction client</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Pricing Section */}
       <section className="py-20 bg-gradient-to-br from-slate-50 to-white">
         <div className="max-w-7xl mx-auto px-6">
