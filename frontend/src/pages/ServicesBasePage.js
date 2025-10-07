@@ -573,14 +573,14 @@ const ServicesBasePage = () => {
       </section>
 
       {/* Section SEO - Comparatif et avantages */}
-      <section className="py-20 bg-gradient-to-br from-slate-800 to-slate-900">
+      <section className="py-20 bg-gradient-to-br from-slate-900 to-blue-900">
         <div className="max-w-7xl mx-auto px-6">
           <ScrollReveal>
             <div className="text-center mb-16">
               <h2 className="text-4xl lg:text-5xl font-bold text-white mb-6">
                 Pourquoi Choisir Nos Services Plutôt que la Concurrence ?
               </h2>
-              <p className="text-xl text-slate-300 max-w-4xl mx-auto">
+              <p className="text-xl text-slate-200 max-w-4xl mx-auto">
                 Comparaison détaillée entre nos services digitaux et les solutions concurrentes. 
                 Découvrez pourquoi plus de 200 entreprises nous font confiance pour leur transformation digitale.
               </p>
