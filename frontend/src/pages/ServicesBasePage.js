@@ -46,6 +46,12 @@ const ServicesBasePage = () => {
 
   return (
     <div className="pt-20 min-h-screen bg-gradient-to-br from-slate-900 via-blue-900 to-slate-900 relative overflow-hidden">
+      <SEOHead 
+        title="Services Marketing Essentiels | Packs ESSENTIAL, STRATEGY, ADVANCE - NEOMARK AGENCY"
+        description="Découvrez nos services marketing de base : packs ESSENTIAL, STRATEGY, ADVANCE, ORGANIC, IMPACT et DESIGN. Solutions adaptées aux PME avec création de site web, SEO, publicité et gestion réseaux sociaux dès 499€."
+        keywords="services marketing de base, pack essential, creation site web, SEO référencement, publicité Google Meta, gestion réseaux sociaux, email marketing, pack strategy, pack advance, marketing PME"
+        url="/services-base"
+      />
       {/* Animated Background */}
       <AnimatedBackground />
       
