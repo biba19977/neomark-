@@ -498,6 +498,181 @@ const ServicesBasePage = () => {
         </div>
       </section>
 
+      {/* Section SEO - Pourquoi choisir nos services digitaux */}
+      <section className="py-20 bg-white">
+        <div className="max-w-7xl mx-auto px-6">
+          <ScrollReveal>
+            <div className="text-center mb-16">
+              <h2 className="text-4xl lg:text-5xl font-bold text-white mb-6">
+                Services Digitaux Complets pour Développer Votre Entreprise
+              </h2>
+              <p className="text-xl text-slate-300 max-w-4xl mx-auto">
+                De la création de site web professionnel au marketing digital, découvrez nos solutions 
+                complètes pour optimiser votre présence en ligne et générer plus de business.
+              </p>
+            </div>
+          </ScrollReveal>
+
+          <div className="grid lg:grid-cols-2 gap-16 items-center">
+            <ScrollReveal direction="left">
+              <div>
+                <h3 className="text-3xl font-bold text-white mb-6">
+                  Création de Site Web et Référencement SEO : Nos Expertises
+                </h3>
+                <p className="text-lg text-slate-300 mb-6 leading-relaxed">
+                  Nos développeurs web créent des sites professionnels optimisés pour le référencement naturel. 
+                  Chaque site inclut l'hébergement sécurisé, le nom de domaine, le certificat SSL et 
+                  l'optimisation SEO pour apparaître en première page Google.
+                </p>
+                <div className="space-y-4">
+                  <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-4 border border-cyan-400/30">
+                    <h4 className="text-white font-bold mb-2">Pack ESSENTIAL - 145€/mois</h4>
+                    <p className="text-slate-300 text-sm">
+                      Site vitrine complet avec hébergement, domaine, SSL et SEO basique. 
+                      Parfait pour les petites entreprises qui veulent une présence web professionnelle.
+                    </p>
+                  </div>
+                  <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-4 border border-cyan-400/30">
+                    <h4 className="text-white font-bold mb-2">Pack STRATEGY - 235€/mois</h4>
+                    <p className="text-slate-300 text-sm">
+                      Tout l'ESSENTIAL + SEO avancé, analyse concurrentielle et stratégie de contenu. 
+                      Idéal pour dominer votre marché local sur Google.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </ScrollReveal>
+
+            <ScrollReveal direction="right">
+              <div className="space-y-6">
+                <div className="bg-gradient-to-r from-blue-600 to-purple-600 rounded-3xl p-8 text-white">
+                  <h4 className="text-2xl font-bold mb-4">Marketing Digital et Publicité</h4>
+                  <p className="mb-4 leading-relaxed">
+                    Nos experts en marketing digital optimisent vos campagnes Google Ads, 
+                    gèrent vos réseaux sociaux et créent votre identité visuelle pour maximiser votre visibilité.
+                  </p>
+                  <div className="space-y-3">
+                    <div className="flex items-center">
+                      <CheckCircle className="h-5 w-5 text-yellow-400 mr-3" />
+                      <span>Pack ADVANCE - Google Ads optimisés (245€)</span>
+                    </div>
+                    <div className="flex items-center">
+                      <CheckCircle className="h-5 w-5 text-yellow-400 mr-3" />
+                      <span>Pack ORGANIC - Instagram professionnel (245€-450€)</span>
+                    </div>
+                    <div className="flex items-center">
+                      <CheckCircle className="h-5 w-5 text-yellow-400 mr-3" />
+                      <span>Pack DESIGN - Logo et charte graphique (400€)</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </ScrollReveal>
+          </div>
+        </div>
+      </section>
+
+      {/* Section SEO - Comparatif et avantages */}
+      <section className="py-20 bg-gradient-to-br from-slate-800 to-slate-900">
+        <div className="max-w-7xl mx-auto px-6">
+          <ScrollReveal>
+            <div className="text-center mb-16">
+              <h2 className="text-4xl lg:text-5xl font-bold text-white mb-6">
+                Pourquoi Choisir Nos Services Plutôt que la Concurrence ?
+              </h2>
+              <p className="text-xl text-slate-300 max-w-4xl mx-auto">
+                Comparaison détaillée entre nos services digitaux et les solutions concurrentes. 
+                Découvrez pourquoi plus de 200 entreprises nous font confiance pour leur transformation digitale.
+              </p>
+            </div>
+          </ScrollReveal>
+
+          <div className="grid lg:grid-cols-3 gap-8">
+            <div className="bg-white/10 backdrop-blur-lg rounded-3xl p-8 border border-cyan-400/30">
+              <div className="text-center mb-6">
+                <div className="w-16 h-16 bg-gradient-to-r from-red-500 to-orange-500 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                  <Zap className="h-8 w-8 text-white" />
+                </div>
+                <h3 className="text-xl font-bold text-white mb-2">Agences Traditionnelles</h3>
+                <div className="text-3xl font-black text-red-400">2000€+/mois</div>
+              </div>
+              <ul className="space-y-3 text-slate-300">
+                <li className="flex items-center"><span className="w-2 h-2 bg-red-400 rounded-full mr-3"></span>Prix élevés</li>
+                <li className="flex items-center"><span className="w-2 h-2 bg-red-400 rounded-full mr-3"></span>Contrats longs</li>
+                <li className="flex items-center"><span className="w-2 h-2 bg-red-400 rounded-full mr-3"></span>Support limité</li>
+                <li className="flex items-center"><span className="w-2 h-2 bg-red-400 rounded-full mr-3"></span>Frais cachés</li>
+              </ul>
+            </div>
+
+            <div className="bg-gradient-to-r from-cyan-500 to-blue-600 rounded-3xl p-8 border-2 border-yellow-400 relative">
+              <div className="absolute -top-4 left-1/2 transform -translate-x-1/2">
+                <Badge className="bg-yellow-500 text-black font-bold px-4 py-2">
+                  ⭐ RECOMMANDÉ
+                </Badge>
+              </div>
+              <div className="text-center mb-6">
+                <div className="w-16 h-16 bg-white/20 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                  <Star className="h-8 w-8 text-white" />
+                </div>
+                <h3 className="text-xl font-bold text-white mb-2">Neomark Agency</h3>
+                <div className="text-3xl font-black text-white">145€-450€/mois</div>
+              </div>
+              <ul className="space-y-3 text-white">
+                <li className="flex items-center"><CheckCircle className="h-5 w-5 text-yellow-400 mr-3" />Prix transparents</li>
+                <li className="flex items-center"><CheckCircle className="h-5 w-5 text-yellow-400 mr-3" />Sans engagement</li>
+                <li className="flex items-center"><CheckCircle className="h-5 w-5 text-yellow-400 mr-3" />Support 24/7</li>
+                <li className="flex items-center"><CheckCircle className="h-5 w-5 text-yellow-400 mr-3" />Tout inclus</li>
+              </ul>
+            </div>
+
+            <div className="bg-white/10 backdrop-blur-lg rounded-3xl p-8 border border-slate-600/30">
+              <div className="text-center mb-6">
+                <div className="w-16 h-16 bg-gradient-to-r from-gray-500 to-slate-600 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                  <Users className="h-8 w-8 text-white" />
+                </div>
+                <h3 className="text-xl font-bold text-white mb-2">Freelances</h3>
+                <div className="text-3xl font-black text-slate-400">500-1500€/mois</div>
+              </div>
+              <ul className="space-y-3 text-slate-300">
+                <li className="flex items-center"><span className="w-2 h-2 bg-slate-400 rounded-full mr-3"></span>Disponibilité limitée</li>
+                <li className="flex items-center"><span className="w-2 h-2 bg-slate-400 rounded-full mr-3"></span>Expertise partielle</li>
+                <li className="flex items-center"><span className="w-2 h-2 bg-slate-400 rounded-full mr-3"></span>Pas de garanties</li>
+                <li className="flex items-center"><span className="w-2 h-2 bg-slate-400 rounded-full mr-3"></span>Suivi aléatoire</li>
+              </ul>
+            </div>
+          </div>
+
+          <div className="mt-16 text-center">
+            <ScrollReveal>
+              <div className="bg-white/10 backdrop-blur-lg rounded-3xl p-8 border border-cyan-400/30">
+                <h3 className="text-2xl font-bold text-white mb-4">
+                  Garantie Satisfait ou Remboursé 30 jours
+                </h3>
+                <p className="text-slate-300 leading-relaxed mb-6">
+                  Nous sommes tellement convaincus de la qualité de nos services digitaux que nous offrons 
+                  une garantie de satisfaction totale. Si vous n'êtes pas entièrement satisfait dans les 30 premiers jours, 
+                  nous vous remboursons intégralement.
+                </p>
+                <div className="flex justify-center items-center space-x-8">
+                  <div className="text-center">
+                    <div className="text-3xl font-bold text-cyan-400">98%</div>
+                    <div className="text-slate-300">Taux de satisfaction</div>
+                  </div>
+                  <div className="text-center">
+                    <div className="text-3xl font-bold text-cyan-400">24h</div>
+                    <div className="text-slate-300">Réponse garantie</div>
+                  </div>
+                  <div className="text-center">
+                    <div className="text-3xl font-bold text-cyan-400">0€</div>
+                    <div className="text-slate-300">Frais cachés</div>
+                  </div>
+                </div>
+              </div>
+            </ScrollReveal>
+          </div>
+        </div>
+      </section>
+
       {/* CTA Section */}
       <section className="relative py-32">
         <div className="max-w-4xl mx-auto px-6 text-center">
