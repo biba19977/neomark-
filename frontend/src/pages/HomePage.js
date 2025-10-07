@@ -505,7 +505,7 @@ const HomePage = () => {
               const IconComponent = getServiceIcon(service.icon);
               return (
                 <ScrollReveal key={service.id} delay={index * 150} direction="up">
-                  <Card className="group border-0 shadow-2xl transition-all duration-500 transform hover:scale-105 bg-gradient-to-br from-white to-slate-50 card-3d overflow-hidden relative">
+                  <Card className="group border-0 shadow-2xl transition-all duration-500 transform hover:scale-105 bg-gradient-to-br from-white to-slate-50 card-3d overflow-hidden relative h-full flex flex-col">
                     {/* Animated background on hover */}
                     <div className="absolute inset-0 bg-gradient-to-r from-blue-500 to-purple-600 opacity-0 group-hover:opacity-10 transition-opacity duration-500"></div>
                     
@@ -513,13 +513,13 @@ const HomePage = () => {
                       <div className="w-16 h-16 bg-gradient-to-r from-blue-500 to-purple-600 rounded-2xl flex items-center justify-center mb-6 group-hover:rotate-12 transition-transform duration-500 shadow-xl">
                         <IconComponent className="h-8 w-8 text-white" />
                       </div>
-                      <CardTitle className="text-2xl font-bold text-slate-800 group-hover:text-blue-700 transition-colors duration-300">
+                      <CardTitle className="text-2xl font-bold text-slate-800 group-hover:text-blue-700 transition-colors duration-300 min-h-[60px] flex items-center">
                         {service.title}
                       </CardTitle>
                     </CardHeader>
-                    <CardContent className="relative z-10">
-                      <p className="text-slate-600 mb-6 leading-relaxed text-lg">{service.description}</p>
-                      <div className="flex items-center gap-3">
+                    <CardContent className="relative z-10 flex-1 flex flex-col">
+                      <p className="text-slate-600 mb-6 leading-relaxed text-lg flex-1">{service.description}</p>
+                      <div className="flex items-center gap-3 mt-auto">
                         <div className="text-2xl font-black text-blue-600">{service.price}</div>
                         <div className="text-sm text-slate-500 font-medium">• {service.duration}</div>
                       </div>
