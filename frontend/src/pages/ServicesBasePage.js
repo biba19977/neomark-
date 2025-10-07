@@ -499,14 +499,14 @@ const ServicesBasePage = () => {
       </section>
 
       {/* Section SEO - Pourquoi choisir nos services digitaux */}
-      <section className="py-20 bg-white">
+      <section className="py-20 bg-gradient-to-br from-blue-50 to-white">
         <div className="max-w-7xl mx-auto px-6">
           <ScrollReveal>
             <div className="text-center mb-16">
-              <h2 className="text-4xl lg:text-5xl font-bold text-white mb-6">
+              <h2 className="text-4xl lg:text-5xl font-bold text-slate-900 mb-6">
                 Services Digitaux Complets pour Développer Votre Entreprise
               </h2>
-              <p className="text-xl text-slate-300 max-w-4xl mx-auto">
+              <p className="text-xl text-slate-600 max-w-4xl mx-auto">
                 De la création de site web professionnel au marketing digital, découvrez nos solutions 
                 complètes pour optimiser votre présence en ligne et générer plus de business.
               </p>
@@ -516,25 +516,25 @@ const ServicesBasePage = () => {
           <div className="grid lg:grid-cols-2 gap-16 items-center">
             <ScrollReveal direction="left">
               <div>
-                <h3 className="text-3xl font-bold text-white mb-6">
+                <h3 className="text-3xl font-bold text-slate-900 mb-6">
                   Création de Site Web et Référencement SEO : Nos Expertises
                 </h3>
-                <p className="text-lg text-slate-300 mb-6 leading-relaxed">
+                <p className="text-lg text-slate-600 mb-6 leading-relaxed">
                   Nos développeurs web créent des sites professionnels optimisés pour le référencement naturel. 
                   Chaque site inclut l'hébergement sécurisé, le nom de domaine, le certificat SSL et 
                   l'optimisation SEO pour apparaître en première page Google.
                 </p>
                 <div className="space-y-4">
-                  <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-4 border border-cyan-400/30">
-                    <h4 className="text-white font-bold mb-2">Pack ESSENTIAL - 145€/mois</h4>
-                    <p className="text-slate-300 text-sm">
+                  <div className="bg-white shadow-lg rounded-2xl p-6 border border-blue-200">
+                    <h4 className="text-blue-700 font-bold mb-2 text-lg">Pack ESSENTIAL - 145€/mois</h4>
+                    <p className="text-slate-600">
                       Site vitrine complet avec hébergement, domaine, SSL et SEO basique. 
                       Parfait pour les petites entreprises qui veulent une présence web professionnelle.
                     </p>
                   </div>
-                  <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-4 border border-cyan-400/30">
-                    <h4 className="text-white font-bold mb-2">Pack STRATEGY - 235€/mois</h4>
-                    <p className="text-slate-300 text-sm">
+                  <div className="bg-white shadow-lg rounded-2xl p-6 border border-purple-200">
+                    <h4 className="text-purple-700 font-bold mb-2 text-lg">Pack STRATEGY - 235€/mois</h4>
+                    <p className="text-slate-600">
                       Tout l'ESSENTIAL + SEO avancé, analyse concurrentielle et stratégie de contenu. 
                       Idéal pour dominer votre marché local sur Google.
                     </p>
