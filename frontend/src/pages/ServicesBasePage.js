@@ -45,12 +45,26 @@ const ServicesBasePage = () => {
 
   return (
     <div className="pt-20 min-h-screen bg-gradient-to-br from-slate-900 via-blue-900 to-slate-900 relative overflow-hidden">
-      <SEOHead 
-        title="Automatisation Marketing - Campagnes Intelligentes | Services IA NEOMARK"
-        description="Services d'automatisation marketing et création de campagnes avec IA. Chatbot marketing, automatisation des tâches commerciales, copywriting avec IA. Packs ESSENTIAL, STRATEGY, ADVANCE pour PME et startups."
-        keywords="automatisation marketing, création de campagnes avec IA, chatbot marketing, automatisation des tâches commerciales, copywriting avec IA, agence de création de contenu IA, marketing automation, services marketing IA"
-        url="/services-base"
-      />
+      {/* React 19 Native SEO Metadata */}
+      <title>Automatisation Marketing - Campagnes Intelligentes | Services IA NEOMARK</title>
+      <meta name="description" content="Services d'automatisation marketing et création de campagnes avec IA. Chatbot marketing, automatisation des tâches commerciales, copywriting avec IA. Packs ESSENTIAL, STRATEGY, ADVANCE pour PME et startups." />
+      <meta name="keywords" content="automatisation marketing, création de campagnes avec IA, chatbot marketing, automatisation des tâches commerciales, copywriting avec IA, agence de création de contenu IA, marketing automation, services marketing IA" />
+      <meta name="author" content="NEOMARK AGENCY" />
+      <link rel="canonical" href="https://neomark-agency.emergent.sh/services-base" />
+      
+      {/* Open Graph tags */}
+      <meta property="og:type" content="website" />
+      <meta property="og:url" content="https://neomark-agency.emergent.sh/services-base" />
+      <meta property="og:title" content="Automatisation Marketing - Campagnes Intelligentes | Services IA NEOMARK" />
+      <meta property="og:description" content="Services d'automatisation marketing et création de campagnes avec IA. Chatbot marketing, automatisation des tâches commerciales, copywriting avec IA." />
+      <meta property="og:image" content="https://neomark-agency.emergent.sh/images/neomark-services-base.jpg" />
+      <meta property="og:site_name" content="NEOMARK AGENCY" />
+      
+      {/* Twitter Cards */}
+      <meta property="twitter:card" content="summary_large_image" />
+      <meta property="twitter:title" content="Automatisation Marketing - Campagnes Intelligentes" />
+      <meta property="twitter:description" content="Services d'automatisation marketing et création de campagnes avec IA. Chatbot marketing, automatisation des tâches commerciales, copywriting avec IA." />
+      
       {/* Animated Background */}
       <AnimatedBackground />
       
