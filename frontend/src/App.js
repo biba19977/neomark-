@@ -14,26 +14,24 @@ import "./App.css";
 
 function App() {
   return (
-    <HelmetProvider>
-      <div className="App">
-        <BrowserRouter>
-          <Header />
-          <main className="min-h-screen">
-            <Routes>
-              <Route path="/" element={<HomePage />} />
-              <Route path="/services-base" element={<ServicesBasePage />} />
-              <Route path="/services-premium" element={<ServicesPremiumPage />} />
-              <Route path="/contact" element={<ContactPage />} />
-              <Route path="/blog" element={<BlogPage />} />
-              <Route path="/palette-couleurs" element={<ColorPalettePage />} />
-              <Route path="/mockup-brand" element={<BrandMockupPage />} />
-            </Routes>
-          </main>
-          <Footer />
-          <Toaster />
-        </BrowserRouter>
-      </div>
-    </HelmetProvider>
+    <div className="App">
+      <BrowserRouter>
+        <Header />
+        <main className="min-h-screen">
+          <Routes>
+            <Route path="/" element={<HomePage />} />
+            <Route path="/services-base" element={<ServicesBasePage />} />
+            <Route path="/services-premium" element={<ServicesPremiumPage />} />
+            <Route path="/contact" element={<ContactPage />} />
+            <Route path="/blog" element={<BlogPage />} />
+            <Route path="/palette-couleurs" element={<ColorPalettePage />} />
+            <Route path="/mockup-brand" element={<BrandMockupPage />} />
+          </Routes>
+        </main>
+        <Footer />
+        <Toaster />
+      </BrowserRouter>
+    </div>
   );
 }
 
