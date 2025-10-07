@@ -1,16 +1,18 @@
 import React from 'react';
-import { Helmet } from 'react-helmet';
+import { Helmet } from 'react-helmet-async';
 
 const SEOHead = ({ 
   title, 
   description, 
-  keywords, 
-  url, 
-  image = "/logo.png",
-  type = "website" 
+  keywords,
+  url,
+  image,
+  type = 'website',
+  author = 'NEOMARK AGENCY'
 }) => {
-  const siteUrl = process.env.REACT_APP_BACKEND_URL || "https://neomark-agency.com";
-  const fullUrl = url ? `${siteUrl}${url}` : siteUrl;
+  const baseUrl = 'https://neomark-agency.emergent.sh'; // Will be updated based on actual domain
+  const fullUrl = url ? `${baseUrl}${url}` : baseUrl;
+  const defaultImage = `${baseUrl}/images/neomark-og-image.jpg`; // Default OG image
   
   return (
     <Helmet>
