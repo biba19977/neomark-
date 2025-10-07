@@ -685,7 +685,6 @@ const HomePage = () => {
             </ScrollReveal>
           </div>
         </div>
-        </div>
       </section>
 
       {/* Premium Services Highlight */}
