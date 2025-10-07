@@ -23,6 +23,7 @@ import {
   BarChart3,
   Share2,
   Brain,
+  Clock,
   Quote,
   Sparkles,
   Rocket,
