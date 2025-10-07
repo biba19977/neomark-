@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import { Card, CardContent, CardHeader, CardTitle } from "../components/ui/card";
 import { Button } from "../components/ui/button";
 import { Badge } from "../components/ui/badge";
+import SEOHead from "../components/SEOHead";
 import WhatsAppButton from "../components/WhatsAppButton";
 import AnimatedBackground from "../components/AnimatedBackground";
 import ScrollReveal from "../components/ScrollReveal";
