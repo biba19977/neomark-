@@ -615,6 +615,110 @@ const HomePage = () => {
         </div>
       </section>
 
+      {/* Section IA Marketing - Contenu riche SEO */}
+      <section className="py-20 bg-gradient-to-br from-blue-50 via-white to-purple-50">
+        <div className="max-w-7xl mx-auto px-6">
+          <ScrollReveal>
+            <div className="text-center mb-16">
+              <Badge className="bg-blue-100 text-blue-800 px-6 py-2 mb-6">
+                🚀 Intelligence Artificielle Marketing
+              </Badge>
+              <h2 className="text-4xl lg:text-5xl font-bold text-slate-900 mb-6">
+                Révolutionnez votre Marketing avec l'Intelligence Artificielle
+              </h2>
+              <p className="text-xl text-slate-600 max-w-4xl mx-auto leading-relaxed">
+                En tant qu'agence marketing IA de pointe, nous intégrons l'automatisation marketing et l'intelligence artificielle 
+                pour optimiser vos ventes et créer des stratégies marketing automatisées ultra-performantes.
+              </p>
+            </div>
+          </ScrollReveal>
+
+          <div className="grid lg:grid-cols-2 gap-16 items-center mb-16">
+            <ScrollReveal direction="left">
+              <div>
+                <h3 className="text-3xl font-bold text-slate-900 mb-6">
+                  Automatisation Marketing et Growth Marketing IA
+                </h3>
+                <p className="text-lg text-slate-600 mb-6 leading-relaxed">
+                  Notre agence d'intelligence artificielle transforme votre approche marketing grâce à l'automatisation marketing avancée. 
+                  Nous créons des funnels de conversion intelligents qui s'adaptent automatiquement aux comportements de vos prospects, 
+                  optimisant chaque étape de votre parcours client.
+                </p>
+                <p className="text-lg text-slate-600 mb-6 leading-relaxed">
+                  La génération de leads automatisée devient un jeu d'enfant avec nos algorithmes d'IA qui identifient les prospects 
+                  les plus qualifiés et personnalisent automatiquement vos campagnes pour maximiser les conversions.
+                </p>
+                <div className="flex flex-wrap gap-3 mb-6">
+                  <Badge className="bg-green-100 text-green-800">Automatisation Marketing</Badge>
+                  <Badge className="bg-blue-100 text-blue-800">Growth Marketing</Badge>
+                  <Badge className="bg-purple-100 text-purple-800">IA Prédictive</Badge>
+                </div>
+              </div>
+            </ScrollReveal>
+
+            <ScrollReveal direction="right">
+              <div className="bg-gradient-to-br from-blue-600 to-purple-700 rounded-3xl p-8 text-white">
+                <Brain className="h-16 w-16 mb-6 text-blue-200" />
+                <h4 className="text-2xl font-bold mb-4">CRM Intelligent & Optimisation des Ventes par l'IA</h4>
+                <p className="mb-6 leading-relaxed">
+                  Notre CRM intelligent analyse automatiquement vos données client pour prédire les opportunités de vente 
+                  et automatiser vos follow-ups. L'optimisation des ventes par l'IA augmente votre taux de conversion de 300% en moyenne.
+                </p>
+                <ul className="space-y-3">
+                  <li className="flex items-center">
+                    <Zap className="h-5 w-5 text-yellow-400 mr-3 flex-shrink-0" />
+                    <span>Scoring automatique des prospects par IA</span>
+                  </li>
+                  <li className="flex items-center">
+                    <Zap className="h-5 w-5 text-yellow-400 mr-3 flex-shrink-0" />
+                    <span>Personnalisation des messages en temps réel</span>
+                  </li>
+                  <li className="flex items-center">
+                    <Zap className="h-5 w-5 text-yellow-400 mr-3 flex-shrink-0" />
+                    <span>Prédiction des comportements d'achat</span>
+                  </li>
+                </ul>
+              </div>
+            </ScrollReveal>
+          </div>
+
+          <div className="grid md:grid-cols-3 gap-8">
+            <ScrollReveal delay={200}>
+              <div className="bg-white p-8 rounded-3xl shadow-lg border border-blue-100">
+                <Target className="h-12 w-12 text-blue-600 mb-4" />
+                <h4 className="text-xl font-bold text-slate-900 mb-4">Copywriting avec IA</h4>
+                <p className="text-slate-600 leading-relaxed">
+                  Notre agence de création de contenu IA génère automatiquement des textes performants, 
+                  personnalisés selon votre audience et optimisés pour les conversions.
+                </p>
+              </div>
+            </ScrollReveal>
+
+            <ScrollReveal delay={400}>
+              <div className="bg-white p-8 rounded-3xl shadow-lg border border-purple-100">
+                <Mail className="h-12 w-12 text-purple-600 mb-4" />
+                <h4 className="text-xl font-bold text-slate-900 mb-4">Chatbot Marketing</h4>
+                <p className="text-slate-600 leading-relaxed">
+                  Automatisez vos conversations client avec nos chatbots marketing intelligents qui qualifient 
+                  automatiquement vos prospects et programment des rendez-vous.
+                </p>
+              </div>
+            </ScrollReveal>
+
+            <ScrollReveal delay={600}>
+              <div className="bg-white p-8 rounded-3xl shadow-lg border border-green-100">
+                <BarChart3 className="h-12 w-12 text-green-600 mb-4" />
+                <h4 className="text-xl font-bold text-slate-900 mb-4">Automatisation des Tâches</h4>
+                <p className="text-slate-600 leading-relaxed">
+                  L'automatisation des tâches commerciales libère votre équipe des actions répétitives, 
+                  permettant de se concentrer sur la stratégie et la relation client.
+                </p>
+              </div>
+            </ScrollReveal>
+          </div>
+        </div>
+      </section>
+
       {/* Section SEO - Services digitaux en détail */}
       <section className="py-20 bg-gradient-to-br from-slate-50 to-white">
         <div className="max-w-7xl mx-auto px-6">
