@@ -225,8 +225,8 @@ const ServicesPremiumPage = () => {
                       )}
                     </div>
                     
-                    <h3 className="text-3xl font-bold text-slate-900 mb-4">{service.title}</h3>
-                    <p className="text-lg text-slate-600 mb-6 leading-relaxed">{service.description}</p>
+                    <h3 className="text-3xl font-bold text-slate-900 mb-4 min-h-[80px] flex items-center">{service.title}</h3>
+                    <p className="text-lg text-slate-600 mb-6 leading-relaxed min-h-[120px]">{service.description}</p>
                     
                     <div className="mb-8">
                       <div className="flex items-center gap-3 mb-2">
