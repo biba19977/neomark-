@@ -195,12 +195,26 @@ const ContactPage = () => {
 
   return (
     <div className="pt-20">
-      <SEOHead 
-        title="Contactez NEOMARK AGENCY - Boostez votre Performance Marketing IA"
-        description="Consultation gratuite avec nos experts en agence marketing IA. Automatisation marketing, growth marketing et intelligence artificielle. Devis personnalisé pour optimiser vos ventes par l'IA et automatiser votre croissance."
-        keywords="agence marketing IA, automatisation marketing, growth marketing, consultation gratuite, experts intelligence artificielle, optimisation des ventes par l'IA, contact agence digitale IA"
-        url="/contact"
-      />
+      {/* React 19 Native SEO Metadata */}
+      <title>Contactez NEOMARK AGENCY - Boostez votre Performance Marketing IA</title>
+      <meta name="description" content="Consultation gratuite avec nos experts en agence marketing IA. Automatisation marketing, growth marketing et intelligence artificielle. Devis personnalisé pour optimiser vos ventes par l'IA et automatiser votre croissance." />
+      <meta name="keywords" content="agence marketing IA, automatisation marketing, growth marketing, consultation gratuite, experts intelligence artificielle, optimisation des ventes par l'IA, contact agence digitale IA" />
+      <meta name="author" content="NEOMARK AGENCY" />
+      <link rel="canonical" href="https://neomark-agency.emergent.sh/contact" />
+      
+      {/* Open Graph tags */}
+      <meta property="og:type" content="website" />
+      <meta property="og:url" content="https://neomark-agency.emergent.sh/contact" />
+      <meta property="og:title" content="Contactez NEOMARK AGENCY - Boostez votre Performance Marketing IA" />
+      <meta property="og:description" content="Consultation gratuite avec nos experts en agence marketing IA. Automatisation marketing, growth marketing et intelligence artificielle." />
+      <meta property="og:image" content="https://neomark-agency.emergent.sh/images/neomark-contact.jpg" />
+      <meta property="og:site_name" content="NEOMARK AGENCY" />
+      
+      {/* Twitter Cards */}
+      <meta property="twitter:card" content="summary_large_image" />
+      <meta property="twitter:title" content="Contactez NEOMARK AGENCY - Boostez votre Performance Marketing IA" />
+      <meta property="twitter:description" content="Consultation gratuite avec nos experts en agence marketing IA. Automatisation marketing, growth marketing et intelligence artificielle." />
+      
       {/* Clean Background */}
 
       {/* Hero Section */}
