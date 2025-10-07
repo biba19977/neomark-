@@ -63,12 +63,29 @@ const HomePage = () => {
 
   return (
     <div className="pt-20 overflow-hidden relative">
-      <SEOHead 
-        title="NEOMARK AGENCY - Agence Marketing IA & Automatisation Marketing | Growth Marketing"
-        description="Agence marketing IA spécialisée en automatisation marketing et intelligence artificielle. Optimisation des ventes par l'IA, funnel de conversion intelligent, génération de leads automatisée. Boostez votre croissance avec nos stratégies marketing automatisées."
-        keywords="agence marketing IA, automatisation marketing, agence d'intelligence artificielle, growth marketing, marketing automation, agence digitale IA, stratégie marketing automatisée, optimisation des ventes par l'IA, funnel de conversion intelligent, génération de leads automatisée"
-        url="/"
-      />
+      {/* React 19 Native SEO Metadata */}
+      <title>NEOMARK AGENCY - Agence Marketing IA & Automatisation Marketing | Growth Marketing</title>
+      <meta name="description" content="Agence marketing IA spécialisée en automatisation marketing et intelligence artificielle. Optimisation des ventes par l'IA, funnel de conversion intelligent, génération de leads automatisée. Boostez votre croissance avec nos stratégies marketing automatisées." />
+      <meta name="keywords" content="agence marketing IA, automatisation marketing, agence d'intelligence artificielle, growth marketing, marketing automation, agence digitale IA, stratégie marketing automatisée, optimisation des ventes par l'IA, funnel de conversion intelligent, génération de leads automatisée" />
+      <meta name="author" content="NEOMARK AGENCY" />
+      <link rel="canonical" href="https://neomark-agency.emergent.sh/" />
+      
+      {/* Open Graph tags */}
+      <meta property="og:type" content="website" />
+      <meta property="og:url" content="https://neomark-agency.emergent.sh/" />
+      <meta property="og:title" content="NEOMARK AGENCY - Agence Marketing IA & Automatisation Marketing" />
+      <meta property="og:description" content="Agence marketing IA spécialisée en automatisation marketing et intelligence artificielle. Optimisation des ventes par l'IA, funnel de conversion intelligent, génération de leads automatisée." />
+      <meta property="og:image" content="https://neomark-agency.emergent.sh/images/neomark-og-image.jpg" />
+      <meta property="og:site_name" content="NEOMARK AGENCY" />
+      <meta property="og:locale" content="fr_FR" />
+      
+      {/* Twitter Cards */}
+      <meta property="twitter:card" content="summary_large_image" />
+      <meta property="twitter:url" content="https://neomark-agency.emergent.sh/" />
+      <meta property="twitter:title" content="NEOMARK AGENCY - Agence Marketing IA & Automatisation Marketing" />
+      <meta property="twitter:description" content="Agence marketing IA spécialisée en automatisation marketing et intelligence artificielle. Optimisation des ventes par l'IA, funnel de conversion intelligent, génération de leads automatisée." />
+      <meta property="twitter:image" content="https://neomark-agency.emergent.sh/images/neomark-og-image.jpg" />
+      
       {/* Animated Background */}
       <AnimatedBackground />
       
