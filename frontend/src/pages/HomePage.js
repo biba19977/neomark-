@@ -549,6 +549,145 @@ const HomePage = () => {
         </div>
       </section>
 
+      {/* Section SEO - Pourquoi choisir une agence digitale */}
+      <section className="py-20 bg-white">
+        <div className="max-w-7xl mx-auto px-6">
+          <ScrollReveal>
+            <div className="text-center mb-16">
+              <h2 className="text-4xl lg:text-5xl font-bold text-slate-900 mb-6">
+                Pourquoi Choisir une Agence Digitale Professionnelle ?
+              </h2>
+              <p className="text-xl text-slate-600 max-w-4xl mx-auto leading-relaxed">
+                Dans un monde où la présence digitale détermine le succès d'une entreprise, 
+                faire appel à une agence spécialisée devient essentiel pour rester compétitif.
+              </p>
+            </div>
+          </ScrollReveal>
+
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <ScrollReveal delay={200}>
+              <div className="bg-gradient-to-br from-blue-50 to-white p-8 rounded-3xl shadow-lg hover:shadow-xl transition-all duration-300">
+                <div className="w-16 h-16 bg-gradient-to-r from-blue-500 to-purple-600 rounded-2xl flex items-center justify-center mb-6">
+                  <Target className="h-8 w-8 text-white" />
+                </div>
+                <h3 className="text-xl font-bold text-slate-900 mb-4">Expertise Technique Approfondie</h3>
+                <p className="text-slate-600 leading-relaxed">
+                  Nos experts maîtrisent les dernières technologies web, SEO, et marketing digital pour 
+                  maximiser votre retour sur investissement et améliorer votre visibilité en ligne.
+                </p>
+              </div>
+            </ScrollReveal>
+
+            <ScrollReveal delay={400}>
+              <div className="bg-gradient-to-br from-green-50 to-white p-8 rounded-3xl shadow-lg hover:shadow-xl transition-all duration-300">
+                <div className="w-16 h-16 bg-gradient-to-r from-green-500 to-emerald-600 rounded-2xl flex items-center justify-center mb-6">
+                  <Clock className="h-8 w-8 text-white" />
+                </div>
+                <h3 className="text-xl font-bold text-slate-900 mb-4">Gain de Temps et d'Efficacité</h3>
+                <p className="text-slate-600 leading-relaxed">
+                  Concentrez-vous sur votre cœur de métier pendant que nous nous occupons de votre 
+                  stratégie digitale. Une approche professionnelle qui vous fait gagner un temps précieux.
+                </p>
+              </div>
+            </ScrollReveal>
+
+            <ScrollReveal delay={600}>
+              <div className="bg-gradient-to-br from-purple-50 to-white p-8 rounded-3xl shadow-lg hover:shadow-xl transition-all duration-300">
+                <div className="w-16 h-16 bg-gradient-to-r from-purple-500 to-pink-600 rounded-2xl flex items-center justify-center mb-6">
+                  <TrendingUp className="h-8 w-8 text-white" />
+                </div>
+                <h3 className="text-xl font-bold text-slate-900 mb-4">Résultats Mesurables et ROI</h3>
+                <p className="text-slate-600 leading-relaxed">
+                  Avec des outils d'analyse avancés et un suivi constant, nous vous garantissons 
+                  des résultats transparents et un retour sur investissement optimisé.
+                </p>
+              </div>
+            </ScrollReveal>
+          </div>
+        </div>
+      </section>
+
+      {/* Section SEO - Services digitaux en détail */}
+      <section className="py-20 bg-gradient-to-br from-slate-50 to-white">
+        <div className="max-w-7xl mx-auto px-6">
+          <ScrollReveal>
+            <div className="text-center mb-16">
+              <h2 className="text-4xl lg:text-5xl font-bold text-slate-900 mb-6">
+                Services Digitaux Complets pour Votre Croissance
+              </h2>
+              <p className="text-xl text-slate-600 max-w-4xl mx-auto leading-relaxed">
+                De la création de site web au référencement naturel SEO, en passant par la publicité Google Ads 
+                et la gestion des réseaux sociaux, découvrez comment nous pouvons transformer votre présence digitale.
+              </p>
+            </div>
+          </ScrollReveal>
+
+          <div className="grid lg:grid-cols-2 gap-16 items-center">
+            <ScrollReveal direction="left">
+              <div>
+                <h3 className="text-3xl font-bold text-slate-900 mb-6">
+                  Création de Site Web Professionnel et Référencement SEO
+                </h3>
+                <p className="text-lg text-slate-600 mb-6 leading-relaxed">
+                  Un site web professionnel est la base de votre succès digital. Nos développeurs créent 
+                  des sites responsives, optimisés pour le référencement naturel (SEO) et conçus pour 
+                  convertir vos visiteurs en clients.
+                </p>
+                <ul className="space-y-3 text-slate-600">
+                  <li className="flex items-center">
+                    <CheckCircle className="h-5 w-5 text-green-500 mr-3" />
+                    Design responsive adapté à tous les appareils
+                  </li>
+                  <li className="flex items-center">
+                    <CheckCircle className="h-5 w-5 text-green-500 mr-3" />
+                    Optimisation SEO pour améliorer votre référencement Google
+                  </li>
+                  <li className="flex items-center">
+                    <CheckCircle className="h-5 w-5 text-green-500 mr-3" />
+                    Temps de chargement optimisé pour une meilleure expérience utilisateur
+                  </li>
+                  <li className="flex items-center">
+                    <CheckCircle className="h-5 w-5 text-green-500 mr-3" />
+                    Sécurité renforcée avec certificat SSL inclus
+                  </li>
+                </ul>
+              </div>
+            </ScrollReveal>
+
+            <ScrollReveal direction="right">
+              <div className="relative">
+                <div className="bg-gradient-to-r from-blue-500 to-purple-600 rounded-3xl p-8 text-white">
+                  <h4 className="text-2xl font-bold mb-4">Marketing Digital et Publicité en Ligne</h4>
+                  <p className="mb-6 leading-relaxed">
+                    Maximisez votre visibilité avec nos stratégies de marketing digital : 
+                    Google Ads, publicités Facebook et Instagram, email marketing et gestion des réseaux sociaux.
+                  </p>
+                  <ul className="space-y-3">
+                    <li className="flex items-center">
+                      <Star className="h-5 w-5 text-yellow-400 mr-3" />
+                      Campagnes Google Ads optimisées pour le ROI
+                    </li>
+                    <li className="flex items-center">
+                      <Star className="h-5 w-5 text-yellow-400 mr-3" />
+                      Publicités Meta (Facebook & Instagram) ciblées
+                    </li>
+                    <li className="flex items-center">
+                      <Star className="h-5 w-5 text-yellow-400 mr-3" />
+                      Stratégies de contenu pour les réseaux sociaux
+                    </li>
+                    <li className="flex items-center">
+                      <Star className="h-5 w-5 text-yellow-400 mr-3" />
+                      Analytics et reporting détaillé des performances
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </ScrollReveal>
+          </div>
+        </div>
+        </div>
+      </section>
+
       {/* Premium Services Highlight */}
       <section className="py-32 bg-gradient-to-br from-slate-900 via-blue-900 to-slate-900 text-white relative overflow-hidden">
         <div className="absolute inset-0" style={{backgroundImage: "url('data:image/svg+xml,%3Csvg width=\"60\" height=\"60\" viewBox=\"0 0 60 60\" xmlns=\"http://www.w3.org/2000/svg\"%3E%3Cg fill=\"none\" fill-rule=\"evenodd\"%3E%3Cg fill=\"%23ffffff\" fill-opacity=\"0.05\"%3E%3Ccircle cx=\"30\" cy=\"30\" r=\"1\"/%3E%3C/g%3E%3C/g%3E%3C/svg%3E')"}}></div>
