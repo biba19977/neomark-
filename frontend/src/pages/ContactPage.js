@@ -196,6 +196,12 @@ const ContactPage = () => {
 
   return (
     <div className="pt-20">
+      <SEOHead 
+        title="Contactez NEOMARK AGENCY | Consultation Gratuite Marketing Digital & IA"
+        description="Contactez nos experts en marketing digital et automatisation IA. Consultation gratuite, devis personnalisé sous 24h. Transformons ensemble votre stratégie digitale. Appelez-nous ou remplissez notre formulaire."
+        keywords="contact agence marketing digital, consultation gratuite, devis marketing digital, experts automatisation IA, contact neomark agency, rendez-vous marketing digital, conseiller marketing"
+        url="/contact"
+      />
       {/* Clean Background */}
 
       {/* Hero Section */}
