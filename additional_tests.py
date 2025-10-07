@@ -6,7 +6,7 @@ Additional specific tests for Néomark Agency API based on user requirements
 import requests
 import json
 
-BACKEND_URL = "https://futuristic-ai-8.preview.emergentagent.com/api"
+BACKEND_URL = "https://agency-upgrade-1.preview.emergentagent.com/api"
 
 def test_all_authorized_services():
     """Test quote form with all 9 authorized services"""
