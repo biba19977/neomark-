@@ -7,6 +7,7 @@ import { Input } from "../components/ui/input";
 import { Label } from "../components/ui/label";
 import { Textarea } from "../components/ui/textarea";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "../components/ui/select";
+import SEOHead from "../components/SEOHead";
 import WhatsAppButton from "../components/WhatsAppButton";
 import AnimatedBackground from "../components/AnimatedBackground";
 import { useToast } from "../hooks/use-toast";
