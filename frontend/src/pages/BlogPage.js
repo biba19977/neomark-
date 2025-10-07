@@ -79,12 +79,25 @@ const BlogPage = () => {
 
   return (
     <div className="pt-20 min-h-screen bg-gradient-to-br from-slate-50 to-white">
-      <SEOHead 
-        title="Blog Marketing IA - Ressources & Guides | Automatisation Marketing NEOMARK"
-        description="Découvrez nos articles sur l'agence marketing IA, automatisation marketing, growth marketing et intelligence artificielle. Guides pratiques pour optimiser vos ventes par l'IA et automatiser votre croissance."
-        keywords="blog marketing IA, automatisation marketing, agence d'intelligence artificielle, growth marketing, génération de leads automatisée, copywriting avec IA, chatbot marketing, CRM intelligent"
-        url="/blog"
-      />
+      {/* React 19 Native SEO Metadata */}
+      <title>Blog Marketing IA - Ressources & Guides | Automatisation Marketing NEOMARK</title>
+      <meta name="description" content="Découvrez nos articles sur l'agence marketing IA, automatisation marketing, growth marketing et intelligence artificielle. Guides pratiques pour optimiser vos ventes par l'IA et automatiser votre croissance." />
+      <meta name="keywords" content="blog marketing IA, automatisation marketing, agence d'intelligence artificielle, growth marketing, génération de leads automatisée, copywriting avec IA, chatbot marketing, CRM intelligent" />
+      <meta name="author" content="NEOMARK AGENCY" />
+      <link rel="canonical" href="https://neomark-agency.emergent.sh/blog" />
+      
+      {/* Open Graph tags */}
+      <meta property="og:type" content="website" />
+      <meta property="og:url" content="https://neomark-agency.emergent.sh/blog" />
+      <meta property="og:title" content="Blog Marketing IA - Ressources & Guides | Automatisation Marketing NEOMARK" />
+      <meta property="og:description" content="Découvrez nos articles sur l'agence marketing IA, automatisation marketing, growth marketing et intelligence artificielle. Guides pratiques pour optimiser vos ventes par l'IA et automatiser votre croissance." />
+      <meta property="og:image" content="https://neomark-agency.emergent.sh/images/neomark-blog.jpg" />
+      <meta property="og:site_name" content="NEOMARK AGENCY" />
+      
+      {/* Twitter Cards */}
+      <meta property="twitter:card" content="summary_large_image" />
+      <meta property="twitter:title" content="Blog Marketing IA - Ressources & Guides" />
+      <meta property="twitter:description" content="Découvrez nos articles sur l'agence marketing IA, automatisation marketing, growth marketing et intelligence artificielle." />
 
       {/* Hero Section */}
       <section className="py-20 bg-gradient-to-br from-blue-900 via-purple-900 to-slate-900 text-white">
