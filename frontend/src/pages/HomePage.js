@@ -787,6 +787,167 @@ const HomePage = () => {
         </div>
       </section>
 
+      {/* Section SEO - FAQ Agence Digitale */}
+      <section className="py-20 bg-gradient-to-br from-blue-50 to-white">
+        <div className="max-w-7xl mx-auto px-6">
+          <ScrollReveal>
+            <div className="text-center mb-16">
+              <h2 className="text-4xl lg:text-5xl font-bold text-slate-900 mb-6">
+                Questions Fréquentes sur nos Services Digitaux
+              </h2>
+              <p className="text-xl text-slate-600 max-w-4xl mx-auto">
+                Découvrez tout ce qu'il faut savoir sur la création de site web, le référencement SEO, 
+                les campagnes Google Ads et notre accompagnement digital personnalisé.
+              </p>
+            </div>
+          </ScrollReveal>
+
+          <div className="grid lg:grid-cols-2 gap-12">
+            <ScrollReveal direction="left">
+              <div className="space-y-8">
+                <div className="bg-white p-8 rounded-3xl shadow-lg hover:shadow-xl transition-all duration-300">
+                  <h3 className="text-xl font-bold text-slate-900 mb-4">
+                    Combien coûte la création d'un site web professionnel ?
+                  </h3>
+                  <p className="text-slate-600 leading-relaxed">
+                    Nos prix commencent à 145€/mois pour un site vitrine complet avec hébergement, nom de domaine, 
+                    certificat SSL et optimisation SEO basique. Pour un site plus avancé avec référencement premium, 
+                    comptez 235€/mois. Tous nos tarifs incluent la maintenance et les mises à jour de sécurité.
+                  </p>
+                </div>
+
+                <div className="bg-white p-8 rounded-3xl shadow-lg hover:shadow-xl transition-all duration-300">
+                  <h3 className="text-xl font-bold text-slate-900 mb-4">
+                    Comment améliorer le référencement naturel SEO de mon site ?
+                  </h3>
+                  <p className="text-slate-600 leading-relaxed">
+                    Notre stratégie SEO comprend l'optimisation technique, la recherche de mots-clés, 
+                    la création de contenu optimisé, le netlinking et le suivi des performances. 
+                    Nous utilisons des outils professionnels pour analyser la concurrence et positionner 
+                    votre site sur Google de manière durable.
+                  </p>
+                </div>
+
+                <div className="bg-white p-8 rounded-3xl shadow-lg hover:shadow-xl transition-all duration-300">
+                  <h3 className="text-xl font-bold text-slate-900 mb-4">
+                    Quelle est l'efficacité des campagnes Google Ads ?
+                  </h3>
+                  <p className="text-slate-600 leading-relaxed">
+                    Nos campagnes Google Ads génèrent en moyenne un ROI de 300% à 500%. 
+                    Nous optimisons constamment les mots-clés, les annonces et le ciblage pour 
+                    maximiser votre retour sur investissement publicitaire et réduire le coût par clic.
+                  </p>
+                </div>
+              </div>
+            </ScrollReveal>
+
+            <ScrollReveal direction="right">
+              <div className="space-y-8">
+                <div className="bg-white p-8 rounded-3xl shadow-lg hover:shadow-xl transition-all duration-300">
+                  <h3 className="text-xl font-bold text-slate-900 mb-4">
+                    Proposez-vous la gestion des réseaux sociaux ?
+                  </h3>
+                  <p className="text-slate-600 leading-relaxed">
+                    Oui ! Notre Pack ORGANIC inclut la création et gestion d'Instagram professionnel, 
+                    la création de visuels, la rédaction de posts optimisés avec hashtags ciblés, 
+                    et l'animation de communauté. Formules de 4 à 8 posts par mois selon vos besoins.
+                  </p>
+                </div>
+
+                <div className="bg-white p-8 rounded-3xl shadow-lg hover:shadow-xl transition-all duration-300">
+                  <h3 className="text-xl font-bold text-slate-900 mb-4">
+                    Combien de temps pour voir les résultats SEO ?
+                  </h3>
+                  <p className="text-slate-600 leading-relaxed">
+                    Les premiers résultats SEO apparaissent généralement entre 3 à 6 mois. 
+                    Cependant, l'optimisation technique et l'amélioration de l'expérience utilisateur 
+                    ont un impact immédiat. Nous fournissons des rapports mensuels détaillés pour suivre les progrès.
+                  </p>
+                </div>
+
+                <div className="bg-white p-8 rounded-3xl shadow-lg hover:shadow-xl transition-all duration-300">
+                  <h3 className="text-xl font-bold text-slate-900 mb-4">
+                    Incluez-vous la formation aux outils digitaux ?
+                  </h3>
+                  <p className="text-slate-600 leading-relaxed">
+                    Absolument ! Tous nos packs incluent une formation personnalisée pour vous permettre 
+                    de gérer votre site web, comprendre vos statistiques et optimiser votre présence digitale. 
+                    Support technique illimité par email et téléphone.
+                  </p>
+                </div>
+              </div>
+            </ScrollReveal>
+          </div>
+        </div>
+      </section>
+
+      {/* Section SEO - Pourquoi nous choisir localement */}
+      <section className="py-20 bg-white">
+        <div className="max-w-7xl mx-auto px-6">
+          <ScrollReveal>
+            <div className="text-center mb-16">
+              <h2 className="text-4xl lg:text-5xl font-bold text-slate-900 mb-6">
+                Votre Partenaire Digital de Confiance
+              </h2>
+              <p className="text-xl text-slate-600 max-w-4xl mx-auto">
+                Agence digitale spécialisée dans la création de sites web, le référencement SEO et le marketing digital. 
+                Nous accompagnons les entreprises de toutes tailles dans leur transformation numérique avec des solutions personnalisées et efficaces.
+              </p>
+            </div>
+          </ScrollReveal>
+
+          <div className="grid lg:grid-cols-3 gap-8">
+            <ScrollReveal delay={200}>
+              <Card className="h-full flex flex-col border-0 shadow-lg hover:shadow-xl transition-all duration-300 bg-gradient-to-br from-blue-50 to-white">
+                <CardContent className="p-8 flex-1">
+                  <div className="w-16 h-16 bg-gradient-to-r from-blue-500 to-purple-600 rounded-2xl flex items-center justify-center mb-6">
+                    <Award className="h-8 w-8 text-white" />
+                  </div>
+                  <h3 className="text-2xl font-bold text-slate-900 mb-4">200+ Sites Web Créés</h3>
+                  <p className="text-slate-600 leading-relaxed">
+                    Plus de 200 sites web professionnels créés pour des entreprises de tous secteurs. 
+                    De la TPE à la grande entreprise, nous maîtrisons tous les enjeux du web moderne : 
+                    responsive design, vitesse de chargement, sécurité et référencement naturel.
+                  </p>
+                </CardContent>
+              </Card>
+            </ScrollReveal>
+
+            <ScrollReveal delay={400}>
+              <Card className="h-full flex flex-col border-0 shadow-lg hover:shadow-xl transition-all duration-300 bg-gradient-to-br from-green-50 to-white">
+                <CardContent className="p-8 flex-1">
+                  <div className="w-16 h-16 bg-gradient-to-r from-green-500 to-emerald-600 rounded-2xl flex items-center justify-center mb-6">
+                    <TrendingUp className="h-8 w-8 text-white" />
+                  </div>
+                  <h3 className="text-2xl font-bold text-slate-900 mb-4">ROI Moyen de 400%</h3>
+                  <p className="text-slate-600 leading-relaxed">
+                    Nos stratégies digitales génèrent un retour sur investissement moyen de 400%. 
+                    Grâce à l'optimisation SEO, aux campagnes Google Ads ciblées et à l'automatisation marketing, 
+                    vos investissements digitaux deviennent rapidement rentables.
+                  </p>
+                </CardContent>
+              </Card>
+            </ScrollReveal>
+
+            <ScrollReveal delay={600}>
+              <Card className="h-full flex flex-col border-0 shadow-lg hover:shadow-xl transition-all duration-300 bg-gradient-to-br from-purple-50 to-white">
+                <CardContent className="p-8 flex-1">
+                  <div className="w-16 h-16 bg-gradient-to-r from-purple-500 to-pink-600 rounded-2xl flex items-center justify-center mb-6">
+                    <Users className="h-8 w-8 text-white" />
+                  </div>
+                  <h3 className="text-2xl font-bold text-slate-900 mb-4">Support 24/7</h3>
+                  <p className="text-slate-600 leading-relaxed">
+                    Équipe dédiée disponible pour répondre à toutes vos questions techniques, 
+                    optimiser vos campagnes et vous accompagner dans l'utilisation de vos outils digitaux. 
+                    Hotline téléphonique, support email et maintenance proactive incluse.
+                  </p>
+                </CardContent>
+              </Card>
+            </ScrollReveal>
+          </div>
+        </div>
+      </section>
+
       {/* Testimonials */}
       <section className="py-32 bg-gradient-to-br from-slate-50 via-white to-blue-50 relative">
         <MorphingBackground className="absolute inset-0 opacity-20" />
