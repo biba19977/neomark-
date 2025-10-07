@@ -102,7 +102,11 @@ const HomePage = () => {
                 <div className="space-y-4">
                   <h1 className="text-4xl sm:text-5xl lg:text-6xl xl:text-8xl font-black text-slate-900 leading-tight">
                     <span className="bg-gradient-to-r from-blue-600 via-purple-600 to-blue-800 bg-clip-text text-transparent animate-gradient text-glow">
-                      {agencyInfo.name}
+                      NEOMARK AGENCY
+                    </span>
+                    <br />
+                    <span className="text-3xl sm:text-4xl lg:text-5xl xl:text-6xl bg-gradient-to-r from-purple-600 to-blue-600 bg-clip-text text-transparent">
+                      Agence Marketing IA & Automatisation
                     </span>
                   </h1>
                   
