@@ -714,8 +714,8 @@ const HomePage = () => {
                 <BarChart3 className="h-12 w-12 text-green-600 mb-4" />
                 <h4 className="text-xl font-bold text-slate-900 mb-4">Automatisation des Tâches</h4>
                 <p className="text-slate-600 leading-relaxed">
-                  L'automatisation des tâches commerciales libère votre équipe des actions répétitives, 
-                  permettant de se concentrer sur la stratégie et la relation client.
+                  L'<Link to="/services-base" className="text-green-600 hover:text-green-800 font-semibold">automatisation des tâches commerciales</Link> libère votre équipe des actions répétitives, 
+                  permettant de se concentrer sur la stratégie et la relation client. <Link to="/blog" className="text-blue-600 hover:text-blue-800">Découvrez nos guides</Link> pour optimiser vos processus.
                 </p>
               </div>
             </ScrollReveal>
