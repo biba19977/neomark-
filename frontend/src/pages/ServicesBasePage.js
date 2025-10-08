@@ -157,7 +157,7 @@ const ServicesBasePage = () => {
           
           <ScrollReveal delay={600}>
             <p className="text-2xl text-slate-200 max-w-4xl mx-auto mb-8 leading-relaxed">
-              Établissez une présence digitale solide avec nos services éprouvés propulsés par l'intelligence artificielle. 
+              Établissez une présence digitale solide avec des services éprouvés propulsés par l'intelligence artificielle. 
               De la création de votre site web à l'optimisation de vos campagnes publicitaires.
             </p>
           </ScrollReveal>
