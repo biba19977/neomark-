@@ -601,7 +601,7 @@ const ServicesBasePage = () => {
                 Pourquoi Choisir Nos Services Plutôt que la Concurrence ?
               </h2>
               <p className="text-xl text-slate-200 max-w-4xl mx-auto">
-                Comparaison détaillée entre nos services digitaux et les solutions concurrentes. 
+                Comparaison détaillée entre services digitaux et solutions concurrentes. 
                 Découvrez pourquoi plus de 200 entreprises nous font confiance pour leur transformation digitale.
               </p>
             </div>
