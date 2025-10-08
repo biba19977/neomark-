@@ -669,7 +669,7 @@ const ServicesBasePage = () => {
                   Garantie Satisfait ou Remboursé 30 jours
                 </h3>
                 <p className="text-slate-300 leading-relaxed mb-6">
-                  Nous sommes tellement convaincus de la qualité de nos services digitaux que nous offrons 
+                  Nous sommes tellement convaincus de la qualité de ces services digitaux que nous offrons 
                   une garantie de satisfaction totale. Si vous n'êtes pas entièrement satisfait dans les 30 premiers jours, 
                   nous vous remboursons intégralement.
                 </p>
