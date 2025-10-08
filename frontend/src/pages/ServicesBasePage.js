@@ -639,7 +639,7 @@ const ServicesBasePage = () => {
               </div>
               <ul className="space-y-3 text-white">
                 <li className="flex items-center"><CheckCircle className="h-5 w-5 text-yellow-400 mr-3" />Prix transparents</li>
-                <li className="flex items-center"><CheckCircle className="h-5 w-5 text-yellow-400 mr-3" />Sans engagement</li>
+                <li className="flex items-center"><CheckCircle className="h-5 w-5 text-yellow-400 mr-3" />Contrats flexibles</li>
                 <li className="flex items-center"><CheckCircle className="h-5 w-5 text-yellow-400 mr-3" />Support 24/7</li>
                 <li className="flex items-center"><CheckCircle className="h-5 w-5 text-yellow-400 mr-3" />Tout inclus</li>
               </ul>
