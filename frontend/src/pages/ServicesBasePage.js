@@ -598,7 +598,7 @@ const ServicesBasePage = () => {
           <ScrollReveal>
             <div className="text-center mb-16">
               <h2 className="text-4xl lg:text-5xl font-bold text-white mb-6">
-                Pourquoi Choisir Nos Services Plutôt que la Concurrence ?
+                Pourquoi Choisir NEOMARK Plutôt que la Concurrence ?
               </h2>
               <p className="text-xl text-slate-200 max-w-4xl mx-auto">
                 Comparaison détaillée entre services digitaux et solutions concurrentes. 
