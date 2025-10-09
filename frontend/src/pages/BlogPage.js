@@ -84,14 +84,14 @@ const BlogPage = () => {
       <meta name="description" content="Découvrez nos articles sur l'agence marketing IA, automatisation marketing, growth marketing et intelligence artificielle. Guides pratiques pour optimiser vos ventes par l'IA et automatiser votre croissance." />
       <meta name="keywords" content="blog marketing IA, automatisation marketing, agence d'intelligence artificielle, growth marketing, génération de leads automatisée, copywriting avec IA, chatbot marketing, CRM intelligent" />
       <meta name="author" content="NEOMARK AGENCY" />
-      <link rel="canonical" href="https://neomark-agency.emergent.sh/blog" />
+      <link rel="canonical" href={`${process.env.REACT_APP_BASE_URL || process.env.REACT_APP_BACKEND_URL || 'https://agency-upgrade-1.preview.emergentagent.com'}/blog`} />
       
       {/* Open Graph tags */}
       <meta property="og:type" content="website" />
-      <meta property="og:url" content="https://neomark-agency.emergent.sh/blog" />
+      <meta property="og:url" content={`${process.env.REACT_APP_BASE_URL || process.env.REACT_APP_BACKEND_URL || 'https://agency-upgrade-1.preview.emergentagent.com'}/blog`} />
       <meta property="og:title" content="Blog Marketing IA - Ressources & Guides | Automatisation Marketing NEOMARK" />
       <meta property="og:description" content="Découvrez nos articles sur l'agence marketing IA, automatisation marketing, growth marketing et intelligence artificielle. Guides pratiques pour optimiser vos ventes par l'IA et automatiser votre croissance." />
-      <meta property="og:image" content="https://neomark-agency.emergent.sh/images/neomark-blog.jpg" />
+      <meta property="og:image" content={`${process.env.REACT_APP_BASE_URL || process.env.REACT_APP_BACKEND_URL || 'https://agency-upgrade-1.preview.emergentagent.com'}/images/neomark-blog.jpg`} />
       <meta property="og:site_name" content="NEOMARK AGENCY" />
       
       {/* Twitter Cards */}
