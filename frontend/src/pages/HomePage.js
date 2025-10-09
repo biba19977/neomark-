@@ -68,23 +68,23 @@ const HomePage = () => {
       <meta name="description" content="Agence marketing IA spécialisée en automatisation marketing et intelligence artificielle. Optimisation des ventes par l'IA, funnel de conversion intelligent, génération de leads automatisée. Boostez votre croissance avec nos stratégies marketing automatisées." />
       <meta name="keywords" content="agence marketing IA, automatisation marketing, agence d'intelligence artificielle, growth marketing, marketing automation, agence digitale IA, stratégie marketing automatisée, optimisation des ventes par l'IA, funnel de conversion intelligent, génération de leads automatisée" />
       <meta name="author" content="NEOMARK AGENCY" />
-      <link rel="canonical" href="https://neomark-agency.emergent.sh/" />
+      <link rel="canonical" href={`${process.env.REACT_APP_BASE_URL || process.env.REACT_APP_BACKEND_URL || 'https://agency-upgrade-1.preview.emergentagent.com'}/`} />
       
       {/* Open Graph tags */}
       <meta property="og:type" content="website" />
-      <meta property="og:url" content="https://neomark-agency.emergent.sh/" />
+      <meta property="og:url" content={`${process.env.REACT_APP_BASE_URL || process.env.REACT_APP_BACKEND_URL || 'https://agency-upgrade-1.preview.emergentagent.com'}/`} />
       <meta property="og:title" content="NEOMARK AGENCY - Agence Marketing IA & Automatisation Marketing" />
       <meta property="og:description" content="Agence marketing IA spécialisée en automatisation marketing et intelligence artificielle. Optimisation des ventes par l'IA, funnel de conversion intelligent, génération de leads automatisée." />
-      <meta property="og:image" content="https://neomark-agency.emergent.sh/images/neomark-og-image.jpg" />
+      <meta property="og:image" content={`${process.env.REACT_APP_BASE_URL || process.env.REACT_APP_BACKEND_URL || 'https://agency-upgrade-1.preview.emergentagent.com'}/images/neomark-og-image.jpg`} />
       <meta property="og:site_name" content="NEOMARK AGENCY" />
       <meta property="og:locale" content="fr_FR" />
       
       {/* Twitter Cards */}
       <meta property="twitter:card" content="summary_large_image" />
-      <meta property="twitter:url" content="https://neomark-agency.emergent.sh/" />
+      <meta property="twitter:url" content={`${process.env.REACT_APP_BASE_URL || process.env.REACT_APP_BACKEND_URL || 'https://agency-upgrade-1.preview.emergentagent.com'}/`} />
       <meta property="twitter:title" content="NEOMARK AGENCY - Agence Marketing IA & Automatisation Marketing" />
       <meta property="twitter:description" content="Agence marketing IA spécialisée en automatisation marketing et intelligence artificielle. Optimisation des ventes par l'IA, funnel de conversion intelligent, génération de leads automatisée." />
-      <meta property="twitter:image" content="https://neomark-agency.emergent.sh/images/neomark-og-image.jpg" />
+      <meta property="twitter:image" content={`${process.env.REACT_APP_BASE_URL || process.env.REACT_APP_BACKEND_URL || 'https://agency-upgrade-1.preview.emergentagent.com'}/images/neomark-og-image.jpg`} />
       
       {/* Animated Background */}
       <AnimatedBackground />
