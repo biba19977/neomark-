@@ -6,10 +6,9 @@ export const agencyInfo = {
   description: "Agence digitale spécialisée dans la création de sites web, le marketing digital et l'automatisation intelligente pour propulser votre entreprise vers le succès.",
   
   contact: {
-    email: "contact@neomark-agency.com",
-    phone: "+33 1 23 45 67 89",
-    whatsapp: "+33 6 12 34 56 78",
-    address: "123 Avenue de l'Innovation, 75001 Paris",
+    email: "contact@neomarkagency.com",
+    phone: "+33667453684",
+    whatsapp: "+33667453684",
     hours: "Lun-Ven: 9h-18h",
     socialMedia: {
       linkedin: "https://linkedin.com/company/neomark-agency",
