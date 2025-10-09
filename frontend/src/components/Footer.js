@@ -101,7 +101,7 @@ const Footer = () => {
                   href={`tel:${agencyInfo.contact.phone}`}
                   className="text-slate-300 hover:text-white transition-colors text-sm"
                 >
-                  {agencyInfo.contact.phone}
+                  {+33667453684}
                 </a>
               </div>
               <div className="flex items-center space-x-3">
