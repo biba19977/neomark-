@@ -96,14 +96,14 @@ const ServicesPremiumPage = () => {
       <meta name="description" content="Solutions premium d'intelligence artificielle : CRM intelligent, génération de leads automatisée, optimisation des ventes par l'IA. Funnel de conversion intelligent et stratégies marketing automatisées pour enterprises." />
       <meta name="keywords" content="CRM intelligent, génération de leads automatisée, optimisation des ventes par l'IA, funnel de conversion intelligent, agence d'intelligence artificielle, stratégie marketing automatisée, automatisation des tâches commerciales" />
       <meta name="author" content="NEOMARK AGENCY" />
-      <link rel="canonical" href="https://neomark-agency.emergent.sh/services-premium" />
+      <link rel="canonical" href={`${process.env.REACT_APP_BASE_URL || process.env.REACT_APP_BACKEND_URL || 'https://agency-upgrade-1.preview.emergentagent.com'}/services-premium`} />
       
       {/* Open Graph tags */}
       <meta property="og:type" content="website" />
-      <meta property="og:url" content="https://neomark-agency.emergent.sh/services-premium" />
+      <meta property="og:url" content={`${process.env.REACT_APP_BASE_URL || process.env.REACT_APP_BACKEND_URL || 'https://agency-upgrade-1.preview.emergentagent.com'}/services-premium`} />
       <meta property="og:title" content="CRM Intelligent & Génération de Leads Automatisée | Agence IA Premium" />
       <meta property="og:description" content="Solutions premium d'intelligence artificielle : CRM intelligent, génération de leads automatisée, optimisation des ventes par l'IA. Funnel de conversion intelligent et stratégies marketing automatisées pour enterprises." />
-      <meta property="og:image" content="https://neomark-agency.emergent.sh/images/neomark-premium.jpg" />
+      <meta property="og:image" content={`${process.env.REACT_APP_BASE_URL || process.env.REACT_APP_BACKEND_URL || 'https://agency-upgrade-1.preview.emergentagent.com'}/images/neomark-premium.jpg`} />
       <meta property="og:site_name" content="NEOMARK AGENCY" />
       
       {/* Twitter Cards */}
