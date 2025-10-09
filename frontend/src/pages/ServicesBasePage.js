@@ -50,14 +50,14 @@ const ServicesBasePage = () => {
       <meta name="description" content="Services d'automatisation marketing et création de campagnes avec IA. Chatbot marketing, automatisation des tâches commerciales, copywriting avec IA. Packs ESSENTIAL, STRATEGY, ADVANCE pour PME et startups." />
       <meta name="keywords" content="automatisation marketing, création de campagnes avec IA, chatbot marketing, automatisation des tâches commerciales, copywriting avec IA, agence de création de contenu IA, marketing automation, services marketing IA" />
       <meta name="author" content="NEOMARK AGENCY" />
-      <link rel="canonical" href="https://neomark-agency.emergent.sh/services-base" />
+      <link rel="canonical" href={`${process.env.REACT_APP_BASE_URL || process.env.REACT_APP_BACKEND_URL || 'https://agency-upgrade-1.preview.emergentagent.com'}/services-base`} />
       
       {/* Open Graph tags */}
       <meta property="og:type" content="website" />
-      <meta property="og:url" content="https://neomark-agency.emergent.sh/services-base" />
+      <meta property="og:url" content={`${process.env.REACT_APP_BASE_URL || process.env.REACT_APP_BACKEND_URL || 'https://agency-upgrade-1.preview.emergentagent.com'}/services-base`} />
       <meta property="og:title" content="Automatisation Marketing - Campagnes Intelligentes | Services IA NEOMARK" />
       <meta property="og:description" content="Services d'automatisation marketing et création de campagnes avec IA. Chatbot marketing, automatisation des tâches commerciales, copywriting avec IA." />
-      <meta property="og:image" content="https://neomark-agency.emergent.sh/images/neomark-services-base.jpg" />
+      <meta property="og:image" content={`${process.env.REACT_APP_BASE_URL || process.env.REACT_APP_BACKEND_URL || 'https://agency-upgrade-1.preview.emergentagent.com'}/images/neomark-services-base.jpg`} />
       <meta property="og:site_name" content="NEOMARK AGENCY" />
       
       {/* Twitter Cards */}
