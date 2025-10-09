@@ -91,17 +91,13 @@ const Footer = () => {
           <div>
             <h4 className="font-semibold mb-6">Contact</h4>
             <div className="space-y-4">
-              <div className="flex items-start space-x-3">
-                <MapPin className="h-5 w-5 text-blue-400 mt-1" />
-                <span className="text-slate-300 text-sm">{agencyInfo.contact.address}</span>
-              </div>
               <div className="flex items-center space-x-3">
                 <Phone className="h-5 w-5 text-blue-400" />
                 <a 
                   href={`tel:${agencyInfo.contact.phone}`}
                   className="text-slate-300 hover:text-white transition-colors text-sm"
                 >
-                  {+33667453684}
+                  {agencyInfo.contact.phone}
                 </a>
               </div>
               <div className="flex items-center space-x-3">
