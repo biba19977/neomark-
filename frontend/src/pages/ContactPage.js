@@ -291,15 +291,7 @@ const ContactPage = () => {
                     </div>
                   </div>
                   
-                  <div className="flex items-start space-x-4">
-                    <div className="w-10 h-10 bg-white/20 rounded-lg flex items-center justify-center flex-shrink-0">
-                      <MapPin className="h-5 w-5" />
-                    </div>
-                    <div>
-                      <div className="font-semibold mb-1">Adresse</div>
-                      <div className="text-blue-200">{agencyInfo.contact.address}</div>
-                    </div>
-                  </div>
+                  {/* Section adresse supprimée */}
                   
                   <div className="flex items-start space-x-4">
                     <div className="w-10 h-10 bg-white/20 rounded-lg flex items-center justify-center flex-shrink-0">
