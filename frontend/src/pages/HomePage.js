@@ -68,7 +68,7 @@ const HomePage = () => {
       <meta name="description" content="Agence marketing IA spécialisée en automatisation marketing et intelligence artificielle. Optimisation des ventes par l'IA, funnel de conversion intelligent, génération de leads automatisée. Boostez votre croissance avec nos stratégies marketing automatisées." />
       <meta name="keywords" content="agence marketing IA, automatisation marketing, agence d'intelligence artificielle, growth marketing, marketing automation, agence digitale IA, stratégie marketing automatisée, optimisation des ventes par l'IA, funnel de conversion intelligent, génération de leads automatisée" />
       <meta name="author" content="NEOMARK AGENCY" />
-      <link rel="canonical" href={`${process.env.REACT_APP_BASE_URL || process.env.REACT_APP_BACKEND_URL || 'https://agency-upgrade-1.preview.emergentagent.com'}/`} />
+      <link rel="canonical" href={`${process.env.REACT_APP_BASE_URL || process.env.REACT_APP_BACKEND_URL}`} />
       
       {/* Open Graph tags */}
       <meta property="og:type" content="website" />
