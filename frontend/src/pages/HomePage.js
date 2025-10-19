@@ -72,7 +72,7 @@ const HomePage = () => {
       
       {/* Open Graph tags */}
       <meta property="og:type" content="website" />
-      <meta property="og:url" content={`${process.env.REACT_APP_BASE_URL || process.env.REACT_APP_BACKEND_URL || 'https://agency-upgrade-1.preview.emergentagent.com'}/`} />
+      <meta property="og:url" content={`${process.env.REACT_APP_BASE_URL || process.env.REACT_APP_BACKEND_URL}`} />
       <meta property="og:title" content="NEOMARK AGENCY - Agence Marketing IA & Automatisation Marketing" />
       <meta property="og:description" content="Agence marketing IA spécialisée en automatisation marketing et intelligence artificielle. Optimisation des ventes par l'IA, funnel de conversion intelligent, génération de leads automatisée." />
       <meta property="og:image" content={`${process.env.REACT_APP_BASE_URL || process.env.REACT_APP_BACKEND_URL || 'https://agency-upgrade-1.preview.emergentagent.com'}/images/neomark-og-image.jpg`} />
