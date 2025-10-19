@@ -200,14 +200,14 @@ const ContactPage = () => {
       <meta name="description" content="Consultation gratuite avec nos experts en agence marketing IA. Automatisation marketing, growth marketing et intelligence artificielle. Devis personnalisé pour optimiser vos ventes par l'IA et automatiser votre croissance." />
       <meta name="keywords" content="agence marketing IA, automatisation marketing, growth marketing, consultation gratuite, experts intelligence artificielle, optimisation des ventes par l'IA, contact agence digitale IA" />
       <meta name="author" content="NEOMARK AGENCY" />
-      <link rel="canonical" href={`${process.env.REACT_APP_BASE_URL || process.env.REACT_APP_BACKEND_URL || 'https://agency-upgrade-1.preview.emergentagent.com'}/contact`} />
+      <link rel="canonical" href={`${process.env.REACT_APP_BASE_URL || process.env.REACT_APP_BACKEND_URL }/contact`} />
       
       {/* Open Graph tags */}
       <meta property="og:type" content="website" />
-      <meta property="og:url" content={`${process.env.REACT_APP_BASE_URL || process.env.REACT_APP_BACKEND_URL || 'https://agency-upgrade-1.preview.emergentagent.com'}/contact`} />
+      <meta property="og:url" content={`${process.env.REACT_APP_BASE_URL || process.env.REACT_APP_BACKEND_URL }/contact`} />
       <meta property="og:title" content="Contactez NEOMARK AGENCY - Boostez votre Performance Marketing IA" />
       <meta property="og:description" content="Consultation gratuite avec nos experts en agence marketing IA. Automatisation marketing, growth marketing et intelligence artificielle." />
-      <meta property="og:image" content={`${process.env.REACT_APP_BASE_URL || process.env.REACT_APP_BACKEND_URL || 'https://agency-upgrade-1.preview.emergentagent.com'}/images/neomark-contact.jpg`} />
+      <meta property="og:image" content={`${process.env.REACT_APP_BASE_URL || process.env.REACT_APP_BACKEND_URL }/images/neomark-contact.jpg`} />
       <meta property="og:site_name" content="NEOMARK AGENCY" />
       
       {/* Twitter Cards */}
