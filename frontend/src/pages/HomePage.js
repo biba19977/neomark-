@@ -880,9 +880,9 @@ const HomePage = () => {
                     </CardHeader>
                     <CardContent>
                       <p className="text-slate-200 mb-6 text-lg leading-relaxed">{service.description}</p>
-                      <div className="flex items-center gap-3 mb-6">
+                      <div className="flex items-baseline gap-2 mb-6">
                         <div className="text-3xl font-black text-yellow-400">{service.price}</div>
-                        <div className="text-sm text-slate-400">• {service.duration}</div>
+                        <div className="text-sm text-slate-400">{service.duration}</div>
                       </div>
                       
                       {/* Key Benefits */}
