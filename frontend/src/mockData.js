@@ -7,7 +7,7 @@ export const agencyInfo = {
   
   contact: {
     email: "contact@neomarkagency.com",
-    phone: "+33667453684",
+    phone: "+33 6 67 45 36 84",
     whatsapp: "+33667453684",
     hours: "Lun-Ven: 9h-18h",
     socialMedia: {
