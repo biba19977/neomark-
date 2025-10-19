@@ -84,7 +84,7 @@ const HomePage = () => {
       <meta property="twitter:url" content={`${process.env.REACT_APP_BASE_URL || process.env.REACT_APP_BACKEND_URL}`} />
       <meta property="twitter:title" content="NEOMARK AGENCY - Agence Marketing IA & Automatisation Marketing" />
       <meta property="twitter:description" content="Agence marketing IA spécialisée en automatisation marketing et intelligence artificielle. Optimisation des ventes par l'IA, funnel de conversion intelligent, génération de leads automatisée." />
-      <meta property="twitter:image" content={`${process.env.REACT_APP_BASE_URL || process.env.REACT_APP_BACKEND_URL || 'https://agency-upgrade-1.preview.emergentagent.com'}/images/neomark-og-image.jpg`} />
+      <meta property="twitter:image" content={`${process.env.REACT_APP_BASE_URL || process.env.REACT_APP_BACKEND_URL}/images/neomark-og-image.jpg`} />
       
       {/* Animated Background */}
       <AnimatedBackground />
